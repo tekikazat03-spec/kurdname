@@ -81,7 +81,7 @@ const newArchivePeople: ImportedPerson[] = [
       },
       {
         "title": "Xoybûn ve Ağrı dönemi",
-        "content": "1927'de kurulan Xoybûn, farklı Kürt siyasi çevrelerini bir araya getirme iddiasıyla ortaya çıktı. Süreyya, kardeşleriyle birlikte kuruluş sürecinde yer aldı. Örgütün Ağrı hareketiyle ilişkili olduğu yıllarda onun rolü özellikle yayın ve dış kamuoyuna dönük siyasi savunuculukla belirginleşti. Xoybûn'un hedefleri, örgütün kendi belgelerindeki iddialar ve dönemin uluslararası dengeleri birlikte okunmalıdır.\n\nXoybûn'un kuruluşu, Türkiye dışındaki Kürt siyasi çevrelerinin ortak bir örgütsel çerçeve aradığı dönemin önemli gelişmelerinden biriydi. Farklı toplumsal ve siyasi geçmişlere sahip şahsiyetleri bir araya getirmesi, örgütün içindeki görüşlerin tümünün aynı olduğu anlamına gelmez. Bedirxan ailesi mensupları da bu çevrelerde değişen roller üstlendiler.\n\nAğrı hareketi sırasında Xoybûn'un siyasal ve uluslararası faaliyetleri daha görünür hale geldi. Süreyya'nın bu tarih içindeki yeri, yayıncılık ve dış temsil belgeleri üzerinden değerlendirilebilir. Örgütün yabancı devletlerle temaslarının sonuçları, bu devletlerin kendi bölgesel çıkarlarından ayrı düşünülemez. Suriye ve Lübnan'ın manda statüsü de sürgündeki siyasi çevrelerin faaliyet alanını belirleyen etkenlerden biriydi. Süreyya'nın örgüt içindeki her görevini kesinleştirmek için kongre belgeleri ve imzalı yazışmalar gereklidir."
+        "content": "1927'de kurulan Xoybûn, farklı Kürt siyasi çevrelerini bir araya getirme iddiasıyla ortaya çıktı. Barbara Henning’in arşiv araştırmasına göre Süreyya, 1927 sonbaharında Kahire’deydi ve Beyrut’taki kuruluş toplantısına bizzat katılmadı. Bununla birlikte, babası Emin Ali Bey’in hazırladığı bayrak taslağının kongreye sunulmasını istedi. Kuruluşun ardından Xoybûn’un Kahire temsilcisi olarak çalıştı ve örgütün dış bağlantılarında aracılık yaptı (s. 360–361, 480–481). Örgütün Ağrı hareketiyle ilişkili olduğu yıllarda onun rolü özellikle yayın ve dış kamuoyuna dönük siyasi savunuculukla belirginleşti. Xoybûn'un hedefleri, örgütün kendi belgelerindeki iddialar ve dönemin uluslararası dengeleri birlikte okunmalıdır.\n\nXoybûn'un kuruluşu, Türkiye dışındaki Kürt siyasi çevrelerinin ortak bir örgütsel çerçeve aradığı dönemin önemli gelişmelerinden biriydi. Farklı toplumsal ve siyasi geçmişlere sahip şahsiyetleri bir araya getirmesi, örgütün içindeki görüşlerin tümünün aynı olduğu anlamına gelmez. Bedirxan ailesi mensupları da bu çevrelerde değişen roller üstlendiler.\n\nAğrı hareketi sırasında Xoybûn'un siyasal ve uluslararası faaliyetleri daha görünür hale geldi. Süreyya'nın bu tarih içindeki yeri, yayıncılık ve dış temsil belgeleri üzerinden değerlendirilebilir. Örgütün yabancı devletlerle temaslarının sonuçları, bu devletlerin kendi bölgesel çıkarlarından ayrı düşünülemez. Suriye ve Lübnan'ın manda statüsü de sürgündeki siyasi çevrelerin faaliyet alanını belirleyen etkenlerden biriydi. Süreyya'nın örgüt içindeki her görevini kesinleştirmek için kongre belgeleri ve imzalı yazışmalar gereklidir."
       },
       {
         "title": "The Case of Kurdistan Against Turkey",
@@ -100,7 +100,7 @@ const newArchivePeople: ImportedPerson[] = [
       "The Case of Kurdistan Against Turkey, dijital metin: https://www.saradistribution.com/thecaseofkurdistan.htm",
       "Görsel arşivi: https://commons.wikimedia.org/wiki/File:Bedir_Khan_brothers.jpg",
       "Celal Temel, Kılıçlar altında ilk dönem Kürd önder ve aydınları – 8 (14 Nisan 2022): https://www.rupelanu.org/kiliclar-altinda-ilk-donem-kurd-onder-ve-aydinlari-8-1036yy.htm",
-      "Barbara Henning, Narratives of the History of the Ottoman-Kurdish Bedirhani Family (2018), üniversite açık erişim kaydı: https://extern.fis.uni-bamberg.de/en/entities/publication/46f1679d-12d1-43ee-8087-852c014fdc5b/"
+      "Barbara Henning, Narratives of the History of the Ottoman-Kurdish Bedirhani Family (2018), özellikle s. 357–361 ve 480–481, üniversite açık erişim kaydı: https://extern.fis.uni-bamberg.de/en/entities/publication/46f1679d-12d1-43ee-8087-852c014fdc5b/"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedir_Khan_brothers.jpg",
     "imageCredit": "Institut kurde de Paris / Wikimedia Commons, kamu malı; Süreyya ortadadır, grup fotoğrafı.",
@@ -162,7 +162,7 @@ const newArchivePeople: ImportedPerson[] = [
       },
       {
         "title": "Sürgün yılları",
-        "content": "Bedirxan ve ailesi Botan'dan uzaklaştırıldı; İstanbul ve Girit sürgün sürecinin önemli duraklarıydı. Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.\n\nGirit'e sürgün, Bedirxan'ın hayatındaki uzun bir dönemi kapsar. Ailesinden çok sayıda kişi onunla birlikte Botan dışına çıkarıldı. Sürgün hem hanedanın eski yönetim merkezinden uzaklaştırılması hem de sonraki kuşakların farklı bir sosyal çevrede yetişmesi açısından önemlidir. Osmanlı idaresinin sürgündeki aileye yönelik düzenlemeleri ve aile üyelerinin geçim koşulları, Cabir Doğan ile David Barchard'ın çalışmalarında araştırılan konulardır.\n\nGirit sonrasında İstanbul'a dönmesi ve hayatının son bölümünü Şam'da geçirmesi, onun 1847 sonrasındaki yaşamının temel duraklarını oluşturur. Ölüm tarihinin 1867, 1868 veya 1869 olarak aktarılması, biyografi başlığında tek bir yılı zorla seçmemeyi gerektirir. Mezarı ve nakil süreçleri konusunda yerinde kayıt veya güvenilir arşiv belgesiyle desteklenmeyen ayrıntılar burada kesinleştirilmemiştir."
+        "content": "Bedirxan ve ailesi Botan'dan uzaklaştırıldı; İstanbul ve Girit sürgün sürecinin önemli duraklarıydı. Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.\n\nGirit'e sürgün, Bedirxan'ın hayatındaki uzun bir dönemi kapsar. Ailesinden çok sayıda kişi onunla birlikte Botan dışına çıkarıldı. Sürgün hem hanedanın eski yönetim merkezinden uzaklaştırılması hem de sonraki kuşakların farklı bir sosyal çevrede yetişmesi açısından önemlidir. Osmanlı idaresinin sürgündeki aileye yönelik düzenlemeleri ve aile üyelerinin geçim koşulları, Cabir Doğan ile David Barchard'ın çalışmalarında araştırılan konulardır.\n\nGirit sonrasında İstanbul'a dönmesi ve hayatının son bölümünü Şam'da geçirmesi, onun 1847 sonrasındaki yaşamının temel duraklarını oluşturur. Ölüm tarihinin 1867, 1868 veya 1869 olarak aktarılması, biyografi başlığında tek bir yılı zorla seçmemeyi gerektirir. Mezarı ve nakil süreçleri konusunda yerinde kayıt veya güvenilir arşiv belgesiyle desteklenmeyen ayrıntılar burada kesinleştirilmemiştir.\n\nBibliotheca Kurdica Barcelona’da BKB-151 numarasıyla kayıtlı 7 Şubat 1866 tarihli Farsça özel mektup, bu döneme kişisel bir pencere açar. Bedirxan mektupta ev halkının iyi olduğunu, Ramazan orucunu tuttuklarını ve yazışmayı sürdürmek istediğini anlatır. Metinde yazıldığı yer belirtilmez; katalog İstanbul’u olası yer olarak gösterir."
       },
       {
         "title": "Bedirxan ailesinin sonraki kuşakları",
@@ -181,7 +181,8 @@ const newArchivePeople: ImportedPerson[] = [
       "Görsel arşivi: https://commons.wikimedia.org/wiki/File:Bedirkhan_Beg.jpg",
       "Fatih Gencer, Merkeziyetçi idari düzenlemeler bağlamında Bedirhan Bey olayı (2010), tez kaydı: https://tezara.org/theses/273294",
       "David Barchard, Bedirhan Bey In Crete (2008), s. 343–351: https://makale.isam.org.tr/items/6bb246f6-91fb-4b72-8b71-69ca7267f9b8",
-      "Barbara Henning (2018), tam bibliyografik kayıt: https://doi.org/10.20378/irbo-50996"
+      "Barbara Henning (2018), tam bibliyografik kayıt: https://doi.org/10.20378/irbo-50996",
+      "Bibliotheca Kurdica Barcelona, BKB-151, Mîr Bedirxan’ın 7 Şubat 1866 tarihli Farsça özel mektubu: https://bibliothecakurdica.omeka.net/items/show/833"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bedirkhan_Beg.jpg",
     "imageCredit": "Tarihî tasvir; Wikimedia Commons, kamu malı olarak işaretlenmiş.",
@@ -342,7 +343,7 @@ const newArchivePeople: ImportedPerson[] = [
       "History Studies, Arşiv Belgelerine Göre 1937–1938 Dersim İsyanı (2012), makale erişimi: https://www.academia.edu/98455715/According_to_Archival_Documents_Dersim_Rebellion_in_1937_1938"
     ],
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Seyid_Riza_with_his_sons.jpg",
-    "imageCredit": "Seyîd Riza ve oğulları, tarihî aile fotoğrafı; Wikimedia Commons, kamu malı.",
+    "imageCredit": "Seyîd Riza ve ailesinden iki kişi, 1937. Kaynak: Pertekliler Derneği, Wikimedia Commons aracılığıyla.",
     "originalFileName": "KURDNAME araştırma dosyası",
     "sourceKind": "editorial",
     "importedAt": "2026-11-29",
