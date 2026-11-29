@@ -8,6 +8,7 @@ import { push, ref, set } from "firebase/database";
 import type { PdfPhoto } from "@/lib/pdf/images";
 
 import { auth, database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 import { ADMIN_UID } from "@/lib/admin";
 
 type BiographySection = {
@@ -98,6 +99,7 @@ export default function NewPersonPage() {
   }
 
   async function uploadToCloudinary(file: File) {
+    await requireAdminSession();
     const cached = uploadCache.current.get(file);
     if (cached) return cached;
     const cloudName =
@@ -217,6 +219,7 @@ export default function NewPersonPage() {
       };
 
       // 4. Firebase Realtime Database'e kaydet
+      await requireAdminSession();
       await set(personRef, personData);
 
       alert("Kişi başarıyla kaydedildi!");
