@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { get, ref, update } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 import { asList, type Photo, type Section } from "@/lib/parties";
 
 type FormData = {
@@ -102,6 +103,7 @@ export default function EditPartyPage() {
     setSaving(true);
 
     try {
+      await requireAdminSession();
       await update(ref(database, `parties/${id}`), {
         name: form.name.trim(),
         slug: createSlug(form.name),
