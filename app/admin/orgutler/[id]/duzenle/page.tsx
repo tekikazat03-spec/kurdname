@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { onValue, ref, update } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 
 type Photo = {
   imageUrl: string;
@@ -182,6 +183,7 @@ export default function EditOrganizationPage() {
         source: photo.source || "",
       }));
 
+      await requireAdminSession();
       await update(ref(database, `organizations/${id}`), {
         name: organization.name.trim(),
         startDate: organization.startDate.trim(),
