@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { onValue, ref, remove } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 
 type Organization = {
   id: string;
@@ -73,6 +74,7 @@ export default function DeleteOrganizationPage() {
     setDeleting(true);
 
     try {
+      await requireAdminSession();
       await remove(
         ref(database, `organizations/${id}`)
       );

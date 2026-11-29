@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { get, push, ref, set, update } from "firebase/database";
 import { auth, database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 import { ADMIN_UID } from "@/lib/admin";
 import { importedPeople } from "@/lib/imported-biographies";
 import { findImportedPerson, mergeImportedPerson, archiveEdition, isCurrentArchiveEdition } from "@/lib/imported-biographies";
@@ -154,6 +155,7 @@ export default function EditPersonPage() {
   }
 
   async function uploadImage(file: File): Promise<string> {
+    await requireAdminSession();
     const cached = uploadedImageCache.current.get(file);
     if (cached) return cached;
     const cloudName = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
@@ -307,9 +309,11 @@ export default function EditPersonPage() {
         );
 
         if (existing) {
+          await requireAdminSession();
           await update(ref(database, `people/${existing[0]}`), payload);
         } else {
           const personRef = push(ref(database, "people"));
+          await requireAdminSession();
           await set(personRef, {
             id: personRef.key,
             category: "Şahsiyetler",
@@ -320,6 +324,7 @@ export default function EditPersonPage() {
           });
         }
       } else {
+        await requireAdminSession();
         await update(ref(database, `people/${id}`), payload);
       }
 

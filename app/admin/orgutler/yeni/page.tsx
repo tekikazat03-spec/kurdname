@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { push, ref, set } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 import { useRouter } from "next/navigation";
 
 type Photo = {
@@ -47,6 +48,7 @@ export default function YeniOrgutPage() {
   const [saving, setSaving] = useState(false);
 
   async function uploadImage(file: File) {
+    await requireAdminSession();
     const cloudName =
       process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
 
@@ -189,6 +191,7 @@ export default function YeniOrgutPage() {
         .map((source) => source.trim())
         .filter(Boolean);
 
+      await requireAdminSession();
       await set(newRef, {
         id: newRef.key,
         slug: createSlug(name),

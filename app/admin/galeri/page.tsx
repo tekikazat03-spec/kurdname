@@ -5,8 +5,9 @@ import Link from "next/link";
 import { onAuthStateChanged } from "firebase/auth";
 import { get, push, ref, remove, set } from "firebase/database";
 import { auth, database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 
-const ADMIN_UID = "BVBczt2Ry3bhOnaoNKHK39pRLjg1";
+import { ADMIN_UID } from "@/lib/admin";
 
 type Collection = "people" | "organizations" | "parties";
 
@@ -259,6 +260,7 @@ export default function AdminGalleryPage() {
     }
 
     try {
+      await requireAdminSession();
       await remove(
         ref(database, `${collection}/${recordId}/media/${mediaId}`)
       );

@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { get, ref, remove } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 
 type Person = {
   name?: string;
@@ -53,6 +54,7 @@ export default function DeletePersonPage() {
     setDeleting(true);
 
     try {
+      await requireAdminSession();
       await remove(ref(database, `people/${id}`));
 
       alert("Kişi başarıyla silindi.");
