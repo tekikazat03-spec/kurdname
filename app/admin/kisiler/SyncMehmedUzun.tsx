@@ -6,6 +6,7 @@ import { get, ref, runTransaction, update } from "firebase/database";
 
 import { ADMIN_UID } from "@/lib/admin";
 import { auth, database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 import mehmedUzun from "@/data/mehmed-uzun.json";
 
 type StoredPerson = {
@@ -74,10 +75,12 @@ export default function SyncMehmedUzun() {
           }
           if (!person.imageUrl?.trim()) missing.imageUrl = mehmedUzun.imageUrl;
           if (Object.keys(missing).length) {
+            await requireAdminSession();
             await update(ref(database, `people/${firebaseId}`), missing);
           }
         } else {
           const target = ref(database, `people/${mehmedUzun.id}`);
+          await requireAdminSession();
           await runTransaction(
             target,
             (current: StoredPerson | null) => current ?? {
