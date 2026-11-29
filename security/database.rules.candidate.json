@@ -1,0 +1,45 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "people": {
+      ".read": true,
+      "$id": {
+        ".write": "auth != null && auth.uid === 'BVBczt2Ry3bhOnaoNKHK39pRLjg1'",
+        ".validate": "newData.hasChildren(['name', 'slug'])",
+        "name": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        },
+        "slug": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        }
+      }
+    },
+    "parties": {
+      ".read": true,
+      "$id": {
+        ".write": "auth != null && auth.uid === 'BVBczt2Ry3bhOnaoNKHK39pRLjg1'",
+        ".validate": "newData.hasChildren(['name', 'slug'])",
+        "name": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        },
+        "slug": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        }
+      }
+    },
+    "organizations": {
+      ".read": true,
+      "$id": {
+        ".write": "auth != null && auth.uid === 'BVBczt2Ry3bhOnaoNKHK39pRLjg1'",
+        ".validate": "newData.hasChildren(['name', 'slug'])",
+        "name": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        },
+        "slug": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 300"
+        }
+      }
+    }
+  }
+}
