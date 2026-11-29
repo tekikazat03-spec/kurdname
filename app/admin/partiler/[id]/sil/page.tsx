@@ -5,6 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { get, ref, remove } from "firebase/database";
 import { database } from "@/lib/firebase";
+import { requireAdminSession } from "@/lib/require-admin-session";
 
 export default function DeletePartyPage() {
   const params = useParams();
@@ -45,6 +46,7 @@ export default function DeletePartyPage() {
     setDeleting(true);
 
     try {
+      await requireAdminSession();
       await remove(ref(database, `parties/${id}`));
 
       alert("Parti kaydı silindi.");
