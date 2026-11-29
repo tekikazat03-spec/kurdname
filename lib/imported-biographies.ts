@@ -1,4 +1,5 @@
 import records from "@/data/imported-biographies.json";
+import hesenZirek from "@/data/hesen-zirek.json";
 import mehmedUzun from "@/data/mehmed-uzun.json";
 import celadetBedirxan from "@/data/celadet-ali-bedirxan.json";
 import eliserKocgiri from "@/data/eliser-kocgiri.json";
@@ -8,6 +9,7 @@ export type BiographySection = { title?: string; content?: string };
 export type ImportedPerson = {
   id: string;
   name: string;
+  author?: string;
   slug: string;
   birth?: string;
   death?: string;
@@ -37,6 +39,7 @@ export function isCurrentArchiveEdition(slug: string): boolean {
 }
 
 const newArchivePeople: ImportedPerson[] = [
+  hesenZirek,
   {
     "id": "pdf-sureyya-bedirxan",
     "slug": "sureyya-bedirxan",
@@ -675,6 +678,7 @@ export function mergeImportedPeople<T extends { id: string; slug: string; name: 
   }
   for (const person of importedPeople) {
     const index = result.findIndex((entry) => matches(entry, person));
+    if (index >= 0 && person.slug === "hesen-zirek") result[index] = { ...result[index], ...person, id: result[index].id, slug: result[index].slug } as T;
     if (index >= 0 && person.slug === "dildar") result[index] = { ...result[index], ...dildarDateFields };
     if (index < 0) {
       result.push(person as unknown as T);
@@ -697,6 +701,9 @@ export function mergeImportedPerson<T extends {
   );
   if (!imported) return remote;
   if (!remote) return imported as unknown as T;
+  if (imported.slug === "hesen-zirek") {
+    return { ...remote, ...imported, id: remote.id, slug: remote.slug, media: (remote as T & { media?: ImportedPerson["media"] }).media } as T;
+  }
   if (isCurrentArchiveEdition(imported.slug) && !hasArchiveEdition(imported.slug, (remote as T & { archiveEdition?: string }).archiveEdition)) {
     return {
       ...remote,

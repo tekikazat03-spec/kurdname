@@ -48,6 +48,7 @@ type BiographySection = {
 type Person = {
   id: string;
   name: string;
+  author?: string;
   slug: string;
   birth?: string;
   death?: string;
@@ -176,6 +177,10 @@ export default async function PersonPage({
             <h1 className="mt-5 text-5xl font-light leading-tight tracking-[-0.04em] text-white sm:text-6xl lg:text-7xl">
               {person.name}
             </h1>
+
+            {person.author && (
+              <p className="mt-4 text-sm tracking-wide text-[#c9a66b]">Hazırlayan: {person.author}</p>
+            )}
 
             {(person.birth || person.death) && (
               <div className="mt-6 text-lg tracking-[0.08em] text-[#bdb4a3]">
