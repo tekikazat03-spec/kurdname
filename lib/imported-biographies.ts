@@ -591,7 +591,30 @@ const newArchivePeople: ImportedPerson[] = [
 ];
 const newArchiveSlugs = new Set(newArchivePeople.map(person => person.slug));
 
-export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).filter(old => !newArchivePeople.some(person => matches(old, person)))];
+const dildarDateSources = [
+  "Joyce Blau, Encyclopaedia Iranica, Dildar: https://www.iranicaonline.org/articles/deldar-yunes/",
+  "Koya Üniversitesi, Dildar’ın 100. doğum yılı konferansı: https://koyauniversity.org/node/158",
+  "Kurdisch Akademie, Dildar: https://kurdisch-akademie.de/kurden-lit-dildar",
+  "Kurdistan24, Dildar’ın Koyê’deki mezarı: https://www.kurdistan24.net/kmr/story/857663",
+];
+const dildarDateFields = { birth: "20 Şubat 1918", death: "1948" };
+const dildarDateNote = "Dildar 1948’de, otuz yaşında Hewlêr’de (Erbil) hayatını kaybetti. Koya Üniversitesi’nin anma konuşması Kasım 1948’i belirtir. Encyclopaedia Iranica 12 Ekim, Kurdisch Akademie 20 Ekim, Kurdistan24 ise 12 Kasım 1948 tarihini verir. Bu kaynaklar ölüm günü ve ayında uyuşmadığı için arşiv kaydında yalnızca yıl esas alınmıştır.";
+function addDildarDateSources(sources: string[] = []): string[] {
+  return [...sources, ...dildarDateSources.filter((source) => !sources.some((item) => item.includes(source.slice(source.indexOf("https://")))))];
+}
+function correctDildarArchive(record: ImportedPerson): ImportedPerson {
+  if (record.slug !== "dildar") return record;
+  return {
+    ...record,
+    ...dildarDateFields,
+    biography: record.biography?.map((section) => section.title === "Ölümü ve ardından bıraktığı miras"
+      ? { ...section, content: section.content?.replace(/^Dildar, 1948 yılında.*?20 Ekim 1948 tarihini belirtmektedir\./, dildarDateNote) }
+      : section),
+    sources: addDildarDateSources(record.sources),
+  };
+}
+
+export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map(correctDildarArchive).filter(old => !newArchivePeople.some(person => matches(old, person)))];
 
 
 function legacyHash(text: string): string {
@@ -651,7 +674,9 @@ export function mergeImportedPeople<T extends { id: string; slug: string; name: 
     }
   }
   for (const person of importedPeople) {
-    if (!result.some((entry) => matches(entry, person))) {
+    const index = result.findIndex((entry) => matches(entry, person));
+    if (index >= 0 && person.slug === "dildar") result[index] = { ...result[index], ...dildarDateFields };
+    if (index < 0) {
       result.push(person as unknown as T);
     }
   }
@@ -699,11 +724,27 @@ export function mergeImportedPerson<T extends {
   // Explicitly preserve any Firebase biography that is at least as detailed.
   const preferRevised = revisedSlugs.has(imported.slug) &&
     contentLength(imported.biography) > contentLength(remote.biography);
+  const biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
+  const sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  if (imported.slug === "dildar") {
+    const archiveDeath = imported.biography?.find((section) => section.title === "Ölümü ve ardından bıraktığı miras");
+    const deathSection = biography?.findIndex((section) => /ölüm|vefat/i.test(section.title ?? "")) ?? -1;
+    return {
+      ...imported,
+      ...remote,
+      ...dildarDateFields,
+      biography: biography === imported.biography || !archiveDeath ? biography : deathSection >= 0
+        ? biography?.map((section, index) => index === deathSection ? archiveDeath : section)
+        : [...(biography ?? []), archiveDeath],
+      shortBio: remote.shortBio?.trim() ? remote.shortBio : imported.shortBio,
+      sources: addDildarDateSources(sources),
+    } as T;
+  }
   return {
     ...imported,
     ...remote,
-    biography: preferRevised || !existingBiography ? imported.biography : remote.biography,
+    biography,
     shortBio: remote.shortBio?.trim() ? remote.shortBio : imported.shortBio,
-    sources: Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources,
+    sources,
   } as T;
 }
