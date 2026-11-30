@@ -733,8 +733,26 @@ export function mergeImportedPerson<T extends {
   // Explicitly preserve any Firebase biography that is at least as detailed.
   const preferRevised = revisedSlugs.has(imported.slug) &&
     contentLength(imported.biography) > contentLength(remote.biography);
-  const biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
+  let biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
   let sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  if (imported.slug === "seyh-ubeydullah-nehri") {
+    // Correct the known archival attribution without replacing independently edited sections.
+    const oldAttribution = "Dönemin Amerikan misyoneri Joseph Cochrane’e yazdığı mektupta (Eylül 1880) şu satırlar yer alır:";
+    const correctedAttribution = "Şêx Ubeydullah’ın Urmiye’deki Amerikalı misyoner hekim Joseph Plumb Cochran’a yazdığı 5 Ekim 1880 tarihli mektubun, dönemin diplomatik yazışmalarına eklenen İngilizce çevirisinden Türkçeye aktarılan bölüm şöyledir:";
+    biography = biography?.map((section) => section.content?.includes(oldAttribution)
+      ? { ...section, content: section.content.replace(oldAttribution, correctedAttribution) }
+      : section);
+    const staleCitation = "• İngiliz ve Amerikan misyoner/konsolos raporları (Joseph Cochrane vb.)";
+    const archivalSources = (imported.sources ?? []).filter((source) =>
+      source.includes("Mss Eur F112/611") || source.includes("SERIALSET-02030_00_00-031-0151-0000")
+    );
+    const next = (sources ?? []).filter((source) => source.trim() !== staleCitation);
+    for (const source of archivalSources) {
+      const url = source.split(" | ").at(-1);
+      if (url && !next.some((entry) => entry.includes(url))) next.push(source);
+    }
+    sources = next;
+  }
   // Refine the three reviewed bibliography links without losing other editor entries.
   if (imported.slug === "celadet-ali-bedirxan" || imported.slug === "leyla-bedirxan") {
     const reviewed = (imported.sources ?? []).filter((entry) =>
