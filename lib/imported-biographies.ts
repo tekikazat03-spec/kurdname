@@ -734,7 +734,21 @@ export function mergeImportedPerson<T extends {
   const preferRevised = revisedSlugs.has(imported.slug) &&
     contentLength(imported.biography) > contentLength(remote.biography);
   const biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
-  const sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  let sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  // Refine the three reviewed bibliography links without losing other editor entries.
+  if (imported.slug === "celadet-ali-bedirxan" || imported.slug === "leyla-bedirxan") {
+    const reviewed = (imported.sources ?? []).filter((entry) =>
+      /\| https:\/\/(?:www\.avestakitap\.com\/(?:banyas-1985|leyla)|pirtukenme\.com\/en\/products\/du-birayen[^ ]+)$/.test(entry)
+    );
+    const next = [...(sources ?? [])];
+    for (const entry of reviewed) {
+      const label = entry.split(" | ")[0].replace(/, ISBN 9786056794346$/, "");
+      const index = next.findIndex((value) => value.trim() === label || value.startsWith(label + " | ") || value.startsWith(label + ", ISBN "));
+      if (index < 0) next.push(entry);
+      else if (!/https?:\/\//.test(next[index])) next[index] = entry;
+    }
+    sources = next;
+  }
   if (imported.slug === "dildar") {
     const archiveDeath = imported.biography?.find((section) => section.title === "Ölümü ve ardından bıraktığı miras");
     const deathSection = biography?.findIndex((section) => /ölüm|vefat/i.test(section.title ?? "")) ?? -1;
