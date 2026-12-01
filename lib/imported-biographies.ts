@@ -676,6 +676,22 @@ function correctArjenEarlyPoems<T extends { biography?: BiographySection[]; sour
   };
 }
 
+const sivanEducationOriginal = "Balıkesir'deki yatılı lise eğitiminden sonra İstanbul Üniversitesi Tıp Fakültesinde öğrenim gördü.";
+const sivanEducationDocumented = "Yatılı okuduğu Balıkesir Lisesinden 1955’te mezun oldu. Ardından İstanbul Üniversitesi Tıp Fakültesinde öğrenim gördü. Çira dergisinde yayımlanan 1964 tarihli çalışma belgesinde, Dr. İsmet Soydan onu fakültenin 1961 mezunlarından biri olarak kaydeder.";
+function documentSivanEducation<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  return {
+    ...person,
+    biography: person.biography?.map((section) => section.title === "Eğitim hayatı" && section.content?.includes(sivanEducationOriginal)
+      ? { ...section, content: section.content.replace(sivanEducationOriginal, sivanEducationDocumented) }
+      : section),
+    sources: addDirectCitations(person.sources, [
+      { label: "Sait Kırmızıtoprak’ın Balıkesir Lisesi diploması (1955), Çira, sayı 8, s. 65", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=67" },
+      { label: "Dr. İsmet Soydan’ın 1964 tarihli çalışma belgesi ve tıp mezuniyeti kaydı, Çira, sayı 8, s. 66", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=68" },
+      { label: "Mahmûd Lewendî, Dr. Şivan, Çira, sayı 8 (1996), s. 59 vd.", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=61" },
+    ]),
+  };
+}
+
 const serifDeclarationOriginal = "1919 yılının sonlarına doğru ortaya çıkan bu diplomatik yakınlaşma, Kürt ve Ermeni temsilcilerinin ortak çıkarlar temelinde hareket edebileceğini gösteriyordu.";
 const serifDeclarationDocumented = "20 Kasım 1919 tarihli üst yazıda Şerîf Paşa ve Bogos Nubar Paşa’nın adları yer alır. Ekli ortak bildiride ise Kürt heyeti adına Şerîf Paşa, Ermeni Ulusal Heyeti adına Bogos Nubar Paşa ve Ermenistan Cumhuriyeti heyeti adına Hamo Ohanjanyan olmak üzere üç imzacı belirtilir. Bildiri, bağımsız bir Kürdistan ile birleşik ve bağımsız bir Ermenistan talep ediyordu. Tartışmalı toprakların hangi devlete bağlanacağı ve nihai sınırların çizilmesi Paris Barış Konferansı’nın kararına bırakılıyor, iki devlette de azınlıkların haklarına saygı gösterileceği bildiriliyordu.";
 function correctSerifDeclaration<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
@@ -721,6 +737,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "dr-sivan") return documentSivanEducation(record);
   if (record.slug === "serif-pasa") return correctSerifDeclaration(record);
   if (record.slug === "memduh-selim-bey") return correctMemduhJin(record);
   if (record.slug === "arjen-ari") return correctArjenEarlyPoems(record);
@@ -862,6 +879,11 @@ export function mergeImportedPerson<T extends {
     const corrected = correctQaziFlagCitation({ biography, sources });
     biography = corrected.biography;
     sources = corrected.sources;
+  }
+  if (imported.slug === "dr-sivan") {
+    const documented = documentSivanEducation({ biography, sources });
+    biography = documented.biography;
+    sources = documented.sources;
   }
   if (imported.slug === "serif-pasa") {
     const corrected = correctSerifDeclaration({ biography, sources });
