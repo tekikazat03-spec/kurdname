@@ -627,7 +627,7 @@ function addDildarArchiveSources(sources: string[] = []): string[] {
 }
 
 const cegerxwinBirthOpening = "Cegerxwîn, bugün Batman’ın Gercüş ilçesine bağlı Hesar (Hisar) köyünde,";
-const cegerxwinBirthNote = "Doğum yılı kaynaklarda farklıdır: Cegerxwîn, Ocak 1979’da Özgürlük Yolu’nda yayımlanan söyleşide doğum yılını 1900, doğum yerini Mardin’in Hesar köyü olarak belirtir. Keith Hitchins, Encyclopaedia Iranica’da 1903 yılını verir. Mardin ve Batman ifadeleri aynı köyün farklı dönemlerdeki idari bağlılığını yansıtır.";
+const cegerxwinBirthNote = "Doğum yılı kaynaklarda farklıdır: Cegerxwîn, Ocak 1979’da Özgürlük Yolu’nda yayımlanan söyleşide doğum yılını 1900, doğum yerini Mardin’in Hesar köyü olarak belirtir. Ibrahim Ibrahim’in aktardığı bir şiirinde ise Cegerxwîn 1903 yılını verir; Keith Hitchins de Encyclopaedia Iranica’da 1903’ü kaydeder. Mardin ve Batman ifadeleri aynı köyün farklı dönemlerdeki idari bağlılığını yansıtır.";
 function correctCegerxwinBirth<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
   return {
     ...person,
@@ -639,6 +639,7 @@ function correctCegerxwinBirth<T extends { biography?: BiographySection[]; sourc
     sources: addDirectCitations(person.sources, [
       { match: /Hitchins.*Jagar/i, label: "Keith Hitchins, Jagarḵwin (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/jagarkwin/" },
       { match: /Özgürlük Yolu.*1979/i, label: "Cegerxwîn ile söyleşi (Özgürlük Yolu, sayı 44, Ocak 1979)", url: "https://tustav.org/yayinlar/sureli_yayinlar/ozgurluk_yolu/oy_44.pdf#page=55" },
+      { label: "Ibrahim Ibrahim, Rengvedana Dîroka Kurdî di Helbestên Cegerxwîn de (Mardin Artuklu Üniversitesi, 2016), s. 1", url: "https://gcris.artuklu.edu.tr/server/api/core/bitstreams/3045fc5f-fa8e-4520-bf89-0739fc9b3e69/content#page=22" },
     ]),
   };
 }
