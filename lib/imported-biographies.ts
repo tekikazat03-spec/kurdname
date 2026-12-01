@@ -676,6 +676,22 @@ function correctArjenEarlyPoems<T extends { biography?: BiographySection[]; sour
   };
 }
 
+const memduhJinOriginal = "TÜSTAV'ın süreli yayınlar arşivine göre 1918'de yayımlanmaya başlayan Jîn dergisinin son beş sayısının yönetimini Memduh Selim üstlenmiştir. 2025 tarihli akademik araştırma, dergideki yazılarının Kürt düşünce tarihi açısından ayrıca incelenmesine olanak sağlamaktadır.";
+const memduhJinDocumented = "Memdûh Selîm, 1918’de yayımlanmaya başlayan Jîn’in dergi biçimindeki 21–25. sayılarında sorumlu müdür olarak görev yaptı. Jîn, 26. sayıdan itibaren haftalık gazete biçimine geçti. Şehmus Kurt, Mesut Arslan ve Ayhan Yıldız’ın incelediği 33. ve 36. sayıların künyelerinde de Memdûh Selîm sorumlu müdür olarak yer alır. Seîd Veroj, 36. sayıyı 21 Haziran 1920’ye tarihler. Yayının toplam kaç sayı çıktığı bilinmiyor.\n\nMemdûh Selîm, 2 Ekim 1919 tarihli 25. sayıda yayımlanan “İstanbul’da Kürd Amelesi” yazısında, İstanbul’daki Kürt hamalların çalışma koşullarını ve taşıma ücretlerini ele aldı. Yazı, M. Emin Bozarslan’ın yayına hazırladığı Jîn derlemesinin beşinci cildinde günümüz Türkçesiyle de okunabilir.";
+function correctMemduhJin<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  return {
+    ...person,
+    biography: person.biography?.map((section) => section.content?.includes(memduhJinOriginal)
+      ? { ...section, content: section.content.replace(memduhJinOriginal, memduhJinDocumented) }
+      : section),
+    sources: addDirectCitations(person.sources, [
+      { label: "Şehmus Kurt, Mesut Arslan ve Ayhan Yıldız, Jîn’in 33. ve 36. sayılarının künyeleri (PDF s. 5)", url: "https://dergipark.org.tr/tr/download/article-file/4777412#page=5" },
+      { label: "Seîd Veroj, Jîn’in dergiden gazeteye geçişi ve 36. sayının tarihi", url: "https://kovarabir.com/708/seid-veroj-jin-mecmuasinin-yayinlanmasi-uzerinden-104-yil-gecti/tr/" },
+      { label: "Memdûh Selîm, İstanbul’da Kürd Amelesi (Jîn, sayı 25), M. Emin Bozarslan’ın Türkçe aktarımı, cilt V, s. 1055", url: "https://kurdshop.net/content/upload/1/root/jin-cild-5-2.pdf#page=171" },
+    ]),
+  };
+}
+
 function correctDildarArchive(record: ImportedPerson): ImportedPerson {
   if (record.slug !== "dildar") return record;
   return {
@@ -689,6 +705,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "memduh-selim-bey") return correctMemduhJin(record);
   if (record.slug === "arjen-ari") return correctArjenEarlyPoems(record);
   if (record.slug === "qazi-muhammed") return correctQaziFlagCitation(record);
   return correctDildarArchive(record);
@@ -826,6 +843,11 @@ export function mergeImportedPerson<T extends {
   }
   if (imported.slug === "qazi-muhammed") {
     const corrected = correctQaziFlagCitation({ biography, sources });
+    biography = corrected.biography;
+    sources = corrected.sources;
+  }
+  if (imported.slug === "memduh-selim-bey") {
+    const corrected = correctMemduhJin({ biography, sources });
     biography = corrected.biography;
     sources = corrected.sources;
   }
