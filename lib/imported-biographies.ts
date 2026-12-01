@@ -120,7 +120,7 @@ const newArchivePeople: ImportedPerson[] = [
     "slug": "mir-bedirxan",
     "name": "Mîr Bedirxan Beg",
     "birth": "1800'lerin başı",
-    "death": "1867–1869 (kaynaklar farklı)",
+    "death": "1869, Şam (arşiv çalışmalarına göre)",
     "category": "Botan emiri",
     "aliases": [
       "Bedirxan Beg",
@@ -167,7 +167,7 @@ const newArchivePeople: ImportedPerson[] = [
       },
       {
         "title": "Sürgün yılları",
-        "content": "Bedirxan ve ailesi Botan'dan uzaklaştırıldı; İstanbul ve Girit sürgün sürecinin önemli duraklarıydı. Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.\n\nGirit'e sürgün, Bedirxan'ın hayatındaki uzun bir dönemi kapsar. Ailesinden çok sayıda kişi onunla birlikte Botan dışına çıkarıldı. Sürgün hem hanedanın eski yönetim merkezinden uzaklaştırılması hem de sonraki kuşakların farklı bir sosyal çevrede yetişmesi açısından önemlidir. Osmanlı idaresinin sürgündeki aileye yönelik düzenlemeleri ve aile üyelerinin geçim koşulları, Cabir Doğan ile David Barchard'ın çalışmalarında araştırılan konulardır.\n\nGirit sonrasında İstanbul'a dönmesi ve hayatının son bölümünü Şam'da geçirmesi, onun 1847 sonrasındaki yaşamının temel duraklarını oluşturur. Ölüm tarihinin 1867, 1868 veya 1869 olarak aktarılması, biyografi başlığında tek bir yılı zorla seçmemeyi gerektirir. Mezarı ve nakil süreçleri konusunda yerinde kayıt veya güvenilir arşiv belgesiyle desteklenmeyen ayrıntılar burada kesinleştirilmemiştir.\n\nBibliotheca Kurdica Barcelona’da BKB-151 numarasıyla kayıtlı 7 Şubat 1866 tarihli Farsça özel mektup, bu döneme kişisel bir pencere açar. Bedirxan mektupta ev halkının iyi olduğunu, Ramazan orucunu tuttuklarını ve yazışmayı sürdürmek istediğini anlatır. Metinde yazıldığı yer belirtilmez; katalog İstanbul’u olası yer olarak gösterir."
+        "content": "Bedirxan ve ailesi Botan'dan uzaklaştırıldı; İstanbul ve Girit sürgün sürecinin önemli duraklarıydı. Arşivlere dayanan çalışmalarda ölüm yılı için en güçlü destek 1869’dur. Cabir Doğan, Bedirxan’ın 1868’de yazdığı bir dilekçeyi ve ölümünün ardından ailesinin verdiği, 1 Mayıs 1869’a tarihlediği maaş dilekçesini aktarır. Temmuz 1869’daki resmî yazışmalar da maaşın aileye paylaştırılmasıyla ilgilidir. Doğan bu belgelerden hareketle Nisan 1869’u, Ahmet Kardam Haziran 1869’u, Barbara Henning ise 1869 yazını verir. Encyclopaedia Iranica’nın girişinde 1867, madde metninde 1868 yazılıdır. Bu nedenle burada Şam’da 1869’da öldüğü görüşüne öncelik verilir; ay ve gün kesinleştirilmez.\n\nGirit'e sürgün, Bedirxan'ın hayatındaki uzun bir dönemi kapsar. Ailesinden çok sayıda kişi onunla birlikte Botan dışına çıkarıldı. Sürgün hem hanedanın eski yönetim merkezinden uzaklaştırılması hem de sonraki kuşakların farklı bir sosyal çevrede yetişmesi açısından önemlidir. Osmanlı idaresinin sürgündeki aileye yönelik düzenlemeleri ve aile üyelerinin geçim koşulları, Cabir Doğan ile David Barchard'ın çalışmalarında araştırılan konulardır.\n\nGirit sonrasında İstanbul'a dönmesi ve hayatının son bölümünü Şam'da geçirmesi, onun 1847 sonrasındaki yaşamının temel duraklarını oluşturur. Mezarı Şam’ın Rukneddin semtindedir. Ahmet Kardam’a göre Celal Talabanî, Abdülhamid Derwîş ve Kemal Burkay’ın bağışlarıyla mezar daha sonra bir anıt mezara dönüştürülmüştür.\n\nBibliotheca Kurdica Barcelona’da BKB-151 numarasıyla kayıtlı 7 Şubat 1866 tarihli Farsça özel mektup, bu döneme kişisel bir pencere açar. Bedirxan mektupta ev halkının iyi olduğunu, Ramazan orucunu tuttuklarını ve yazışmayı sürdürmek istediğini anlatır. Metinde yazıldığı yer belirtilmez; katalog İstanbul’u olası yer olarak gösterir."
       },
       {
         "title": "Bedirxan ailesinin sonraki kuşakları",
@@ -180,6 +180,8 @@ const newArchivePeople: ImportedPerson[] = [
     ],
     "sources": [
       "Cabir Doğan, Cizre ve Bohtan Emiri Bedirhan Bey (1802–1869), doktora tezi: https://acikerisim.aku.edu.tr/items/7199b308-505e-4cb4-a532-d8e0ecfe61cf",
+      "Cabir Doğan, doktora tezinin Şam ve ölüm tarihi bölümü, s. 216–217 | https://acikerisim.aku.edu.tr/server/api/core/bitstreams/50223763-0852-4610-8939-d1c3685a42c7/content#page=237",
+      "Ahmet Kardam, Emir Bedir Khan: Exile Years, Studia Kurdica | https://www.etudeskurdes.org/article/emir-bedir-khan-exile-years/",
       "Mehmed Uzun, Encyclopaedia Iranica, Bedir Khan: https://www.iranicaonline.org/articles/bedir-khan-badr-khan-d/",
       "TDV İslâm Ansiklopedisi, Kürtler: https://islamansiklopedisi.org.tr/kurtler",
       "Barbara Henning, University of Bamberg Press, 2018: https://www.uni-bamberg.de/ubp/verlagsprogramm/neuerscheinungen/neuerscheinungen-2018/",
@@ -752,6 +754,8 @@ export function mergeImportedPeople<T extends { id: string; slug: string; name: 
   for (const person of importedPeople) {
     const index = result.findIndex((entry) => matches(entry, person));
     if (index >= 0 && person.slug === "hesen-zirek") result[index] = { ...result[index], ...person, id: result[index].id, slug: result[index].slug } as T;
+    const entry = result[index] as (T & { death?: string }) | undefined;
+    if (entry?.death === "1867–1869 (kaynaklar farklı)" && person.slug === "mir-bedirxan") result[index] = { ...entry, death: person.death };
     if (index >= 0 && person.slug === "dildar") result[index] = { ...result[index], ...dildarDateFields };
     if (index < 0) {
       result.push(person as unknown as T);
@@ -807,6 +811,19 @@ export function mergeImportedPerson<T extends {
     contentLength(imported.biography) > contentLength(remote.biography);
   let biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
   let sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  if (imported.slug === "mir-bedirxan") {
+    biography = biography?.map((section) => {
+      if (!section.content?.includes("Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.")) return section;
+      return { ...section, content: section.content.replace("Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.", "Arşivlere dayanan çalışmalarda ölüm yılı için en güçlü destek 1869’dur. Cabir Doğan, Bedirxan’ın 1868’de yazdığı bir dilekçeyi ve ölümünün ardından ailesinin verdiği, 1 Mayıs 1869’a tarihlediği maaş dilekçesini aktarır. Temmuz 1869’daki resmî yazışmalar da maaşın aileye paylaştırılmasıyla ilgilidir. Doğan bu belgelerden hareketle Nisan 1869’u, Ahmet Kardam Haziran 1869’u, Barbara Henning ise 1869 yazını verir. Encyclopaedia Iranica’nın girişinde 1867, madde metninde 1868 yazılıdır. Bu nedenle burada Şam’da 1869’da öldüğü görüşüne öncelik verilir; ay ve gün kesinleştirilmez.").replace("Ölüm tarihinin 1867, 1868 veya 1869 olarak aktarılması, biyografi başlığında tek bir yılı zorla seçmemeyi gerektirir. Mezarı ve nakil süreçleri konusunda yerinde kayıt veya güvenilir arşiv belgesiyle desteklenmeyen ayrıntılar burada kesinleştirilmemiştir.", "Mezarı Şam’ın Rukneddin semtindedir. Ahmet Kardam’a göre Celal Talabanî, Abdülhamid Derwîş ve Kemal Burkay’ın bağışlarıyla mezar daha sonra bir anıt mezara dönüştürülmüştür.") };
+    });
+    sources = addDirectCitations(sources, [
+      { label: "Cabir Doğan, doktora tezinin Şam ve ölüm tarihi bölümü, s. 216–217", url: "https://acikerisim.aku.edu.tr/server/api/core/bitstreams/50223763-0852-4610-8939-d1c3685a42c7/content#page=237" },
+      { label: "Ahmet Kardam, Emir Bedir Khan: Exile Years, Studia Kurdica", url: "https://www.etudeskurdes.org/article/emir-bedir-khan-exile-years/" },
+    ]);
+    if ((remote as T & { death?: string }).death === "1867–1869 (kaynaklar farklı)") {
+      return { ...imported, ...remote, death: imported.death, biography, sources };
+    }
+  }
   if (imported.slug === "qazi-muhammed") {
     const corrected = correctQaziFlagCitation({ biography, sources });
     biography = corrected.biography;
