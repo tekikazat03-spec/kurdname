@@ -643,6 +643,22 @@ function correctCegerxwinBirth<T extends { biography?: BiographySection[]; sourc
     ]),
   };
 }
+const arjenEarlyOriginal = "Arjen Arî’nin ilk dergi şiiri 1979 yılında Tîrêj’de yayımlandı. Fidan Berfe Mirhanoğlu’nun aktardığı bir söyleşide ise Arî, daha önce yazdığı bazı dizelerin bir bildiride basıldığını anlatır. Bu nedenle ilk şiirinin yayımlanması ile yazmaya başlaması aynı olay olarak görülmemelidir.";
+const arjenEarlyDocumented = "Arjen Arî’nin Tîrêj’de belgelenebilen erken şiirleri, 25 Mart 1980’de İzmir’de basılan ikinci sayının 56. sayfasında yer alır. Îro dîsa, Ev leşkerê rom ve Wer başlıklı üç şiir O. Dara imzasıyla yayımlanmıştır. Bêrîvan Saruhan bu şiirleri Arî’nin eserleri arasında kaydeder. Fidan Berfe Mirhanoğlu ilk dergi yayını için 1979 tarihinin anıldığını ve Arî’nin daha önce bir bildiride basılıp dağıtılan dizelerinden söz ettiğini aktarır. 1979 tarihli ilk sayının içindekiler listesinde Arjen Arî veya O. Dara adı görünmez. Bu yüzden 1980’deki sayıyı belgelenmiş bir erken yayın olarak göstermek, onu kesin biçimde ilk dergi yayını ilan etmekten daha isabetlidir.\n\nArî, 2010’da Kovara W’de yayımlanan yaşam anlatısında, 12 Eylül 1980’den önce Nusaybin Lisesinde edebiyat dersi verdiğini ve öğrencilerine Cegerxwîn’in şiirlerini okuduğunu anlatır. Aynı dergi dosyasında Elîxan Loran’ın söyleşisi ve Arî’nin el yazısıyla Efendino! şiiri de yer alır.";
+function correctArjenEarlyPoems<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  return {
+    ...person,
+    biography: person.biography?.map((section) => section.content?.includes(arjenEarlyOriginal)
+      ? { ...section, content: section.content.replace(arjenEarlyOriginal, arjenEarlyDocumented) }
+      : section),
+    sources: addDirectCitations(person.sources, [
+      { label: "Tîrêj, sayı 2 (25 Mart 1980), s. 56: O. Dara imzalı üç şiir, Paris Kürt Enstitüsü taraması", url: "https://bnk.institutkurde.org/images/pdf/7XU813S2R6.pdf#page=58" },
+      { label: "Tîrêj, sayı 1 (1979): Paris Kürt Enstitüsü, içindekiler ve künye", url: "https://bnk.institutkurde.org/catalogue/detail.php?pirtuk=1364" },
+      { label: "Kovara W, sayı 32 (Mayıs–Haziran 2010), s. 56–59: Arjen Arî’nin kendi yaşam anlatısı, el yazısı şiiri ve söyleşinin başlangıcı", url: "https://www.ensiklopediyakurdi.com/wp-content/uploads/2025/07/32.-Kovara-W.-ensiklopediyakurdi.com_.pdf#page=56" },
+    ]),
+  };
+}
+
 function correctDildarArchive(record: ImportedPerson): ImportedPerson {
   if (record.slug !== "dildar") return record;
   return {
@@ -655,7 +671,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
   };
 }
 
-export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map(correctDildarArchive).filter(old => !newArchivePeople.some(person => matches(old, person)))];
+export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => record.slug === "arjen-ari" ? correctArjenEarlyPoems(record) : correctDildarArchive(record)).filter(old => !newArchivePeople.some(person => matches(old, person)))];
 
 
 function legacyHash(text: string): string {
@@ -772,6 +788,11 @@ export function mergeImportedPerson<T extends {
     contentLength(imported.biography) > contentLength(remote.biography);
   let biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
   let sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  if (imported.slug === "arjen-ari") {
+    const corrected = correctArjenEarlyPoems({ biography, sources });
+    biography = corrected.biography;
+    sources = corrected.sources;
+  }
   if (imported.slug === "seyh-ubeydullah-nehri") {
     // Correct the known archival attribution without replacing independently edited sections.
     const oldAttribution = "Dönemin Amerikan misyoneri Joseph Cochrane’e yazdığı mektupta (Eylül 1880) şu satırlar yer alır:";
