@@ -676,6 +676,22 @@ function correctArjenEarlyPoems<T extends { biography?: BiographySection[]; sour
   };
 }
 
+const serifDeclarationOriginal = "1919 yılının sonlarına doğru ortaya çıkan bu diplomatik yakınlaşma, Kürt ve Ermeni temsilcilerinin ortak çıkarlar temelinde hareket edebileceğini gösteriyordu.";
+const serifDeclarationDocumented = "20 Kasım 1919 tarihli üst yazıda Şerîf Paşa ve Bogos Nubar Paşa’nın adları yer alır. Ekli ortak bildiride ise Kürt heyeti adına Şerîf Paşa, Ermeni Ulusal Heyeti adına Bogos Nubar Paşa ve Ermenistan Cumhuriyeti heyeti adına Hamo Ohanjanyan olmak üzere üç imzacı belirtilir. Bildiri, bağımsız bir Kürdistan ile birleşik ve bağımsız bir Ermenistan talep ediyordu. Tartışmalı toprakların hangi devlete bağlanacağı ve nihai sınırların çizilmesi Paris Barış Konferansı’nın kararına bırakılıyor, iki devlette de azınlıkların haklarına saygı gösterileceği bildiriliyordu.";
+function correctSerifDeclaration<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  return {
+    ...person,
+    biography: person.biography?.map((section) => section.content?.includes(serifDeclarationOriginal)
+      ? { ...section, content: section.content.replace(serifDeclarationOriginal, serifDeclarationDocumented) }
+      : section),
+    sources: addDirectCitations(person.sources, [
+      { label: "20 Kasım 1919 ortak bildirisi: Najat Abdulla-Ali’nin tezinde Fransızca belge metni, s. 429", url: "https://bnk.institutkurde.org/images/pdf/DNSAH3451Y.pdf#page=431" },
+      { label: "Aynı bildiriye eşlik eden iki isimli üst yazı, s. 428", url: "https://bnk.institutkurde.org/images/pdf/DNSAH3451Y.pdf#page=430" },
+      { label: "Sedat Ulugana, üç imzacıyı belirten Ermeni Devrimci Federasyonu arşiv kaydı, s. 54", url: "https://dergipark.org.tr/tr/download/article-file/5686271#page=24" },
+    ]),
+  };
+}
+
 const memduhJinOriginal = "TÜSTAV'ın süreli yayınlar arşivine göre 1918'de yayımlanmaya başlayan Jîn dergisinin son beş sayısının yönetimini Memduh Selim üstlenmiştir. 2025 tarihli akademik araştırma, dergideki yazılarının Kürt düşünce tarihi açısından ayrıca incelenmesine olanak sağlamaktadır.";
 const memduhJinDocumented = "Memdûh Selîm, 1918’de yayımlanmaya başlayan Jîn’in dergi biçimindeki 21–25. sayılarında sorumlu müdür olarak görev yaptı. Jîn, 26. sayıdan itibaren haftalık gazete biçimine geçti. Şehmus Kurt, Mesut Arslan ve Ayhan Yıldız’ın incelediği 33. ve 36. sayıların künyelerinde de Memdûh Selîm sorumlu müdür olarak yer alır. Seîd Veroj, 36. sayıyı 21 Haziran 1920’ye tarihler. Yayının toplam kaç sayı çıktığı bilinmiyor.\n\nMemdûh Selîm, 2 Ekim 1919 tarihli 25. sayıda yayımlanan “İstanbul’da Kürd Amelesi” yazısında, İstanbul’daki Kürt hamalların çalışma koşullarını ve taşıma ücretlerini ele aldı. Yazı, M. Emin Bozarslan’ın yayına hazırladığı Jîn derlemesinin beşinci cildinde günümüz Türkçesiyle de okunabilir.";
 function correctMemduhJin<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
@@ -705,6 +721,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "serif-pasa") return correctSerifDeclaration(record);
   if (record.slug === "memduh-selim-bey") return correctMemduhJin(record);
   if (record.slug === "arjen-ari") return correctArjenEarlyPoems(record);
   if (record.slug === "qazi-muhammed") return correctQaziFlagCitation(record);
@@ -843,6 +860,11 @@ export function mergeImportedPerson<T extends {
   }
   if (imported.slug === "qazi-muhammed") {
     const corrected = correctQaziFlagCitation({ biography, sources });
+    biography = corrected.biography;
+    sources = corrected.sources;
+  }
+  if (imported.slug === "serif-pasa") {
+    const corrected = correctSerifDeclaration({ biography, sources });
     biography = corrected.biography;
     sources = corrected.sources;
   }
