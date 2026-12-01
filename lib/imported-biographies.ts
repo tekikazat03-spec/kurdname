@@ -715,11 +715,15 @@ function correctMemduhJin<T extends { biography?: BiographySection[]; sources?: 
     ...person,
     biography: person.biography?.map((section) => section.content?.includes(memduhJinOriginal)
       ? { ...section, content: section.content.replace(memduhJinOriginal, memduhJinDocumented) }
-      : section),
+      : section.content?.includes("1930 tarihli Vakit gazetesi de Memduh Selim’i Xoybûn’un genel sekreteri olarak tanımlar [13].")
+        ? { ...section, content: section.content.replace("1930 tarihli Vakit gazetesi de Memduh Selim’i Xoybûn’un genel sekreteri olarak tanımlar [13].", "Vakit gazetesi, 8 Eylül 1930 tarihli sayısında Memduh Selim’i Xoybûn’un genel sekreteri olarak tanıttı. Bu haber, gazetenin o tarihte ona atfettiği görevi gösterir; göreve ne zaman başladığını tek başına belgelemiyor.") }
+        : section),
     sources: addDirectCitations(person.sources, [
       { label: "Şehmus Kurt, Mesut Arslan ve Ayhan Yıldız, Jîn’in 33. ve 36. sayılarının künyeleri (PDF s. 5)", url: "https://dergipark.org.tr/tr/download/article-file/4777412#page=5" },
       { label: "Seîd Veroj, Jîn’in dergiden gazeteye geçişi ve 36. sayının tarihi", url: "https://kovarabir.com/708/seid-veroj-jin-mecmuasinin-yayinlanmasi-uzerinden-104-yil-gecti/tr/" },
       { label: "Memdûh Selîm, İstanbul’da Kürd Amelesi (Jîn, sayı 25), M. Emin Bozarslan’ın Türkçe aktarımı, cilt V, s. 1055", url: "https://kurdshop.net/content/upload/1/root/jin-cild-5-2.pdf#page=171" },
+      { label: "Vakit, 8 Eylül 1930, s. 2: Memduh Selim’in görevi hakkında gazetenin aktarımı (İstanbul Üniversitesi arşivi)", url: "https://nek.istanbul.edu.tr/ekos/GAZETE/vakit/vakit_1930/vakit_1930_eylul_/vakit_1930_eylul_8_.pdf#page=2" },
+      { match: /^\[9\].*Yitik Bir Aşkın Gölgesinde/, label: "Mehmed Uzun, Yitik Bir Aşkın Gölgesinde (Siya Evînê), Sel Yayıncılık ve okuma parçası", url: "https://www.selyayincilik.com/kitap/yitik-bir-askin-golgesinde-1684" },
     ]),
   };
 }
