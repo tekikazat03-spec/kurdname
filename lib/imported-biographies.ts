@@ -604,8 +604,43 @@ const dildarDateSources = [
 ];
 const dildarDateFields = { birth: "20 Şubat 1918", death: "1948" };
 const dildarDateNote = "Dildar 1948’de, otuz yaşında Hewlêr’de (Erbil) hayatını kaybetti. Koya Üniversitesi’nin anma konuşması Kasım 1948’i belirtir. Encyclopaedia Iranica 12 Ekim, Kurdisch Akademie 20 Ekim, Kurdistan24 ise 12 Kasım 1948 tarihini verir. Bu kaynaklar ölüm günü ve ayında uyuşmadığı için arşiv kaydında yalnızca yıl esas alınmıştır.";
-function addDildarDateSources(sources: string[] = []): string[] {
-  return [...sources, ...dildarDateSources.filter((source) => !sources.some((item) => item.includes(source.slice(source.indexOf("https://")))))];
+type DirectCitation = { match?: RegExp; label: string; url: string };
+function addDirectCitations(sources: string[] = [], citations: DirectCitation[]): string[] {
+  const next = [...sources];
+  for (const { match, label, url } of citations) {
+    if (next.some((entry) => entry.includes(url))) continue;
+    const index = match ? next.findIndex((entry) => match.test(entry) && !/https?:\/\//.test(entry)) : -1;
+    if (index >= 0) next[index] = `${next[index].trim()} | ${url}`;
+    else next.push(`${label} | ${url}`);
+  }
+  return next;
+}
+
+function addDildarArchiveSources(sources: string[] = []): string[] {
+  const withDates = [...sources, ...dildarDateSources.filter((source) => !sources.some((item) => item.includes(source.slice(source.indexOf("https://")))))];
+  return addDirectCitations(withDates, [
+    { match: /Diary Between Biographies and Novelism/i, label: "Abdulah ve Ghareeb, Dildar’ın günlükleri üzerine çalışma (Koya Üniversitesi, 2019)", url: "https://jhss.koyauniversity.org/index.php/jhss/article/view/149" },
+    { match: /Dîwanî Dildar/i, label: "Dîwanî Dildar (VejinBooks, dijital metin)", url: "https://books.vejin.net/ck/book/36" },
+    { label: "Ey Reqîb (Soranî metin, VejinBooks)", url: "https://books.vejin.net/ck/text/4278" },
+    { label: "Dildar’ın Koyêli kitapçı Dılzar’a manzum mektubu (Soranî metin, VejinBooks)", url: "https://books.vejin.net/ck/text/4276" },
+  ]);
+}
+
+const cegerxwinBirthOpening = "Cegerxwîn, bugün Batman’ın Gercüş ilçesine bağlı Hesar (Hisar) köyünde,";
+const cegerxwinBirthNote = "Doğum yılı kaynaklarda farklıdır: Cegerxwîn, Ocak 1979’da Özgürlük Yolu’nda yayımlanan söyleşide doğum yılını 1900, doğum yerini Mardin’in Hesar köyü olarak belirtir. Keith Hitchins, Encyclopaedia Iranica’da 1903 yılını verir. Mardin ve Batman ifadeleri aynı köyün farklı dönemlerdeki idari bağlılığını yansıtır.";
+function correctCegerxwinBirth<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  return {
+    ...person,
+    biography: person.biography?.map((section) => {
+      const content = section.content?.replace(/Cegerxwîn, 1903 yılında Batman['’]ın Gercüş köyünde,/, cegerxwinBirthOpening);
+      if (content === undefined || content === section.content) return section;
+      return { ...section, content: content.replace(/(Gerçek adı Şêxmûs Hesen['’]di\.)/, `$1\n\n${cegerxwinBirthNote}`) };
+    }),
+    sources: addDirectCitations(person.sources, [
+      { match: /Hitchins.*Jagar/i, label: "Keith Hitchins, Jagarḵwin (Encyclopaedia Iranica)", url: "https://www.iranicaonline.org/articles/jagarkwin/" },
+      { match: /Özgürlük Yolu.*1979/i, label: "Cegerxwîn ile söyleşi (Özgürlük Yolu, sayı 44, Ocak 1979)", url: "https://tustav.org/yayinlar/sureli_yayinlar/ozgurluk_yolu/oy_44.pdf#page=55" },
+    ]),
+  };
 }
 function correctDildarArchive(record: ImportedPerson): ImportedPerson {
   if (record.slug !== "dildar") return record;
@@ -615,7 +650,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
     biography: record.biography?.map((section) => section.title === "Ölümü ve ardından bıraktığı miras"
       ? { ...section, content: section.content?.replace(/^Dildar, 1948 yılında.*?20 Ekim 1948 tarihini belirtmektedir\./, dildarDateNote) }
       : section),
-    sources: addDildarDateSources(record.sources),
+    sources: addDildarArchiveSources(record.sources),
   };
 }
 
@@ -697,6 +732,7 @@ export function mergeImportedPerson<T extends {
   shortBio?: string;
   sources?: string[];
 }>(remote: T | null, requestedSlug: string): T | null {
+  if (remote?.slug === "cigerxw-n") return correctCegerxwinBirth(remote);
   const imported = importedPeople.find((person) =>
     [person.slug, person.name, ...person.aliases].some((value) => normalizeName(value) === normalizeName(requestedSlug)) ||
     (remote !== null && matches(remote, person))
@@ -778,7 +814,7 @@ export function mergeImportedPerson<T extends {
         ? biography?.map((section, index) => index === deathSection ? archiveDeath : section)
         : [...(biography ?? []), archiveDeath],
       shortBio: remote.shortBio?.trim() ? remote.shortBio : imported.shortBio,
-      sources: addDildarDateSources(sources),
+      sources: addDildarArchiveSources(sources),
     } as T;
   }
   return {
