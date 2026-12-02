@@ -39,6 +39,115 @@ export function isCurrentArchiveEdition(slug: string): boolean {
 }
 
 const newArchivePeople: ImportedPerson[] = [
+  {
+  "id": "archive-haco-aga",
+  "slug": "haco-aga",
+  "name": "Haco Ağa (Haco Axayê Hevêrkan)",
+  "birth": "19. yüzyılın ikinci yarısı (kesin değil)",
+  "death": "Nisan 1940",
+  "category": "Aşiret lideri ve siyasi şahsiyet",
+  "aliases": [
+    "Haco Ağa",
+    "Hajo Agha",
+    "Hacho Agha",
+    "III. Haco",
+    "Haco Axayê Hevêrkan",
+    "Haco Axayê Heverkan"
+  ],
+  "tags": [
+    "Hevêrkan",
+    "Xoybûn",
+    "Cezîre",
+    "Kürt siyasi tarihi"
+  ],
+  "shortBio": "Hevêrkan konfederasyonunun önde gelen liderlerinden, 1926 yılında Suriye’ye geçen ve 1927’de Xoybûn’un kuruluşuna katılan Kürt siyasi şahsiyeti. Fransız mandası döneminde Cezîre’nin toplumsal, ekonomik ve siyasi dönüşümünde rol oynamıştır.",
+  "originalFileName": "KURDNAME tarihsel araştırma",
+  "sourceKind": "research",
+  "importedAt": "2026-12-02",
+  "importFormatVersion": 1,
+  "legacyBiographyHash": "haco-aga-2026-12-02",
+  "biography": [
+    {
+      "title": "Tarihsel kişiliği",
+      "content": "III. Haco olarak da anılan Haco Ağa’nın hayatı, Osmanlı taşra düzeni ile modern ulus devletlerin kuruluşu arasındaki geçişi yansıtır. Midyat çevresindeki yerel liderlik mücadelesinden Suriye’deki bölgesel siyasete uzanan kariyeri, aşiret yönetimi, devlet otoritesi, sınırların oluşumu ve Kürt ulusal örgütlenmesi arasındaki ilişkileri görünür kılar. Onu yalnızca bir aşiret reisi veya yalnızca bir milliyetçi örgüt üyesi olarak değerlendirmek, yaşamındaki farklı evreleri açıklamakta yetersiz kalır.\n\nHaco’nun bağlı bulunduğu toplumsal çevre, modern siyasi partilerin henüz kırsal toplumda güçlü bir kurumsal tabana sahip olmadığı bir dünyaydı. Bu nedenle şahsi ilişkiler, aile dayanışması ve yerel nüfuz siyasi örgütlenmenin önemli bileşenleri olarak kaldı. 1920’lerin ikinci yarısında Xoybûn’a katılması bu birikimi yeni bir siyasi çerçeveye taşıdı."
+    },
+    {
+      "title": "Doğumu, ailesi ve adlandırma",
+      "content": "Haco Ağa’nın kesin doğum günü ve doğum yılı konusunda kaynaklar yeterince açık değildir. Bu kayıtta belirli bir yıl, köy veya ebeveyn adı kesin bir nüfus kaydıyla desteklenmediğinden kullanılmamıştır. Avrupa dillerindeki Hajo ve Hacho yazımları ile Türkçe Haco Ağa ve Kürtçe Haco Axayê Hevêrkan ifadeleri aynı tarihsel şahsiyeti anlatır.\n\nMartin van Bruinessen’in Hevêrkan üzerine araştırmasında III. Haco adı kullanılır. Bu numaralandırma, konfederasyonun önde gelen ailesinde tekrarlanan isimlerin birbirine karıştırılmasını önlemek bakımından önemlidir. Araştırmada Mala Osman adıyla anılan ailenin kısmi soyağacı yer alır. Ancak kısmi bir aile şeması, çocukluk ve eğitim yıllarına ilişkin eksik bilgileri kendiliğinden tamamlamaz. Bu nedenle aileye ilişkin sözlü rivayetler ile çağdaş kayıtların birbirinden ayrılması gerekir."
+    },
+    {
+      "title": "Tur Abdin coğrafyası ve Hevêrkan",
+      "content": "Hevêrkan’ın tarihsel yurdu, Mardin ile Cizre arasındaki Tur Abdin çevresidir. Midyat ve yakınındaki kırsal yerleşimler, farklı dil ve inanç topluluklarının uzun süre bir arada yaşadığı bir alan oluşturuyordu. Tarım, hayvancılık ve yerel ticaret, aşiret ilişkilerinin ekonomik zeminini meydana getiriyordu.\n\nHevêrkan tek bir soy çizgisinden gelen, değişmez bir topluluk değildi. Konfederasyon niteliği, farklı yerel grupların kendi liderlerini koruyabilmesine ve ortak bir üst otoriteyle ilişki kurabilmesine imkân veriyordu. Müslüman Kürtler, Êzidîler ve Hristiyan toplulukların ilişkileri bu bağlamda incelenmelidir. Bir konfederasyon reisinin etkisi bütün üyeler üzerinde sürekli ve mutlak değildi; bağlılıklar ekonomik koşullara, güvenlik ihtiyacına ve rekabet eden liderlere göre değişebiliyordu."
+    },
+    {
+      "title": "Osmanlı’dan Cumhuriyet’e geçiş",
+      "content": "Haco’nun gençlik ve yetişkinlik dönemlerinin ayrıntıları eksik olmakla birlikte, onun yükseldiği çevre Osmanlı merkeziyetçiliğinin taşra üzerindeki etkisinin arttığı bir dönemden geçmişti. Yerel yöneticiler ve aşiret ileri gelenleri arasındaki ilişkiler, vergi, güvenlik ve siyasi sadakat meseleleri etrafında şekilleniyordu.\n\nBirinci Dünya Savaşı, bu düzeni ağır biçimde sarstı. Bölgenin Hristiyan halkları kitlesel tehcir ve şiddete maruz kaldı; savaşın ardından eski idari dengeler çözüldü. Hevêrkan içerisindeki yerel himaye ve çatışma ilişkileri bu geniş tarihsel ortamdan ayrı düşünülemez. Haco’nun kendisine ilişkin kanıtlanmamış kurtarma veya şiddet anlatıları ise kesin kişisel eylemler olarak kayda geçirilmemelidir."
+    },
+    {
+      "title": "Ali Batî sonrası liderlik rekabeti",
+      "content": "Van Bruinessen, konfederasyon tarihini aktarırken Elik adıyla da bilinen liderin 1919’da öldürülmesinin ardından ortak otoritenin parçalanmasına dikkat çeker. Çelebi ve Serhan’ın çevresinde toplanan gruplar ile III. Haco’yu tanıyan kesimler arasında yeni bir siyasi denge ortaya çıktı. Bazı yerel gruplar ise bağımsız kaldı.\n\nBu dönemde liderlik yalnızca mirasla kazanılan bir makam değildi. Yerleşimlerin hangi liderin korumasını tercih ettiği, aileler arasındaki anlaşmazlıklar ve kaynakların paylaşımı otoritenin yeniden oluşmasında etkiliydi. Haco’nun yükselişi de konfederasyonun bütününün bir anda kendisine bağlanması anlamına gelmedi. Rakipleri varlıklarını sürdürdü; Haco farklı alt topluluklarda destek edinerek konumunu genişletti."
+    },
+    {
+      "title": "1925 hareketi ve siyasi tutum",
+      "content": "Şeyh Said öncülüğündeki 1925 ayaklanması sırasında Haco’nun tutumu, sonraki Xoybûn faaliyetlerinden farklıydı. Van Bruinessen’in anlatısına göre hükümetin çağrısına uyan Hevêrkan kesimleri içinde yer aldı fakat ayaklananlarla doğrudan karşılaşmaktan kaçındı. Bu anlatı, Haco’nun o dönemde ayaklanmanın liderlerinden biri olarak gösterilmesini desteklemez.\n\nAraştırmacıların Haco’nun neden bu yolu seçtiğine ilişkin yorumları, kesin olarak belgelenmiş kişisel niyetlerden ayrılmalıdır. Yerel otoritesini korumak, siyasi riskleri sınırlamak ve rakipleriyle ilişkilerini gözetmek olası açıklamalar olsa da bunlar doğrudan kendi ifadeleriyle doğrulanmış değildir. 1925’in ardından merkezi yönetimle ilişkileri değişmiş ve ertesi yıl açık çatışmaya dönüşmüştür."
+    },
+    {
+      "title": "1926 kırılması ve ayaklanma",
+      "content": "1926 baharında Haco’nun merkezi yönetimle karşı karşıya gelmesi yaşamının en önemli dönüm noktasıdır. Midyat ve çevresinde ortaya çıkan silahlı ayaklanma, daha geniş bir aşiret dayanışması oluşturma girişimiyle bağlantılıydı. Bununla birlikte diğer aşiretlerin tamamı Haco’nun etrafında birleşmedi.\n\nVan Bruinessen ayaklanmanın nedenlerinin tam olarak aydınlatılamadığını belirtir. 1925 sonrasındaki devlet politikalarının etkisi, önceki yerel rekabetler ve siyasi örgütlenme arayışları birlikte değerlendirilmelidir. Hareketin başarısız olması üzerine Haco Suriye’ye çekildi. Bu gelişme, Türkiye’deki eski liderlik alanının kaybedilmesiyle birlikte sınırın güneyinde yeni bir toplumsal ve siyasi çevre kurulmasına yol açtı."
+    },
+    {
+      "title": "Sınırın oluşumu ve göçün anlamı",
+      "content": "Türkiye ile Fransız mandası altındaki Suriye arasındaki sınır, önceden yakın ekonomik ve akrabalık ilişkileri içindeki yerleşimleri farklı idari sistemlere ayırdı. Haco’nun göçü bu değişimin kişisel bir örneği olmakla beraber, kendisine bağlı ailelerin yaşam düzenini de etkiledi.\n\nGöç edenlerin barınma, arazi edinme ve geçim ihtiyaçları yeni bir siyasi ilişki ağını gerekli kılıyordu. Sınırın güneyindeki yerel topluluklar ise yeni gelenlerle toprak ve otorite paylaşımı konusunda farklı tutumlar geliştirebiliyordu. Bu nedenle Suriye’ye geçiş yalnızca bir sürgün anlatısı değil, toplumsal yeniden yapılanma süreci olarak da ele alınmalıdır."
+    },
+    {
+      "title": "Fransız manda yönetimiyle ilişkiler",
+      "content": "Haco’nun Suriye’de konum kazanması, Fransız yönetiminin kuzeydoğudaki yerel aktörlerle geliştirdiği ilişkilerle yakından bağlantılıydı. Fransızlar idari nüfuzlarını genişletmeye çalışırken, göç etmiş aşiret liderleri yerleşim ve güvenlik konusunda yeni güvenceler arıyordu. Arap Tay ve Kürt Miran çevreleriyle ilişkiler de bu dönemin yerel siyasetinin parçasıydı.\n\nBu ilişkinin tarafları aynı hedeflere sahip değildi. Manda yönetiminin önceliği kendi idari ve stratejik çıkarlarıydı; Haco’nun faaliyetleri ise aşiret mensuplarının geleceği, kendi nüfuzu ve Kürt siyasi örgütlenmesi gibi farklı amaçları içeriyordu. Fransız desteği sağladığı imkânlar kadar, Haco’nun yerel rakipleri ve bazı Kürt aydınları nezdinde eleştirilmesine de zemin hazırladı."
+    },
+    {
+      "title": "Tirbê Spî ve ekonomik dönüşüm",
+      "content": "Fuccaro’nun araştırmasına göre Haco, 1926’da yaklaşık dört yüz aileyle Suriye’ye geçti. 1927’de Tirbê Spî’de (Qubur el-Bid) sürekli yerleşim hakkı elde etti; 1931’de Hasekê’deki konumu güçlendi. Bu tarihte nüfuz ettiği tarımsal mülklerin on dört köye ulaştığı belirtilir.\n\nYerleşik tarımın gelişmesi, aşiret mensuplarının hayatını ve liderlik ilişkilerini değiştirdi. Arazi sahibi olmak, üretimden gelir elde etmek ve yerel idareyle ilişki kurmak, geleneksel aşiret liderliğine yeni ekonomik araçlar ekledi. Bu dönüşüm her topluluk için aynı sonucu doğurmadı. Mülkiyetin belirli aileler etrafında yoğunlaşması ile yerel halkın çıkarları arasındaki farklılıklar da hesaba katılmalıdır."
+    },
+    {
+      "title": "Xoybûn’un kuruluşu",
+      "content": "1927 Ekiminde Lübnan’da kurulan Xoybûn, Kürt siyasi örgütlenmesinin sürgün koşullarında yeniden biçimlendiği bir dönemin ürünüdür. Haco Ağa kuruluş sürecine katılan aşiret liderlerinden biriydi. Örgüt, Osmanlı sonrası farklı siyasi tecrübelerden gelen kişileri Kürt ulusal hedefleri etrafında bir araya getirmeye çalıştı.\n\nHaco’nun örgütle ilişkisini önemli kılan husus, kırsal topluluklarla şehirli siyasi çevreler arasında kurabileceği bağlantılardı. Aşiretlerin örgütsel yapıya katılması, ulusal kimliğin yalnızca aydın çevrelerinin tartışma konusu olarak kalmaması bakımından önemliydi. Ancak geleneksel liderlerin ve eğitimli siyasi kadroların öncelikleri her zaman örtüşmüyordu."
+    },
+    {
+      "title": "Ağrı hareketiyle bağlantısı",
+      "content": "Xoybûn, Ağrı merkezli hareketin siyasi örgütlenmesinde etkiliydi. Haco’nun adı bu dönemde Suriye sınırındaki faaliyetler ve aşiretler arası ilişkiler bağlamında geçmektedir. Van Bruinessen, Haco’nun Ağrı’daki mücadeleye destek amacı taşıyan sınır ötesi girişimlerinden söz eder.\n\nHaco’nun Ağrı’daki komuta yapısının başında bulunduğunu ileri sürmek için yeterli dayanak yoktur. İhsan Nuri Paşa’nın sahadaki rolü ile Haco’nun Suriye merkezli faaliyetleri ayrı değerlendirilmelidir. Bu ayrım Xoybûn’un siyasi ağının farklı bölgelerde farklı biçimlerde işlediğini anlamayı kolaylaştırır."
+    },
+    {
+      "title": "Kürt aydınları ve kültürel çevreler",
+      "content": "Xoybûn çevresinde Celadet Alî Bedirxan gibi aydınlarla aşiret liderleri ortak siyasi meseleler etrafında buluştu. 1930’larda Kürtçe basın ve edebiyat, sürgün çevrelerinde ulusal kimliğin tartışıldığı önemli alanlar haline geldi. Hawar dergisi bu kültürel dönüşümün başlıca örneklerindendir.\n\nFuccaro, Haco’nun Hawar çevresindeki kültürel canlanmaya katıldığını belirtir. Bu katılım onun doğrudan dilbilimci veya derginin kurucusu olduğu anlamına gelmez. Haco’nun kültürel faaliyetleri toplumsal nüfuzu ve siyasi ilişkileri bağlamında anlaşılmalıdır. Belirli bir metnin yazarlığı veya maddi katkının miktarı, ilgili sayı ya da belge bulunmadan kesinleştirilmemelidir."
+    },
+    {
+      "title": "Şengal ile ilişkiler",
+      "content": "Fransız arşivlerine dayanan sınır oluşumu araştırmaları, Haco’nun Kürt ulusal düşüncesinin aşiretler arasında yayılmasına yönelik çalışmalarının Suriye Cezîresi ile sınırlı kalmadığını, Şengal çevresine de uzandığını kaydeder.\n\nŞengal’in Êzidî topluluklarının kendine özgü dini kurumları ve yerel siyasi ilişkileri bulunuyordu. Bu toplulukların tamamını tek bir siyasi tutuma sahipmiş gibi değerlendirmek yanlış olur. Haco’nun temasları, sınırların yeni oluştuğu dönemde farklı bölgelerdeki toplumsal ağların devam ettiğini gösteren örneklerdendir."
+    },
+    {
+      "title": "1936–1938 Cezîre özerklik hareketi",
+      "content": "Fransa ile Suriye arasındaki 1936 antlaşması görüşmeleri, manda rejiminin sona ermesi ihtimalini gündeme getirdi. Cezîre’deki bazı Kürt ve Hristiyan ileri gelenleri, yeni merkezi yönetim içerisinde bölgenin özel bir statüye sahip olmasını savundu. Haco bu bölgesel hareketin önde gelen isimleri arasındaydı.\n\n1938 tarihli Cezîre manifestosuna ilişkin akademik aktarımlar, özel idari statü ve uluslararası güvence taleplerini ortaya koyar. Hareketin bu aşamadaki talepleri Suriye vatandaşlığını reddetmekten ziyade ülke içinde belirli idari ve güvenlik güvenceleri elde etmeye yönelikti. Bu nedenle Xoybûn’un Türkiye’ye dönük bağımsızlık hedefleriyle Cezîre’nin bölgesel taleplerini birbirine eşitlemek doğru değildir."
+    },
+    {
+      "title": "Kürt-Hristiyan siyasi iş birliği",
+      "content": "Cezîre hareketinde çeşitli Kürt ve Hristiyan ileri gelenlerinin ortaklaşması, farklı toplulukların yeni merkezi idare karşısındaki kaygılarıyla ilişkiliydi. Bununla beraber ittifak bütün Kürtleri veya bütün Hristiyanları temsil etmiyordu. Merkezi yönetimle bütünleşmeyi savunan yerel aktörler de vardı.\n\nİttifakın 1938’e doğru çözülmesi, ortak taleplerin kalıcı bir siyasi birlik oluşturmak için yeterli olmadığını gösterdi. Haco, manda yönetimiyle bağlarını sürdürdü. Hareketin değerlendirilmesinde yerel toplulukların çıkarları ile Fransız yönetiminin politikaları ayrı ayrı ele alınmalıdır."
+    },
+    {
+      "title": "Son yılları ve ölümü",
+      "content": "Haco Ağa 1940 yılının nisan ayında hayatını kaybetti. Fransız arşivlerine atıf yapan çalışmalar, ölümüne kadar manda yönetimiyle yakın ilişkilerinin sürdüğünü göstermektedir. Ölüm günü konusunda farklı tarihler aktarıldığından bu kayıtta kesin gün belirtilmemiştir.\n\nCezîre kronolojisi üzerine ikincil bir derleme, mezarının Qamişlo ile Demir Kapı arasındaki Dûger’de bulunduğunu aktarır. Bu ayrıntının özgün mezar kaydıyla ayrıca doğrulanması gerekir. Zehirlenme iddialarına ilişkin sözlü anlatılar bulunmakla birlikte, bunları doğrulayan kesin tıbbi veya adli belge ortaya konulmadan ölüm sebebi olarak kabul edilemez."
+    },
+    {
+      "title": "Tarihsel mirası ve araştırma sınırları",
+      "content": "Haco Ağa’nın hayatı, Kürt siyasi tarihinin yalnızca örgütlerin kuruluşları ve ayaklanmalar üzerinden anlaşılamayacağını gösterir. Yerleşim, toprak mülkiyeti, sınırlar, devletlerle ilişkiler ve çok inançlı toplumsal yapı da siyasi dönüşümün temel unsurlarıdır. Haco’nun 1925’teki tutumu ile sonraki Xoybûn üyeliği, bu değişken ilişkilerin açık örneklerindendir.\n\nBu biyografide kesin doğum yılı, kişisel niyetler, ölüm nedeni ve doğrulanmamış aile ayrıntıları açık bırakılmıştır. Van Bruinessen’in sözlü tarih ve toplumsal yapı araştırması, Fuccaro’nun Suriye Kürtleri üzerine çalışması ve Fransız belgelerine dayanan sınır tarihi araştırmaları farklı bakış açıları sunar. Yeni belgeler ortaya çıktığında kaydın genişletilmesi, tarihsel arşivin doğruluğunu korumanın bir parçasıdır."
+    }
+  ],
+  "sources": [
+    "Martin van Bruinessen, Agha, Shaikh and State: The Social and Political Structures of Kurdistan, Heverkan incelemesi | https://dspace.library.uu.nl/bitstream/handle/1874/420970/ASS_Zed.pdf?sequence=1#page=112",
+    "Martin van Bruinessen, Haco ve Heverkan konfederasyonu, Türkçe metin | https://www.mizizex.net/tr/kitap-edebiyat/martin-van-bruinessen-haco-ve-heverkan-konfederasyonu",
+    "Nelida Fuccaro, Sömürge Yönetimi Altındaki Suriye’de Kürtler ve Kürt Milliyetçiliği: Siyaset, Kültür ve Kimlik | https://kovarabir.com/yazi/somurge-yonetimi-altindaki-suriyede-kurtler-nelida-fuccarove-kurt-milliyetciligi-siyaset-kultur-ve-kimlik/?lang=kmr",
+    "Rethinking State and Border Formation, s. 112 ve Fransız arşiv referansları | https://edinburghuniversitypress.com/pub/media/ebooks/9781399503679.pdf#page=121",
+    "Cezîre kronolojisi, Fransız belgelerine ve tarih çalışmalarına dayalı ikincil derleme | https://almuharir.net/jazira/"
+  ]
+},
   hesenZirek,
   {
     "id": "pdf-sureyya-bedirxan",
