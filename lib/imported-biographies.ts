@@ -683,11 +683,19 @@ function documentSivanEducation<T extends { biography?: BiographySection[]; sour
     ...person,
     biography: person.biography?.map((section) => section.title === "Eğitim hayatı" && section.content?.includes(sivanEducationOriginal)
       ? { ...section, content: section.content.replace(sivanEducationOriginal, sivanEducationDocumented) }
-      : section),
+      : section.title === "Basın ve düşünce hayatı" && section.content?.includes("1960'larda Yön ve Dicle-Fırat gibi yayınlarda yazıları yayımlandı.") && !section.content.includes("Bir Tartışma Üzerine")
+        ? { ...section, content: section.content.replace("1960'larda Yön ve Dicle-Fırat gibi yayınlarda yazıları yayımlandı.", "1960'larda Yön ve Dicle-Fırat gibi yayınlarda yazıları yayımlandı. Yön’ün 22 Ağustos 1962 tarihli 36. sayısında “Bir Tartışma Üzerine”, 19 Eylül 1962 tarihli 40. sayısında ise “Kimler İçin Çan Çalıyorlar?..” yayımlandı. İki kupürde de imzası Dr. S. Kırmızıtoprak olarak yer alır.") }
+        : section.title === "Eserleri" && section.content?.includes("Kürt Millet Hareketleri ve Irak'ta Kürdistan İhtilali, Ezen ve Ezilen Milletler Sorunu ve Cahş û Cahşîtî kendisine atfedilen başlıca çalışmalardır.") && !section.content.includes("Zmanê Kurd")
+          ? { ...section, content: section.content.replace("Kürt Millet Hareketleri ve Irak'ta Kürdistan İhtilali, Ezen ve Ezilen Milletler Sorunu ve Cahş û Cahşîtî kendisine atfedilen başlıca çalışmalardır.", "Kürt Millet Hareketleri ve Irak'ta Kürdistan İhtilali, Ezen ve Ezilen Milletler Sorunu ve Cahş û Cahşîtî kendisine atfedilen başlıca çalışmalardır. Kamûran Alî Bedirxan ile hazırladığı Kürtçe dilbilgisi kitabı Zmanê Kurd – Kürt Dili, 1976’da İstanbul’da Kava Yayınları tarafından yayımlandı. Dönemin yayıncı duyurusuna göre kitap, Kürtçe öğrenmek isteyenlerin yanı sıra dili konuşup okuma yazma bilmeyenler için hazırlanmıştı.") }
+          : section),
     sources: addDirectCitations(person.sources, [
       { label: "Sait Kırmızıtoprak’ın Balıkesir Lisesi diploması (1955), Çira, sayı 8, s. 65", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=67" },
       { label: "Dr. İsmet Soydan’ın 1964 tarihli çalışma belgesi ve tıp mezuniyeti kaydı, Çira, sayı 8, s. 66", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=68" },
       { label: "Mahmûd Lewendî, Dr. Şivan, Çira, sayı 8 (1996), s. 59 vd.", url: "https://bnk.institutkurde.org/images/pdf/8XFNDHAE2G.pdf#page=61" },
+      { label: "Bir Tartışma Üzerine, Yön, sayı 36, 22 Ağustos 1962, s. 13 (Ömer Turan’ın tezinde kupür)", url: "https://nek.istanbul.edu.tr/ekos/TEZ/ET002589.pdf#page=226" },
+      { label: "Kimler İçin Çan Çalıyorlar?.., Yön, sayı 40, 19 Eylül 1962 (Ömer Turan’ın tezinde kupür)", url: "https://nek.istanbul.edu.tr/ekos/TEZ/ET002589.pdf#page=228" },
+      { label: "Zmanê Kurd – Kürt Dili: 1976 Kava duyurusunun İngilizce aktarımı", url: "https://bnk.institutkurde.org/images/pdf/VD1E5YMBKT.pdf#page=17" },
+      { label: "Nûdem: Kamûran Alî Bedirxan bibliyografyasında ortak kitap ve 1976 baskısı", url: "https://bnk.institutkurde.org/images/pdf/MJCUX9527S.pdf#page=18" },
     ]),
   };
 }
