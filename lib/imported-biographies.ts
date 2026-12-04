@@ -117,7 +117,7 @@ const newArchivePeople: ImportedPerson[] = [
     },
     {
       "title": "Kürt aydınları ve kültürel çevreler",
-      "content": "Xoybûn çevresinde Celadet Alî Bedirxan gibi aydınlarla aşiret liderleri ortak siyasi meseleler etrafında buluştu. 1930’larda Kürtçe basın ve edebiyat, sürgün çevrelerinde ulusal kimliğin tartışıldığı önemli alanlar haline geldi. Hawar dergisi bu kültürel dönüşümün başlıca örneklerindendir.\n\nFuccaro, Haco’nun Hawar çevresindeki kültürel canlanmaya katıldığını belirtir. Bu katılım onun doğrudan dilbilimci veya derginin kurucusu olduğu anlamına gelmez. Haco’nun kültürel faaliyetleri toplumsal nüfuzu ve siyasi ilişkileri bağlamında anlaşılmalıdır. Belirli bir metnin yazarlığı veya maddi katkının miktarı, ilgili sayı ya da belge bulunmadan kesinleştirilmemelidir."
+      "content": "Xoybûn çevresinde Celadet Alî Bedirxan gibi aydınlarla aşiret liderleri ortak siyasi meseleler etrafında buluştu. 1930’larda Kürtçe basın ve edebiyat, sürgün çevrelerinde ulusal kimliğin tartışıldığı önemli alanlar haline geldi. Hawar dergisi bu kültürel dönüşümün başlıca örneklerindendir.\n\nFuccaro, Haco’nun Hawar çevresindeki kültürel canlanmaya katıldığını belirtir. Bu katılım onun doğrudan dilbilimci veya derginin kurucusu olduğu anlamına gelmez. Haco’nun kültürel faaliyetleri toplumsal nüfuzu ve siyasi ilişkileri bağlamında anlaşılmalıdır.\n\nHawar’ın 23 Ocak 1933 tarihli 15. sayısı, Haco Ağa’nın Hevêrkan ağzıyla dikte ettiği “Şêx û axa û mineweran” başlıklı metni yayımladı. Derginin Fransızca yayın notuna göre metin hem Arap hem Latin harfleriyle basıldı; Latin harfli nüsha Hevêrkan ağzını belgelemek için yayımlandı. Haco, eğitimli Kürt gençleriyle şeyh ve ağaların birlikte çalışmasını savunuyor ve 1925 Şêx Seîd hareketinin neden başarısız olduğuna dair kendi görüşünü aktarıyordu. Derginin 17. sayısında Evîn Cîwelek takma adıyla yayımlanan yanıt, özellikle Şêx Seîd’e kimlerin karşı çıktığı konusunda Haco’ya itiraz etti."
     },
     {
       "title": "Şengal ile ilişkiler",
@@ -133,7 +133,7 @@ const newArchivePeople: ImportedPerson[] = [
     },
     {
       "title": "Son yılları ve ölümü",
-      "content": "Haco Ağa 1940 yılının nisan ayında hayatını kaybetti. Fransız arşivlerine atıf yapan çalışmalar, ölümüne kadar manda yönetimiyle yakın ilişkilerinin sürdüğünü göstermektedir. Ölüm günü konusunda farklı tarihler aktarıldığından bu kayıtta kesin gün belirtilmemiştir.\n\nCezîre kronolojisi üzerine ikincil bir derleme, mezarının Qamişlo ile Demir Kapı arasındaki Dûger’de bulunduğunu aktarır. Bu ayrıntının özgün mezar kaydıyla ayrıca doğrulanması gerekir. Zehirlenme iddialarına ilişkin sözlü anlatılar bulunmakla birlikte, bunları doğrulayan kesin tıbbi veya adli belge ortaya konulmadan ölüm sebebi olarak kabul edilemez."
+      "content": "Haco Ağa 1940 yılının nisan ayında hayatını kaybetti. Fransız arşivlerine atıf yapan çalışmalar, ölümüne kadar manda yönetimiyle yakın ilişkilerinin sürdüğünü göstermektedir. Ehmed Namî’nin Hawar’ın 30. sayısında yayımlanan “Diljaniya Haco Axa” adlı ağıdı, ölümünü 22 Nisan 1940’a tarihler ve ertesi gün tabutun mezara ulaştığını anlatır. Kaynaklar ölüm günü konusunda ayrıldığı için biyografinin tarih alanında yalnızca ay ve yıl gösterilmiştir.\n\nCezîre kronolojisi üzerine ikincil bir derleme, mezarının Qamişlo ile Demir Kapı arasındaki Dûger’de bulunduğunu aktarır. Bu ayrıntının özgün mezar kaydıyla ayrıca doğrulanması gerekir. Zehirlenme iddialarına ilişkin sözlü anlatılar bulunmakla birlikte, bunları doğrulayan kesin tıbbi veya adli belge ortaya konulmadan ölüm sebebi olarak kabul edilemez."
     },
     {
       "title": "Tarihsel mirası ve araştırma sınırları",
@@ -145,7 +145,11 @@ const newArchivePeople: ImportedPerson[] = [
     "Martin van Bruinessen, Haco ve Heverkan konfederasyonu, Türkçe metin | https://www.mizizex.net/tr/kitap-edebiyat/martin-van-bruinessen-haco-ve-heverkan-konfederasyonu",
     "Nelida Fuccaro, Sömürge Yönetimi Altındaki Suriye’de Kürtler ve Kürt Milliyetçiliği: Siyaset, Kültür ve Kimlik | https://kovarabir.com/yazi/somurge-yonetimi-altindaki-suriyede-kurtler-nelida-fuccarove-kurt-milliyetciligi-siyaset-kultur-ve-kimlik/?lang=kmr",
     "Rethinking State and Border Formation, s. 112 ve Fransız arşiv referansları | https://edinburghuniversitypress.com/pub/media/ebooks/9781399503679.pdf#page=121",
-    "Cezîre kronolojisi, Fransız belgelerine ve tarih çalışmalarına dayalı ikincil derleme | https://almuharir.net/jazira/"
+    "Cezîre kronolojisi, Fransız belgelerine ve tarih çalışmalarına dayalı ikincil derleme | https://almuharir.net/jazira/",
+    "Hawar, sayı 15 (23 Ocak 1933), Haco Ağa’nın metni ve yayın notu, özgün baskı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=309",
+    "Hawar, sayı 15, “Şêx û axa û mineweran”, okunabilir çevriyazı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=538",
+    "Hawar, sayı 17, Evîn Cîwelek’in Haco Ağa’ya yanıtı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=545",
+    "Hawar, sayı 30 (1 Temmuz 1941), Ehmed Namî, “Diljaniya Haco Axa” | https://bnk.institutkurde.org/images/pdf/DX8L5PTACN.pdf#page=69"
   ]
 },
   hesenZirek,
