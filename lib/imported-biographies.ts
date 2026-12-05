@@ -109,7 +109,7 @@ const newArchivePeople: ImportedPerson[] = [
     },
     {
       "title": "Xoybûn’un kuruluşu",
-      "content": "1927 Ekiminde Lübnan’da kurulan Xoybûn, Kürt siyasi örgütlenmesinin sürgün koşullarında yeniden biçimlendiği bir dönemin ürünüdür. Haco Ağa kuruluş sürecine katılan aşiret liderlerinden biriydi. Örgüt, Osmanlı sonrası farklı siyasi tecrübelerden gelen kişileri Kürt ulusal hedefleri etrafında bir araya getirmeye çalıştı.\n\nHaco’nun örgütle ilişkisini önemli kılan husus, kırsal topluluklarla şehirli siyasi çevreler arasında kurabileceği bağlantılardı. Aşiretlerin örgütsel yapıya katılması, ulusal kimliğin yalnızca aydın çevrelerinin tartışma konusu olarak kalmaması bakımından önemliydi. Ancak geleneksel liderlerin ve eğitimli siyasi kadroların öncelikleri her zaman örtüşmüyordu."
+      "content": "1927 Ekiminde Lübnan’da kurulan Xoybûn, Kürt siyasi örgütlenmesinin sürgün koşullarında yeniden biçimlendiği bir dönemin ürünüdür. Jordi Tejel, Haco Ağa’yı Ekim 1927’de Lübnan’ın Bihamdun kentinde toplanan kuruluş kongresinin katılımcıları arasında gösterir. Seîd Veroj’un aktardığı 30 Ağustos 1928 tarihli İngiliz istihbarat raporunda ise Haco Ağa, Xoybûn’un faal üyeleri arasında geçer. Örgüt, Osmanlı sonrası farklı siyasi tecrübelerden gelen kişileri Kürt ulusal hedefleri etrafında bir araya getirmeye çalıştı.\n\nHaco’nun örgütle ilişkisini önemli kılan husus, kırsal topluluklarla şehirli siyasi çevreler arasında kurabileceği bağlantılardı. Aşiretlerin örgütsel yapıya katılması, ulusal kimliğin yalnızca aydın çevrelerinin tartışma konusu olarak kalmaması bakımından önemliydi. Ancak geleneksel liderlerin ve eğitimli siyasi kadroların öncelikleri her zaman örtüşmüyordu."
     },
     {
       "title": "Ağrı hareketiyle bağlantısı",
@@ -149,7 +149,9 @@ const newArchivePeople: ImportedPerson[] = [
     "Hawar, sayı 15 (23 Ocak 1933), Haco Ağa’nın metni ve yayın notu, özgün baskı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=309",
     "Hawar, sayı 15, “Şêx û axa û mineweran”, okunabilir çevriyazı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=538",
     "Hawar, sayı 17, Evîn Cîwelek’in Haco Ağa’ya yanıtı | https://bnk.institutkurde.org/images/pdf/1UFEMGV7RH.pdf#page=545",
-    "Hawar, sayı 30 (1 Temmuz 1941), Ehmed Namî, “Diljaniya Haco Axa” | https://bnk.institutkurde.org/images/pdf/DX8L5PTACN.pdf#page=69"
+    "Hawar, sayı 30 (1 Temmuz 1941), Ehmed Namî, “Diljaniya Haco Axa” | https://bnk.institutkurde.org/images/pdf/DX8L5PTACN.pdf#page=69",
+    "Jordi Tejel, La Ligue Khoyboun (1927–1944), Bihamdun kongresi ve katılımcılar, s. 8–9 | https://api.pageplace.de/preview/DT0400.9782296180017_A24212019/preview-9782296180017_A24212019.pdf#page=7",
+    "Seîd Veroj, Memduh Selim ve Xoybûn’un Kuruluş Çalışmaları (8), kongre listeleri ve 1928 raporu | https://www.rupelanu.org/seid-veroj-memduh-selim-ve-xoybun-hoybunun-kurulus-calismalari-8-30112h.htm"
   ]
 },
   hesenZirek,
