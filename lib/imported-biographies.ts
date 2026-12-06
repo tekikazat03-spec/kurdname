@@ -989,6 +989,15 @@ export function mergeImportedPerson<T extends {
     contentLength(imported.biography) > contentLength(remote.biography);
   let biography = preferRevised || !existingBiography ? imported.biography : remote.biography;
   let sources = Array.isArray(remote.sources) && remote.sources.length ? remote.sources : imported.sources;
+  if (imported.slug === "eliser-kocgiri") {
+    // Preserve editor sources while keeping the primary notation and field-card references visible.
+    const ids = new Set(["2918283#page=39", "2918283#page=6", "912821#page=13"]);
+    const archivalCitations = (imported.sources ?? []).flatMap((entry) => {
+      const [label, url] = entry.split(" | ");
+      return url && ids.has(url.split("/").at(-1) ?? "") ? [{ label, url }] : [];
+    });
+    sources = addDirectCitations(sources, archivalCitations);
+  }
   if (imported.slug === "mir-bedirxan") {
     biography = biography?.map((section) => {
       if (!section.content?.includes("Son yıllarını Şam'da geçirdiği aktarılır. Ölüm yılı konusunda Encyclopaedia Iranica'nın kendi maddesinde dahi 1867 ve 1868 farklı biçimlerde yer alırken, Cabir Doğan'ın doktora tezinde 1869 belirtilir. Bu nedenle arşiv kaydında tartışmalı tarih aralığı açıkça gösterilmiştir.")) return section;
