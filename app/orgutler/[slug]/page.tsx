@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ArchiveMediaGallery from "@/components/ArchiveMediaGallery";
+import ArchiveSource from "@/components/ArchiveSource";
 
 type Organization = {
   id: string;
@@ -19,7 +20,7 @@ type Organization = {
     title: string;
     content: string;
   }[];
-  sources?: string[];
+  sources?: string[] | Record<string, string>;
 };
 
 async function getOrganization(slug: string): Promise<Organization | null> {
@@ -60,6 +61,8 @@ export default async function OrgutDetayPage({ params }: { params: Promise<{ slu
       </main>
     );
   }
+
+  const sources = Object.values(organization.sources ?? {}).filter((source) => typeof source === "string" && source.trim());
 
   return (
     <main className="min-h-screen bg-[#0b0b0b] text-[#e8e3d8]">
@@ -190,21 +193,20 @@ export default async function OrgutDetayPage({ params }: { params: Promise<{ slu
             </section>
           )}
 
-        {organization.sources &&
-          organization.sources.length > 0 && (
+        {sources.length > 0 && (
             <section className="border-t border-white/10 py-12">
               <h2 className="mb-6 text-2xl font-medium">
                 Kaynaklar
               </h2>
 
-              <ol className="space-y-3">
-                {organization.sources.map(
+              <ol className="space-y-3 pl-6">
+                {sources.map(
                   (source, index) => (
                     <li
                       key={index}
-                      className="text-sm leading-6 text-white/50"
+                      className="list-decimal marker:text-sm marker:text-white/50"
                     >
-                      {index + 1}. {source}
+                      <ArchiveSource source={source} />
                     </li>
                   )
                 )}

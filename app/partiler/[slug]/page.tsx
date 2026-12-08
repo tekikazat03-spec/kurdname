@@ -10,6 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 import Link from "next/link";
 import ArchiveMediaGallery from "@/components/ArchiveMediaGallery";
+import ArchiveSource from "@/components/ArchiveSource";
 import { notFound } from "next/navigation";
 import {
   asList,
@@ -31,7 +32,7 @@ export default async function PartyDetailPage({
 
   const photos = asList<Photo>(party.photos);
   const sections = asList<Section>(party.biography);
-  const sources = asList<string>(party.sources);
+  const sources = asList<string>(party.sources).filter((source) => typeof source === "string" && source.trim());
   const people = asList<string>(party.people);
 
   return (
@@ -143,7 +144,7 @@ export default async function PartyDetailPage({
 
             <ul className="mt-6 list-disc space-y-3 pl-6 text-sm leading-7 text-[#b8b3a6]">
               {sources.map((source, index) => (
-                <li key={index}>{source}</li>
+                <li key={index}><ArchiveSource source={source} /></li>
               ))}
             </ul>
           </section>
