@@ -737,12 +737,22 @@ function addDirectCitations(sources: string[] = [], citations: DirectCitation[])
   return next;
 }
 
+function correctDildarAnthemSection(section: BiographySection): BiographySection {
+  const content = section.content?.replace(
+    /1991 yılında Kürdistan Bölgesi['’]nin resmî ulusal marşı olarak kabul edildi\./,
+    "Ey Reqîb bugün Irak Kürdistan Bölgesi’nin resmî marşı olarak kullanılıyor. Kürdistan Bölgesel Yönetimi, eserin bando ve senfoni orkestrası için hazırlanmış kayıtlarını ve notalarını yayımlıyor."
+  );
+  return content === section.content ? section : { ...section, content };
+}
+
 function addDildarArchiveSources(sources: string[] = []): string[] {
   const withDates = [...sources, ...dildarDateSources.filter((source) => !sources.some((item) => item.includes(source.slice(source.indexOf("https://")))))];
   return addDirectCitations(withDates, [
     { match: /Diary Between Biographies and Novelism/i, label: "Abdulah ve Ghareeb, Dildar’ın günlükleri üzerine çalışma (Koya Üniversitesi, 2019)", url: "https://jhss.koyauniversity.org/index.php/jhss/article/view/149" },
     { match: /Dîwanî Dildar/i, label: "Dîwanî Dildar (VejinBooks, dijital metin)", url: "https://books.vejin.net/ck/book/36" },
     { label: "Ey Reqîb (Soranî metin, VejinBooks)", url: "https://books.vejin.net/ck/text/4278" },
+    { label: "Kürdistan Bölgesel Yönetimi Avusturya Temsilciliği: Ey Reqîb’in Mahabad’da ve Irak Kürdistan Bölgesi’nde kullanımı", url: "https://austria.gov.krd/en/flagge-und-hymne/" },
+    { label: "Kürdistan Bölgesel Yönetimi: Ey Reqîb’in bando ve senfoni orkestrası kayıtları ve notaları", url: "https://gov.krd/logos/" },
     { label: "Dildar’ın Koyêli kitapçı Dılzar’a manzum mektubu (Soranî metin, VejinBooks)", url: "https://books.vejin.net/ck/text/4276" },
   ]);
 }
@@ -862,7 +872,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
     ...dildarDateFields,
     biography: record.biography?.map((section) => section.title === "Ölümü ve ardından bıraktığı miras"
       ? { ...section, content: section.content?.replace(/^Dildar, 1948 yılında.*?20 Ekim 1948 tarihini belirtmektedir\./, dildarDateNote) }
-      : section),
+      : correctDildarAnthemSection(section)),
     sources: addDildarArchiveSources(record.sources),
   };
 }
@@ -1079,9 +1089,9 @@ export function mergeImportedPerson<T extends {
       ...imported,
       ...remote,
       ...dildarDateFields,
-      biography: biography === imported.biography || !archiveDeath ? biography : deathSection >= 0
+      biography: (biography === imported.biography || !archiveDeath ? biography : deathSection >= 0
         ? biography?.map((section, index) => index === deathSection ? archiveDeath : section)
-        : [...(biography ?? []), archiveDeath],
+        : [...(biography ?? []), archiveDeath])?.map(correctDildarAnthemSection),
       shortBio: remote.shortBio?.trim() ? remote.shortBio : imported.shortBio,
       sources: addDildarArchiveSources(sources),
     } as T;
