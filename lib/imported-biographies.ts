@@ -737,6 +737,30 @@ function addDirectCitations(sources: string[] = [], citations: DirectCitation[])
   return next;
 }
 
+function documentTirejAndCegerxwin<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  const oldAttribution = "Cegerxwîn, şairin edebî gelişiminde önemli bir yere sahipti. Tîrêj mahlasının kendisine Cegerxwîn tarafından verildiği aktarılır.";
+  const oldPoem = "Cegerxwîn, Kî Me Ez divanında Nayîfê Heso'ya yönelik bir şiir kaleme aldı.";
+  const biography = person.biography?.map((section) => {
+    const content = section.content
+      ?.replace(oldAttribution, "Tîrêj, Konê Reş’e verdiği 1996 tarihli Nûdem söyleşisinde Kürtçe şiir yazmaya başladığında Cegerxwîn’in kendisine yardım ettiğini ve Qedrî Can’ın ikisine de öğretmenlik yaptığını anlatır. Mahlasını kimin verdiği kesin değildir. Örneğin Seîd Yûsif, bu adı Hesen Hişyar’a bağlar.")
+      .replace(oldPoem, "Cegerxwîn, Kî Me Ez divanında Nayîfê Heso’ya “Bersiva Nayîfê Heso” başlıklı şiirle seslenir.");
+    return content === section.content ? section : { ...section, content };
+  });
+  const interviewUrl = "https://bnk.institutkurde.org/images/pdf/7FUHM8VWZS.pdf#page=79";
+  const sources = person.sources?.map((source) => source === "Nûdem, sayı 18, Tîrêj ile söyleşi: https://portal.arsivakurd.org/wp-content/uploads/2021/08/nudem_18.pdf"
+    ? `Konê Reş, Seydayê Tîrêj ile söyleşi, Nûdem 18 (1996), s. 79 | ${interviewUrl}`
+    : source);
+  return {
+    ...person,
+    biography,
+    sources: addDirectCitations(sources, [
+      { label: "Konê Reş, Seydayê Tîrêj ile söyleşi, Nûdem 18 (1996), s. 79", url: interviewUrl },
+      { label: "Cegerxwîn, Bersiva Nayîfê Heso (kitap taraması)", url: "https://www.kurdipedia.org/files/books/2014/77271.PDF?ver=130543350050000000#page=101" },
+      { label: "Seîd Yûsif, Seydayê Tîrêj, Welatê Me (mahlas hakkında farklı anlatım)", url: "https://kurdi.welateme.net/article-5508/" },
+    ]),
+  };
+}
+
 function correctDildarAnthemSection(section: BiographySection): BiographySection {
   const content = section.content?.replace(
     /1991 yılında Kürdistan Bölgesi['’]nin resmî ulusal marşı olarak kabul edildi\./,
@@ -878,6 +902,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "seydaye-tirej") return documentTirejAndCegerxwin(record);
   if (record.slug === "dr-sivan") return documentSivanEducation(record);
   if (record.slug === "serif-pasa") return correctSerifDeclaration(record);
   if (record.slug === "memduh-selim-bey") return correctMemduhJin(record);
@@ -1024,6 +1049,11 @@ export function mergeImportedPerson<T extends {
     if ((remote as T & { death?: string }).death === "1867–1869 (kaynaklar farklı)") {
       return { ...imported, ...remote, death: imported.death, biography, sources };
     }
+  }
+  if (imported.slug === "seydaye-tirej") {
+    const documented = documentTirejAndCegerxwin({ biography, sources });
+    biography = documented.biography;
+    sources = documented.sources;
   }
   if (imported.slug === "qazi-muhammed") {
     const corrected = correctQaziFlagCitation({ biography, sources });
