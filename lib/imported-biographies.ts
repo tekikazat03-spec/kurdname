@@ -737,6 +737,34 @@ function addDirectCitations(sources: string[] = [], citations: DirectCitation[])
   return next;
 }
 
+function correctDersimiBibliography<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  const history = "https://bnk.institutkurde.org/catalogue/detail.php?pirtuk=931";
+  const memoir = "https://bnk.institutkurde.org/catalogue/detail.php?pirtuk=2234";
+  const historyLabel = "Nuri Dersimi, Kürdistan Tarihinde Dersim (Halep, Ani Matbaası, 1952; Gençliğe hitab, s. 336)";
+  const memoirLabel = "Nuri Dersimi, Dersim ve Kürt Millî Mücadelesine Dair Hatıratım (Ankara, Öz-Ge, 1992)";
+  const biography = person.biography?.map((section) => {
+    if (section.title !== "7. Eserleri") return section;
+    const content = section.content
+      ?.replace("Nuri Dersimi’nin en önemli eserleri 1952 yılında Halep’te yayımlanmıştır. Bunlar şunlardır: • Kürdistan Tarihinde Dersim (Halep: Ani Matbaası, 1952): Dersim’in tarihi, coğrafyası, aşiret yapısı, inanç dünyası ve 1937-1938 olaylarını anlatan temel eserdir. Daha sonraki yıllarda Türkiye’de de çeşitli yayınevleri tarafından basılmıştır. • Hatıratım (Anılarım): Kişisel anılarını ve yaşadığı olayları anlattığı eserdir. İlk baskısı 1987’de İsveç’te Roja Nû Yayınları tarafından yapılmış, 1992’de Öz-Ge Yayınları tarafından Ankara’da yayımlanmıştır. • Dersim ve Kürt Millî Mücadelesine Dair: Dersim ve Kürt ulusal mücadelesi üzerine notlarını içeren eserdir.", "Dersimî’nin Kürdistan Tarihinde Dersim adlı kitabı 1952’de Halep’te Ani Matbaası’nda basıldı. Eser, Dersim’in tarihini, coğrafyasını, aşiret yapısını, inanç dünyasını ve 1937–1938 olaylarını ele alır. Dersim ve Kürt Millî Mücadelesine Dair Hatıratım ise kişisel anılarını ve tanıklıklarını bir araya getiren ayrı bir kitaptır. Roja Nû’nun İsveç baskısının ardından Öz-Ge, hatıratın sadeleştirilmiş ve notlandırılmış bir baskısını 1992’de Ankara’da yayımladı.")
+      .replace("Nuri Dersimi ayrıca Kürt gençliğine hitaben bir metin kaleme almıştır. Bu metin, “Kürt Gençliğine Hitabe” adıyla bilinir ve aşağıda yer almaktadır.", "Kürt Gençliğine Hitabe olarak bilinen metin, 1952 Halep baskısında “Gençliğe hitab” başlığıyla 336. sayfada başlar.");
+    return content === section.content ? section : { ...section, content };
+  });
+  const sources = person.sources?.map((entry) => {
+    if (entry === "1. Dersimi, Mehmet Nuri. Kürdistan Tarihinde Dersim. Halep: Ani Matbaası, 1952. (Sonraki baskılar: Doz Yayınları, 2004).") return `${historyLabel} | ${history}`;
+    if (entry === "2. Dersimi, Mehmet Nuri. Hatıratım. İlk baskı: Roja Nû Yayınları, İsveç, 1987; Öz-Ge Yayınları, Ankara, 1992; Dam Yayınları.") return `${memoirLabel} | ${memoir}`;
+    return entry;
+  });
+  return {
+    ...person,
+    biography,
+    sources: addDirectCitations(sources, [
+      { label: historyLabel, url: history },
+      { label: memoirLabel, url: memoir },
+      { label: "Gençliğe hitab, 1952 Halep baskısının taraması, basılı s. 336", url: "https://bnk.institutkurde.org/images/pdf/NJAZPM82R7.pdf#page=346" },
+    ]),
+  };
+}
+
 function documentTirejAndCegerxwin<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
   const oldAttribution = "Cegerxwîn, şairin edebî gelişiminde önemli bir yere sahipti. Tîrêj mahlasının kendisine Cegerxwîn tarafından verildiği aktarılır.";
   const oldPoem = "Cegerxwîn, Kî Me Ez divanında Nayîfê Heso'ya yönelik bir şiir kaleme aldı.";
@@ -902,6 +930,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "nuri-dersimi") return correctDersimiBibliography(record);
   if (record.slug === "seydaye-tirej") return documentTirejAndCegerxwin(record);
   if (record.slug === "dr-sivan") return documentSivanEducation(record);
   if (record.slug === "serif-pasa") return correctSerifDeclaration(record);
@@ -1049,6 +1078,11 @@ export function mergeImportedPerson<T extends {
     if ((remote as T & { death?: string }).death === "1867–1869 (kaynaklar farklı)") {
       return { ...imported, ...remote, death: imported.death, biography, sources };
     }
+  }
+  if (imported.slug === "nuri-dersimi") {
+    const corrected = correctDersimiBibliography({ biography, sources });
+    biography = corrected.biography;
+    sources = corrected.sources;
   }
   if (imported.slug === "seydaye-tirej") {
     const documented = documentTirejAndCegerxwin({ biography, sources });
