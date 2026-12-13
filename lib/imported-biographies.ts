@@ -737,6 +737,23 @@ function addDirectCitations(sources: string[] = [], citations: DirectCitation[])
   return next;
 }
 
+function documentNafiSentence<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
+  const sentence = " Britanya’nın Bağdat büyükelçiliğinin Mart 1945 tarihli raporuna göre Irak askerî mahkemesi, 31 Ocak 1945’te Nafî’yi 20 yıl ağır hapis cezasına mahkûm etti.";
+  const biography = person.biography?.map((section) => {
+    if (section.title !== "Tutukluluk ve son yıllar" || section.content?.includes(sentence.trim())) return section;
+    const content = section.content?.replace("Girişimin başarısızlığının ardından Nafî yargılandı ve hapsedildi.", "Girişimin başarısızlığının ardından Nafî yargılandı ve hapsedildi." + sentence);
+    return content === section.content ? section : { ...section, content };
+  });
+  return {
+    ...person,
+    biography,
+    sources: addDirectCitations(person.sources, [{
+      label: "British Library, Bağdat büyükelçiliği raporu, Mart 1945, IOR/L/PS/12/2863, vr. 33r, §18",
+      url: "https://qdl.qa/en/archive/81055/vdc_100041979749.0x000044",
+    }]),
+  };
+}
+
 function correctDersimiBibliography<T extends { biography?: BiographySection[]; sources?: string[] }>(person: T): T {
   const history = "https://bnk.institutkurde.org/catalogue/detail.php?pirtuk=931";
   const memoir = "https://bnk.institutkurde.org/catalogue/detail.php?pirtuk=2234";
@@ -930,6 +947,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
 }
 
 export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+  if (record.slug === "remzi-nafi") return documentNafiSentence(record);
   if (record.slug === "nuri-dersimi") return correctDersimiBibliography(record);
   if (record.slug === "seydaye-tirej") return documentTirejAndCegerxwin(record);
   if (record.slug === "dr-sivan") return documentSivanEducation(record);
@@ -1078,6 +1096,11 @@ export function mergeImportedPerson<T extends {
     if ((remote as T & { death?: string }).death === "1867–1869 (kaynaklar farklı)") {
       return { ...imported, ...remote, death: imported.death, biography, sources };
     }
+  }
+  if (imported.slug === "remzi-nafi") {
+    const documented = documentNafiSentence({ biography, sources });
+    biography = documented.biography;
+    sources = documented.sources;
   }
   if (imported.slug === "nuri-dersimi") {
     const corrected = correctDersimiBibliography({ biography, sources });
