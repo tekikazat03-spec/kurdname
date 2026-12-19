@@ -1,3 +1,5 @@
+import { mergeImportedPeople } from "@/lib/imported-biographies";
+
 export type ArchiveItem = {
   id: string;
   title: string;
@@ -52,11 +54,17 @@ export async function getArchiveItems(): Promise<ArchiveItem[]> {
 
       const data = await response.json();
 
-      if (!data || typeof data !== "object") {
-        return [] as ArchiveItem[];
-      }
+      const entries = data && typeof data === "object" ? Object.entries(data) : [];
+      const records = collection.key === "people"
+        ? mergeImportedPeople(entries.flatMap(([id, value]) => {
+            if (!value || typeof value !== "object") return [];
+            const record = value as Record<string, unknown>;
+            if (typeof record.name !== "string" || typeof record.slug !== "string") return [];
+            return [{ ...record, id, name: record.name, slug: record.slug }];
+          })).map((record) => [record.id, record] as const)
+        : entries;
 
-      return Object.entries(data).flatMap(([id, value]) => {
+      return records.flatMap(([id, value]) => {
         if (!value || typeof value !== "object") return [];
 
         const record = value as Record<string, unknown>;
@@ -81,6 +89,7 @@ export async function getArchiveItems(): Promise<ArchiveItem[]> {
           description,
           year,
           toText(record.tags),
+          toText(record.aliases),
           toText(record.people),
           toText(record.region),
           toText(record.birth),
