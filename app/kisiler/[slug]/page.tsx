@@ -210,6 +210,26 @@ export default async function PersonPage({
         </div>
       </section>
 
+      {(person.slug === "musa-anter" || findImportedPerson(person.slug)?.slug === "musa-anter") && (
+        <section className="mx-auto max-w-5xl px-6 pt-12 lg:px-10 lg:pt-16" aria-label="Mûsa Anter arşiv videosu">
+          <p className="text-[10px] uppercase tracking-[0.3em] text-[#a99f8b]">KURDNAME GÖRSEL ARŞİV</p>
+          <h2 className="mt-4 text-3xl font-light text-white">Apê Mûsa — Halay görüntüleri</h2>
+          <p className="mb-5 mt-3 text-sm leading-7 text-[#bcb5a8]">Mûsa Anter’in halay çektiği arşiv görüntüleri.</p>
+          <div className="aspect-video overflow-hidden border border-white/15 bg-black">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/6Ip2dF7V-lw?rel=0"
+              title="Apê Mûsa’nın halay görüntülerine büyük ilgi"
+              className="h-full w-full"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <p className="mt-3 text-xs text-white/50">Kaynak: YouTube — Apê Mûsa’nın halay görüntülerine büyük ilgi.</p>
+        </section>
+      )}
+
       {/* BİYOGRAFİ */}
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-10 lg:py-28">
         <div className="mb-14">
