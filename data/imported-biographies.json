@@ -1907,13 +1907,16 @@
       "Lîs Yayınevi, Hevalê Çak | https://www.lisyayinevi.com/hevale-cak",
       "Sinan Çakar, Kurdiyat 10 (2024), s. 146; Li Goristaneke Amedê’de düş ve sürgün | https://dergipark.org.tr/tr/download/article-file/4385493#page=4",
       "Sema Kurd, Qamişlo’daki ilk Osman Sebrî Edebiyat Festivali, 2017 | https://semakurd.net/node/2343",
-      "Osman Sebrî’nin tarihî fotoğrafı, Welat (1993) arşiv nüshası | https://portal.arsivakurd.org/wp-content/uploads/2021/08/Welat_88_opt.pdf#page=10"
+      "Osman Sebrî’nin tarihî fotoğrafı, Welat (1993) arşiv nüshası | https://portal.arsivakurd.org/wp-content/uploads/2021/08/Welat_88_opt.pdf#page=10",
+      "Arşiv görseli ve kaynak sayfası | https://www.saradistribution.com/osman-sebri-apo.htm"
     ],
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-19",
     "importFormatVersion": 2,
-    "legacyBiographyHash": ""
+    "legacyBiographyHash": "",
+    "imageUrl": "https://www.saradistribution.com/foto16/osman-sebri-weneyeke-portre.2.jpg",
+    "imageCredit": "Osman Sebrî, tarihî portre; Sara Distribution arşivi."
   },
   {
     "id": "archive-miqdad-midhed-bedirxan",
@@ -2197,13 +2200,16 @@
       "Salih Bedirxan’ın Arapça anı baskısının kapağı: çevirmen Rewşen Bedirxan | https://www.kurdipedia.org/files/books/2024/607872.PDF?ver=133759152410699166#page=45",
       "Zheen Kütüphanesi, Safahât min el-Edeb el-Kürdî: 1954 Beyrut kaydı | https://zheenlibrary.com/opac/index.php?lvl=last_records&plus=390",
       "Muhammed Kasım, Rewşen’in 1954 kitabının içindekileri ve 15 Temmuz 1954 tarihli ithafı | https://cand.welateme.net/article-5861/",
-      "The Jiyan Archives, Sînemxan Bedirxan Arşivi: Şam’da 1920 tarihli Rewşen Bedirxan kartpostalı ve aile fotoğrafları | https://www.thejiyanarchives.com/archives/1920-1940s"
+      "The Jiyan Archives, Sînemxan Bedirxan Arşivi: Şam’da 1920 tarihli Rewşen Bedirxan kartpostalı ve aile fotoğrafları | https://www.thejiyanarchives.com/archives/1920-1940s",
+      "Arşiv görseli ve kaynak sayfası | https://www.thejiyanarchives.com/archives/1920-1940s"
     ],
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-19",
     "importFormatVersion": 2,
-    "legacyBiographyHash": ""
+    "legacyBiographyHash": "",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/61544187aee66d22ab29173a/da3f0e5b-186f-4cca-937b-b7bd73382c2d/img_0001%2Bcopy.jpg",
+    "imageCredit": "Rewşen Bedirxan, Şam’da basılmış 1920 tarihli kartpostal; Sînemxan Bedirxan Arşivi / The Jiyan Archives."
   },
   {
     "id": "archive-nuredin-zaza",
@@ -2293,13 +2299,16 @@
       "Bianet, Nameyên Nûredîn Zaza, muhataplar ve içeriği | https://bianet.org/haber/nameyen-nuredin-zaza-yi-hatine-wesandin-215370",
       "Paris Kürt Enstitüsü bülteninde çağdaş ölüm ilanı ve mezarlık kaydı | https://www.institutkurde.org/publications/bulletins/pdf/434445.pdf#page=53",
       "Sara Distribution, Nûredîn Zaza’nın fotoğrafları ve arşiv sayfası | https://www.saradistribution.com/nuredinzaza.htm",
-      "İsviçre Ulusal Kütüphanesi, Gilberte Favre arşivi, Nûredîn Zaza fotoğrafları (D-8-8) | https://ead.nb.admin.ch/html/favre_D.html"
+      "İsviçre Ulusal Kütüphanesi, Gilberte Favre arşivi, Nûredîn Zaza fotoğrafları (D-8-8) | https://ead.nb.admin.ch/html/favre_D.html",
+      "Arşiv görseli ve kaynak sayfası | https://www.saradistribution.com/nuredinzaza.htm"
     ],
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-19",
     "importFormatVersion": 2,
-    "legacyBiographyHash": ""
+    "legacyBiographyHash": "",
+    "imageUrl": "https://www.saradistribution.com/foto14/n-zaza-dinivise-1.jpg",
+    "imageCredit": "Nûredîn Zaza, yazı masasındaki tarihî fotoğrafı; Sara Distribution arşivi."
   },
   {
     "id": "archive-hemin-mukriyani",
@@ -2583,13 +2592,16 @@
       "Paris Kürt Enstitüsü dijital koleksiyonu, Fransızca Anter portresi, s. 157; yaklaşık 1916, 1962 Kımıl baskısı | https://bnk.institutkurde.org/images/pdf/F15HG3LP6E.pdf#page=159",
       "Mûsa Anter, Kımıl, Koral 1991: künye ve içindekiler (1962 ilk baskısı) | https://www.scribd.com/document/941964943/Musa-Anter-K%C4%B1m%C4%B1l",
       "Serbestiyet, 7 Mayıs 2026: Yargıtay 1. Ceza Dairesinin temyiz istemlerini reddetmesi | https://serbestiyet.com/haberler/musa-anter-davasinda-yargitay-cezasizlik-kararini-onadi-34-yil-sonra-kapilar-kapandi-239463/",
-      "Mûsa Anter’in fotoğrafı, Dicle Fırat Gazeteciler Derneği arşivinden, bianet | https://bianet.org/haber/29-years-without-ape-musa-250579"
+      "Mûsa Anter’in fotoğrafı, Dicle Fırat Gazeteciler Derneği arşivinden, bianet | https://bianet.org/haber/29-years-without-ape-musa-250579",
+      "Arşiv görseli ve kaynak sayfası | https://bianet.org/haber/kurdish-author-musa-anter-commemorated-on-30th-anniversary-of-assassination-267413"
     ],
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-19",
     "importFormatVersion": 2,
-    "legacyBiographyHash": ""
+    "legacyBiographyHash": "",
+    "imageUrl": "https://static.bianet.org/system/uploads/1/images/000/099/916/original/474.jpg",
+    "imageCredit": "Mûsa Anter, arşiv portresi; bianet, 20 Eylül 2022 tarihli biyografi bölümü."
   },
   {
     "id": "archive-newsirwan-mistefa",
@@ -2950,13 +2962,16 @@
       "Encyclopaedia Iranica, Kurdish Written Literature, Hawar ekolü | https://www.iranicaonline.org/articles/kurdish-written-literature/",
       "Cegerxwîn, Dîwana Cegerxwîn (1945), ilk baskı | https://bnk.institutkurde.org/images/pdf/V7ZY1NSTB7.pdf",
       "Qedrîcan üzerine yaşam ve şiir incelemesi, Pênûsa Nû (arşiv) | https://portal.arsivakurd.org/wp-content/uploads/2021/08/penusa_nu_04.pdf#page=18",
-      "Sara Distribution, Qedrî Can tarihî fotoğraf arşivi | https://www.saradistribution.com/Qedri_Can.htm"
+      "Sara Distribution, Qedrî Can tarihî fotoğraf arşivi | https://www.saradistribution.com/Qedri_Can.htm",
+      "Arşiv görseli ve kaynak sayfası | https://www.saradistribution.com/Qedri_Can.htm"
     ],
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-22",
     "importFormatVersion": 2,
-    "legacyBiographyHash": ""
+    "legacyBiographyHash": "",
+    "imageUrl": "https://www.saradistribution.com/foto2/qedrican.jpg",
+    "imageCredit": "Qedrî Can, tarihî portre; Sara Distribution arşivi."
   },
   {
     "id": "archive-erebe-semo",
