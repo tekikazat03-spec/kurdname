@@ -164,8 +164,8 @@
       "• Kamal Soleimani, “A Kurdish Sufi Master and His Christian Neighbors” ve ilgili çalışmalar",
       "• kaf.org.tr – “19. Yüzyıl Osmanlı-İran Sınırında Merkezileşme Krizi: Şeyh Ubeydullah Nehrî Ayaklanması”",
       "British Library, Mss Eur F112/611, vr. 655r, Şêx Ubeydullah’ın Dr. Cochran’a 5 Ekim 1880 tarihli mektubu, İngilizce çeviri | https://www.qdl.qa/en/archive/81055/vdc_100149372612.0x000070",
-    "British Library, Mss Eur F112/611, vr. 655v, mektubun devamı | https://www.qdl.qa/en/archive/81055/vdc_100149372612.0x000071",
-    "ABD Temsilciler Meclisi, Protection of American Citizens in Persia (1882), s. 15–16 | https://www.govinfo.gov/content/pkg/SERIALSET-02030_00_00-031-0151-0000/pdf/SERIALSET-02030_00_00-031-0151-0000.pdf",
+      "British Library, Mss Eur F112/611, vr. 655v, mektubun devamı | https://www.qdl.qa/en/archive/81055/vdc_100149372612.0x000071",
+      "ABD Temsilciler Meclisi, Protection of American Citizens in Persia (1882), s. 15–16 | https://www.govinfo.gov/content/pkg/SERIALSET-02030_00_00-031-0151-0000/pdf/SERIALSET-02030_00_00-031-0151-0000.pdf",
       "• Osmanlı Arşivi (BOA) belgeleri – sürgün ve maaş kayıtları",
       "• M. R. Izady ve diğer Kürt tarihi çalışmaları"
     ],
@@ -2658,6 +2658,868 @@
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-19",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-refiq-hilmi",
+    "name": "Refîq Hilmî",
+    "slug": "refiq-hilmi",
+    "birth": "1898",
+    "death": "4 Ağustos 1960",
+    "category": "Tarihçi, eğitimci ve siyasetçi",
+    "tags": [
+      "Kürt tarihi",
+      "Hîwa",
+      "Silêmanî"
+    ],
+    "aliases": [
+      "Rafiq Hilmi",
+      "Refik Hilmi",
+      "ڕەفیق حیلمی"
+    ],
+    "shortBio": "Kerkûk doğumlu Kürt tarihçi, eğitimci ve siyasetçi. Şêx Mehmûd dönemine tanıklık etmiş, Hîwa hareketinin ilk önderlerinden biri olmuş ve Kürt tarihi ile edebiyatı üzerine kalıcı eserler bırakmıştır.",
+    "biography": [
+      {
+        "title": "Kerkûk’tan İstanbul’a: Aile ve ilk öğrenim",
+        "content": "Refîq Hilmî, 1898 yılında Kerkûk’ta doğdu. Babası Salih Abdullah, Osmanlı ordusunda görev alan bir subaydı. İmparatorluğun henüz ayakta olduğu yıllarda dünyaya gelen Hilmî’nin çocukluğu, Güney Kürdistan’ın şehirleriyle Osmanlı eğitim kurumlarının iç içe geçtiği bir muhitte geçti. Joyce Blau’nun Encyclopaedia Iranica için kaleme aldığı biyografi, ilk öğrenimini Silêmanî ve Bağdat’ta gördüğünü, ardından İstanbul’da askerî ve teknik eğitim aldığını kaydeder. Exeter Üniversitesi araştırmacısı Mariwan Rashidirostami de İstanbul’daki öğreniminin mühendislik alanına uzandığını belirtir. Hangi okulda hangi yıl mezun olduğuna dair kesin bir diploma kaydı elde edilemediği için eğitim hayatını bir mezuniyet yılıyla sınırlamak doğru olmaz. Ailesindeki askerlik geleneği, farklı şehirlerde öğrenim görmesi ve diller arasındaki geçişler daha sonra karşılaşacağı meseleler karşısında ona geniş bir hareket alanı açtı. Kürtçenin yanı sıra Türkçe, Arapça, Farsça ve Fransızcaya hâkimdi. İngilizce bildiği de Rashidirostami’nin çalışmasında anılır. İlk çocukluk yıllarına ve annesinin kimliğine dair açık bilgiler son derece sınırlıdır."
+      },
+      {
+        "title": "İmparatorluğun dağılması ve Kürdistan’ın geleceği",
+        "content": "Hilmî’nin gençlik yıllarını anlamak için Birinci Dünya Savaşı sonrasındaki Silêmanî’ye bakmak gerekir. Bir zamanlar Baban emirliğinin merkezi olan bu şehirde, Osmanlı idaresinin çekilmesiyle birlikte Kürtlerin gelecekte hangi siyasi çatı altında yaşayacağı yeniden tartışılmaya başlanmıştı. Kürtlerin özerk veya bağımsız bir siyasi yapı kurma arayışı, bölgeyi kendi çıkarları doğrultusunda yönetmek isteyen İngiliz makamlarıyla çarpışıyordu. 1918 sonunda Şêx Mehmûdê Berzencî’nin Silêmanî merkezli idaresinin ortaya çıkması, ardından 1919 hareketi ve 1922’de yeniden bir Kürt yönetiminin kurulması, Hilmî’nin yalnızca uzaktan takip ettiği hadiseler değildi. Yıllar sonra yayımladığı Yaddaşt adlı hatıratının ilk ciltleri, tam da bu kesişme noktalarının tanıklığını içerir. Hatıratın İngilizce neşrinin tanıtımında da eğitimini Osmanlı ülkesinde tamamladıktan sonra Kürtlerin bağımsızlığı için çalışmaya yöneldiği vurgulanır. Genç Hilmî’nin kendi halkının geleceğini düşünmeye başlamasının tarihsel çerçevesi, bu parçalanma ve yeniden kuruluş dönemidir."
+      },
+      {
+        "title": "Şêx Mehmûd’un çevresinde ve İngiliz görevlilerle ilişkisi",
+        "content": "Şêx Mehmûd’un isteği üzerine Hilmî, İngiliz siyasi görevlisi Edward William Charles Noel’in seyahatlerine eşlik etti; 1918–1922 arasındaki görevlerinde ona Kürtçe ve Farsça öğretti. Bu ilişki Hilmî’yi Kürdistan’ın değişik bölgelerindeki toplumsal ve siyasi gelişmelere yakınlaştırdı. Ancak bir İngiliz görevliye tercümanlık yapmak veya dil öğretmek, Hilmî’nin İngiliz manda idaresinin bütün tercihlerini benimsediği manasına gelmez. Manda yıllarında ilişkiler geçiciydi; Kürt liderlerin kendi amaçları, Londra’nın Irak planlarından farklıydı. Hilmî, Şêx Mehmûd’un yakın çevresinde tanınan, eğitimli ve çok dilli bir aydın haline geldi. Rashidirostami’nin Silêmanî kültür hayatına ilişkin araştırmasında, Şêx’in onu aydınlığına atıfla anması da kaydedilir. 1922 sonbaharında Şêx Mehmûd Silêmanî’de yeniden yönetime geldi. Kasım ayında kendisini Kürdistan kralı ilan ettiği dönemde Hilmî’ye Türk subayı Ali Şafik Bey ile görüşme görevi verdi. Kaynaklar bu görüşmeleri kaydeder, fakat nasıl sonuçlandıklarını açıklamaz."
+      },
+      {
+        "title": "Kürdistan basını: Rojî Kurdistan ve Bangî Kurdistan",
+        "content": "Şêx Mehmûd’un idaresi, Kürtçe basın aracılığıyla kendi toplumsal ve siyasi sesini oluşturmaya çalışıyordu. Hilmî, yönetimin resmî gazetesi Rojî Kurdistan’a ve ayrıca Bangî Kurdistan’a yazılar verdi. Kürtçe yayınların varlığı başlı başına önemliydi: Kürdistan’da gelişen olayların Kürtlerin kendi dilinden anlatılabileceği bir alan açılıyordu. Bu basını, bugün yalnızca bir siyasi iktidarın bildirileri olarak değerlendirmek o yıllarda Kürtçe okur kitlesinin gelişimi bakımından taşıdığı anlamı eksik bırakır. Rojî Kurdistan, hem Kürt hükümetinin hem de onun siyasi iddialarının tarihini araştırmak isteyenler için bir başvuru kaynağıdır. Hilmî’nin gazetedeki yazılarının tümünün imza ve sayfa düzeyindeki dökümü henüz belirlenmiş değildir. Bu yüzden kendisini gazetenin tek kurucusu veya tek yöneticisi gibi tanımlamak için yeterli belge yoktur. Dönemin gazetesinde yazdığı ve hükümetin çevresinde çalıştığı ise açıktır."
+      },
+      {
+        "title": "Silêmanî’de eğitim seferberliği ve Kürt aydınları",
+        "content": "Şêx Mehmûd döneminin ardından Hilmî eğitim alanındaki çalışmalarına devam etti. 1926 yılında Silêmanî’deki Komeley Zanistî Kurdan’ın (Kürtlerin bilim ve kültür cemiyeti) çalışmalarına katılanlar arasında adı vardır. Jordi Tejel’in şehirdeki toplumsal örgütlenme üzerine araştırması, Hilmî’yi o yıl öğretmen sıfatıyla kaydeder. Cemiyetin üye listesi okul mensuplarıyla sınırlı değildi; Cemal Beg Baban gibi hukukçular, tüccarlar, toprak sahipleri ve idari görevlerde bulunmuş Kürtler de buradaydı. Pîremêrd’in aynı çevre içinde kültür ve öğrenim faaliyetlerine verdiği önem, Silêmanî aydınlarının eğitim yoluyla kurmayı umdukları ulusal geleceği yansıtır. Kürt dili ve kültürünün yaşatılabilmesi için yazarlık kadar okulda, sınıfta ve kamusal hayatta da çalışmalar yapılması gerektiği görüşü bu çevreyi birbirine yaklaştırıyordu. Hilmî’nin mesleki silsilesinde 1926’daki öğretmenlik kaydı, sonraki eğitim yöneticiliğinden önce gelen somut bir basamaktır."
+      },
+      {
+        "title": "6 Eylül 1930 ve Kürt ulusal hareketinin yeni dönemi",
+        "content": "Hilmî’nin hayatında 1930 yılı ayrı bir yer tutar. Silêmanî’de halkın siyasi taleplerinin yükseldiği sırada Irak ordusu 6 Eylül’de sivillere ateş açtı. O günkü olaylar, Kürtlerin bağımsız siyasi irade arayışının Irak devletinin otoritesiyle nasıl karşı karşıya geldiğini gösteriyordu. Hilmî de Silêmanî’de gelişen harekete katıldı. Kürt toplumunun kendi dili ve yönetimi üzerinde söz sahibi olma isteği, yalnız kırsal liderlikler etrafında değil, şehirlerin aydınları, öğretmenleri, öğrencileri ve meslek sahipleri arasında da taraftar buluyordu. 1930 hadisesinin Hilmî’nin ileriki siyasi faaliyetlerinde nasıl bir ağırlığı bulunduğunu kestirmek mümkündür; fakat kendisinin o günkü eylemlerine dair kayıtları aşarak belirli bir konum yahut görev icat etmek tarihsel bakımdan yanıltıcı olur. 1934’te Musul’da yayımladığı Kürt tarihine ilişkin çalışma, aynı yıl Silêmanî’de eğitim müfettişliğine atanmasıyla aynı döneme rastlar."
+      },
+      {
+        "title": "Darkar’dan Hîwa’ya: Bir siyasi partinin ortaya çıkışı",
+        "content": "1930’ların ikinci yarısında Hîwa, yani Umut, Kürt siyasi hayatının şehirli örgütlenmelerinden biri olarak gelişti. Bu partinin kökleri Darkar gibi oluşumlara, Komeley Brayetî çevresine ve Kürt aydınlarının ilişkilerine uzanır. Kuruluş yılına ilişkin tarihler birbirinden ayrılır: Joyce Blau 1937 tarihini verirken Kurdistan Memory Programme 1938’i, Rashidirostami’nin tezindeki bir kronoloji 1940’ı öne çıkarır. Aradaki fark, öncü grupların faaliyete geçmesiyle yeni isim altında kurumsallaşmanın farklı tarihlerde değerlendirilmesinden kaynaklanmış olabilir; kaynaklar bu ayrımı her zaman açıkça yapmaz. Kerkûk önemli bir örgütlenme merkeziydi. Hilmî ise hareketin kurucu liderleri arasında ve ilk başkanı olarak öne çıktı. Parti Kürt ulusal hareketini eğitimli şehirli kesim, memurlar ve askerî geçmişi olan kadrolar arasında güçlendirmeye çalıştı. Yayınları arasında Azadî gazetesiyle Şîlan bülteni bulunuyordu. Hilmî’nin tarih yazmayı sürdürürken siyasi bir örgütün başında yer alması, Kürtçe eğitim ve yayın faaliyetlerinin dönemin ulusal hareketinden bağımsız gelişmediğini gösterir."
+      },
+      {
+        "title": "Rojhilat ile bağlar: Mahabad’a giden yol",
+        "content": "Hîwa’nın faaliyetleri yalnızca Irak sınırları içerisinde düşünülmemelidir. 16 Eylül 1942 tarihinde Mahabad’da Komela Jiyanewey Kurdistan’ın kuruluşu sırasında Hîwa adına Yüzbaşı Mîr Hacî Ehmed’in de hazır bulunduğu Joyce Blau’nun çalışmasında belirtilir. Bu temas, Güney ve Doğu Kürdistan’daki oluşumların birbirini takip ettiğini ve devlet sınırlarının ayırdığı Kürt siyasi çevreleri arasında ilişki kurulduğunu gösteren önemli bir kayıttır. Komela ile Hîwa’nın sonraki dönemde de yakın irtibatı oldu. Buna rağmen Hilmî’nin bizzat Mahabad’daki bu kuruluş toplantısında bulunduğunu söylemek için açık bir kanıt yoktur. Belgelenmiş olan Hîwa’nın bir temsilciyle orada bulunmasıdır. 1946’da kurulan Kürdistan Cumhuriyeti’nin toplumsal ve siyasi zemini düşünüldüğünde, ondan önceki bu temasların araştırılması özel bir değer taşır."
+      },
+      {
+        "title": "Kamusal eğitim görevleri ve aile hayatı",
+        "content": "Hilmî, 1934’ün Temmuz ayında Silêmanî’de eğitim müfettişliği yaptı. 1945 Eylülünde Basra’ya, 1946 Kasımında Diyala’ya kültür yönetiminde görev almak üzere tayin edildi. Kürt siyasi hareketine katılması ve Irak devletinde eğitimle ilgili görevler üstlenmesi, aynı hayatın içinde birbirini izleyen gerçeklerdir. Aile hayatından günümüze kalan önemli bir iz, kızı Pâkize Refîq Hilmî’dir. Kürt Kadınları Araştırma ve Arşiv Merkezi’nin Pâkize hakkındaki kaydı doğumunu 8 Nisan 1924’te Silêmanî yakınındaki Surdaş mağarasında, şehir bombardıman nedeniyle boşaltılırken gerçekleşen bir doğum olarak aktarır. Aynı biyografide ailenin 1938’de Bağdat’a taşındığı belirtilir. Pâkize ilerleyen yıllarda dil ve edebiyat alanında akademik çalışmalar yaptı; babasının yazılarını yayıma hazırlamasıyla onun kaleme aldığı tarihî metinlerin sonraki kuşaklara ulaşmasında da rol oynadı. Hilmî’nin eşi ve diğer çocukları hakkında güvenilir biyografik bilgiler sınırlıdır."
+      },
+      {
+        "title": "Edebiyat tarihi, çeviri ve Kürtçe bilgi üretimi",
+        "content": "Hilmî’nin yazarlığı siyasi hatıralardan ibaret değildi. 1934’te Musul’da yayımlanan Kurd le Seretay Mêjûwewe ta ku 1920 adlı kitabı, Kürt tarihini erken çağlardan 1920’ye kadar ele alan bir tarih çalışmasıdır. Şi’r û Edebiyatî Kurdî adlı iki ciltlik incelemesi ise Kürt şiirinin tarihini ve edebî değerini ele alan başvuru kitapları arasına girdi. Iranica ilk diziyi 1941–1953 yılları arasına tarihler; sonraki baskının yılını ilk baskı gibi sunmamak gerekir. Eser 1988’de Pâkize Refîq Hilmî ile İzzeddin Mustafa Rasul tarafından yeniden hazırlandı. Hilmî, Fransızca, Arapça ve Türkçeden Kürtçeye edebî ve bilimsel metinler de çevirmişti. Bunların tümünü tek tek belirlemek için ayrıca eser kataloğu araştırması gereklidir. Bu çalışmaların değeri, Kürtçenin yalnız şiirin dili olarak değil, eleştiri, tarihçilik ve bilimsel tartışmanın dili olarak da kullanılmasına yaptığı katkıda yatar."
+      },
+      {
+        "title": "Yaddaşt: Bir Kürt aydınının tanıklığını kitaba dönüştürmesi",
+        "content": "Hilmî’nin en çok başvurulan çalışması Yaddaşt: Kurdistanî Îraq û Şorişekanî Şêx Mehmûd’dur. Altı cilt halinde 1956–1958 arasında Bağdat’ta yayımlandı. Kürtlerin tarihinin devletlerin arşivlerinden ve yabancı görevlilerin raporlarından ibaret görülmesine karşı, bu kitapta Kürdistan’da bizzat yaşamış bir kişinin görüş ve tanıklıkları vardır. Şêx Mehmûd dönemini, Kürt yönetim denemelerini ve gelişen ulusal hareketi anlamada, dışarıdan yapılan değerlendirmelere Kürtçe bir anlatı ekler. Hatırat olması, her ayrıntının tek başına kesin hüküm sayılabileceği anlamına gelmez. Hilmî olayların içinde yer almış, belli ilişkiler kurmuş ve kendi siyasi kanaatlerini oluşturmuştu; bu nedenle anılarını dönemin diğer tarihî belgeleriyle karşılaştırarak okumak gerekir. 1957’de Cemîl Bendî Rojbeyanî tarafından Arapçaya çevrilen Müzâkerât da bibliyografyada yer alır. Pâkize, babasının yayımlanmamış yazılarından oluşan bir başka Yaddaşt cildini 1993’te Bağdat’ta yayımladı. Bu kitapların farklı neşirleri Indiana Üniversitesi kataloğu gibi kütüphanelerde izlenebilir. Paris Kürt Enstitüsü’nün kaydına göre İngilizce çevirisinin ilk cildi Fereydun Refîq Hilmî tarafından hazırlanmış, 1998’de Londra yakınlarındaki Greenford’da New Hope tarafından basılmıştır. Kitabın 168 sayfalık ilk cildi fotoğraf ve dizin de içerir. Ölümünden otuz sekiz yıl sonra başka bir dile çevrilmesi, Hilmî’nin tarihçiliğinin aile eliyle korunup yeni bir okur topluluğuna aktarılmasına örnektir."
+      },
+      {
+        "title": "Son yılları, ölümü ve geride kalan tarih birikimi",
+        "content": "Irak’ta monarşiyi sona erdiren 14 Temmuz 1958 değişiminden sonra Hilmî’ye 1959 yılında Irak’ın Ankara büyükelçiliğinde kültür ataşeliği görevi verildi. İstanbul’da öğrenim gördüğü gençlik yıllarından sonra yeniden Türkiye’de bulunması hayatının son dönemine rastlar. 4 Ağustos 1960’ta, 62 yaşındayken hayata veda etti. Iranica ölüm yerini Bağdat olarak verirken Kurdipedia’nın veri kaydında Kerkûk yazılıdır. Paris Kürt Enstitüsü İngilizce hatırat baskısının tanıtımında ölümün bir felç sonrasında gerçekleştiği belirtilir. Ölüm yeri ve şartlarına ilişkin bağımsız resmî kayıtlar elde edilmediği için şehir konusunda bu kaynak ayrılığını korumak gerekir. Hilmî’nin yaşadığı dönemin siyasi örgütleri ve idareleri zaman içinde dağıldı veya değişti. Elindeki kalemle o döneme ilişkin anıları ve Kürt edebiyatına dair birikimi yazıya geçirmesi ise farklı bir kalıcılık kazandırdı. Bugün Güney Kürdistan tarihinin 1918–1930 arasındaki safhalarını araştıranlar, onun kitaplarında hem bir gözlemcinin hem de mücadelenin içinde yer alan bir Kürt aydınının sesini bulabilir."
+      }
+    ],
+    "sources": [
+      "Joyce Blau, Encyclopaedia Iranica, Ḥelmi, Rafiq | https://www.iranicaonline.org/articles/helmi-rafiq/",
+      "Mariwan Rashidirostami, Theatre and Cultural Nationalism, Exeter doktora tezi, s. 86–92, 114 | https://ore.exeter.ac.uk/repository/bitstream/10871/19578/1/RashidirostamiM.pdf#page=87",
+      "Jordi Tejel, Urban Mobilization in Iraqi Kurdistan during the British Mandate: Sulaimaniya 1918–30, 2008 | https://doi.org/10.1080/00263200802120608",
+      "Kurdistan Memory Programme, Hîwa ve kuruluş tarihi | https://kurdistanmemoryprogramme.com/history-of-the-kurds/",
+      "Kürt Kadınları Araştırma ve Arşiv Merkezi, Pâkize Refîq Hilmî hayatı | https://pirtukxaneyajinenkurdistan.com/?p=868",
+      "Indiana University, Yāddāsht katalog kaydı | https://iucat.iu.edu/iuc/5629053",
+      "Paris Kürt Enstitüsü, Kurdistan at the Dawn of the Century, İngilizce neşir kayıt bilgisi | https://pmb.institutkurde.org/opac_css/index.php?lvl=notice_display&id=3662",
+      "Yaddaşt, Kürtçe baskı tanıtımı | https://www.illakitap.com/yadast",
+      "Kurdipedia, biyografi kaydındaki ölüm yeri ve Hîwa tarihi | https://www.kurdipedia.org/default.aspx?lng=8&q=20220121070743402213"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-ibrahim-ehmed",
+    "name": "Îbrahîm Ehmed",
+    "slug": "ibrahim-ehmed",
+    "birth": "6 Mart 1914",
+    "death": "8 Nisan 2000",
+    "category": "Hukukçu, romancı ve siyasetçi",
+    "tags": [
+      "Kürt siyasi tarihi",
+      "Gelawêj",
+      "Soranî"
+    ],
+    "aliases": [
+      "İbrahim Ahmed",
+      "Ibrahim Ahmad",
+      "Ibrahim Ahmed",
+      "Ibrahîm Ehmed",
+      "ئیبراهیم ئەحمەد"
+    ],
+    "shortBio": "Silêmanî doğumlu hukukçu, romancı, yayıncı ve Kürt siyasetçi. Gelawêj dergisinin kurucularından, Janî Gel romanının yazarı ve Kürt siyasi hareketinin uzun yıllar boyunca etkili isimlerinden biridir.",
+    "biography": [
+      {
+        "title": "Silêmanî’de çocukluğu, ailesi ve öğrenimi",
+        "content": "Îbrahîm Ehmed, 6 Mart 1914’te Silêmanî’de dünyaya geldi. Paris Kürt Enstitüsü’nün Nisan 2000 tarihli vefat kaydına göre ailesi şehirde ticaretle uğraşan varlıklı bir aileydi. Doğduğunda Kürdistan’ın bu kesimi halen Osmanlı İmparatorluğu’nun sınırları içinde bulunuyordu. Henüz çocukken imparatorluk dağıldı, Şêx Mehmûd’un Silêmanî’deki yönetim girişimleri başladı ve İngiliz idaresi altında yeni bir Irak devleti kuruldu. Dolayısıyla yetiştiği şehir Kürtlerin yeni kurulan devlet içindeki durumlarının, ulusal haklarının ve Kürtçenin geleceğinin sıkça tartışıldığı bir yerdi. Ailesinin fertlerinin adları ve ilk öğretim yıllarına dair bütün ayrıntılar elde edilmiş değildir. Gençlik öğreniminin ardından Bağdat Üniversitesi’nde hukuk okudu; 1937 yılında diplomasını aldı. Daha sonra hem Kürt siyasetinde hem de edebiyatında görülen adalet ve halkın kendi geleceği üzerinde karar verme düşüncesiyle hukuk öğrenimi arasındaki ilişkiyi göz ardı etmemek gerekir. 1940’lara geldiğinde Kürdistan’ın farklı şehirlerinde mesleğini icra eden bir hukukçu olarak toplum hayatının içindeydi."
+      },
+      {
+        "title": "Gençlik şiirleri, Şam ve Silêmanî’deki dergiler",
+        "content": "Ehmed henüz yirmili yaşlarının başlarındayken edebiyata yönelmişti. PUKmedia’nın eser dökümünde 1933 yılında Bağdat’ta yayımlanan Yadgarî Lawan, şiir ve öykülerinden oluşan gençlik kitabı olarak gösterilir. Aynı yıl kaleme aldığı belirtilen Awat û Nahumêdî adlı romanı ise bu bibliyografyada yayımlanmamış olarak yer almaktadır. Jîyan dergisi Silêmanî’de, Hawar ise Celadet Alî Bedirxan’ın öncülüğünde Şam’da yayımlanıyordu. Joyce Blau, 2000 yılında Études kurdes dergisinde yayımlanan vefat yazısında, Ehmed’in Hawar çevresiyle irtibat kurduğunu ve ilk şiirlerinden bazılarının Hawar ve Jîyan’da yayımlandığını kaydeder. Kürtçe edebî yayınların sınırları aşan bir okur ve yazar çevresi oluşturması bakımından bu ilişki önemlidir. Henüz genç bir hukukçunun farklı Kürtçe yayın çevreleriyle temas kurmuş olması, sonraki dergi girişimlerinin de habercisidir. Söz konusu şiirlerin asıl nüshalarının imza ve sayfa düzeyinde tümü henüz tespit edilmediğinden herhangi bir şiiri ilk yayımlanan eseri olarak kesinleştirmemek gerekir."
+      },
+      {
+        "title": "Gelawêj: Kürtçe bir edebiyat dünyasının kurulması",
+        "content": "Ehmed’in kültür hayatındaki en belirgin katkılarından biri, 1939’dan itibaren Bağdat’ta çıkarılan Gelawêj dergisidir. Yazar Elâeddîn Seccadî de PUKmedia’nın kaydına göre kuruluş çalışmasına katılan isimlerdendir. Yıldız adını taşıyan bu derginin 1939–1949 arasındaki yayım hayatı, Soranî edebiyatında önemli bir döneme karşılık gelir. İlk sayısının Aralık 1939’da çıktığı University of Exeter’a bağlı Digital Archive of the Middle East’in arşiv kaydında görülmektedir: Kürtçe derginin özgün sayfalarının tıpkıbasımları, Binkey Jîn tarafından 2015’te Hewlêr’de yayımlanmış derleme sayesinde yeniden erişilebilir durumdadır. Arşivden ilk yılın nüshalarında yer alan edebî yazılar, şiirler, dil tartışmaları, çeviri metinler, okur ilanları ve eğitime ilişkin içeriklerin varlığı anlaşılır. Gelawêj’in sadece kendi eserlerini yayımlamak için kurulmuş bir yazar dergisi olmadığı, çok sayıda Kürt aydınının çalışmalarına ev sahipliği yaptığı görülür. Bir dergiyi on yıla yakın ayakta tutmak, Kürtçe yazının sürekliliği ve okurlar arasındaki iletişim bakımından büyük önem taşıyordu. Ehmed burada hem yayımlama hem de editörlük sorumlulukları üstlendi."
+      },
+      {
+        "title": "Avukatlık, hâkimlik ve hukuk düşüncesi",
+        "content": "Üniversite mezuniyetinin ardından avukatlık yapan Ehmed, 1940’lı yıllarda Hewlêr ve Helebce’de hâkim olarak da görev aldı. PUKmedia bu görevleri 1942–1944 arasına yerleştirir. Paris Kürt Enstitüsü kütüphanesinde saklanan, kendisine ait biyografi maddesi bulunan Fransızca bir dönem yayını, Bağdat Hukuk Fakültesi’ndeki eğitiminin sonunda Kürtlerle Araplar arasındaki ilişkileri ele alan bir çalışma yayımladığını ve bunun nedeniyle mahkemeye çıkarıldığını bildirir. Çalışmanın asıl nüshasına erişilmediği için başlığını ve bütün tezlerini kesinleştirmek mümkün değildir. Bununla birlikte hukuk mesleğinde çalışan bir Kürt aydınının Kürt-Arap ilişkilerine dair görüşlerini yazıya döktüğü kaydı, daha sonra karşılaşacağı siyasi yargılamalar açısından da dikkate değerdir. Gelawêj yayınını sürdürdüğü yıllar aynı zamanda mezuniyet sonrası meslek hayatının ve siyasi örgütlenmeye yönelmesinin kesiştiği dönemdir."
+      },
+      {
+        "title": "Komela Jiyanewey Kurdistan, Mahabad ve Kürt siyasi birliği",
+        "content": "1944 yılına geldiğinde Îbrahîm Ehmed, Doğu Kürdistan’da ortaya çıkan Komela Jiyanewey Kurdistan’ın (Kürdistan’ın yeniden doğuşu için kurulan cemiyet) çalışmalarına katıldı. Güney Kürdistan’daki Silêmanî şubesindeki yeri, PUKmedia’nın 2022 biyografisinde yöneticilik olarak kaydedilmektedir. Ardından 1945’te İran’daki Kürdistan Demokrat Partisi’nin teşekkülü, 1946’da Mahabad merkezli Kürdistan Cumhuriyeti’nin ilanı ve Irak’taki Kürt siyasi teşkilatlanması birbirini izledi. Irak’taki Kürdistan Demokrat Partisi (KDP) ile İran’daki aynı adlı parti ayrı örgütlerdir. Ehmed’in Doğu Kürdistan’daki hareketle ilişkisi, Kürt siyasi mücadelesinin bir devletin sınırlarına indirgenemeyeceğini göstermektedir. Kendisinin 1997’de International Journal of Kurdish Studies’de yayımlanan The Republic of Kurdistan: A Personal Memoir adlı yazısı da Kürdistan Cumhuriyeti tarihine kendi gözünden bakan bir tanıklık olarak bilinmektedir. Yazının tamamı değil, bibliyografik bilgisi doğrulandığından içeriğindeki sözleri doğrudan aktarmak yerine eseri bu yönüyle kaydetmek yerinde olur."
+      },
+      {
+        "title": "Tutuklanması, hapis hayatı ve Kürt siyasi basını",
+        "content": "Irak monarşisinin baskısı altında Kürt siyasetçiler oldukça sınırlı bir hareket alanına sahipti. Ehmed de 1949’da siyasi faaliyetlerinden dolayı yargılandı. PUKmedia ve Paris Kürt Enstitüsü’nün 2000 tarihli vefat yazısı, iki yıl hapis ve ardından iki yıl zorunlu ikamet cezası aldığını aktarır. PUKmedia cezanın Bağdat ve Kerkûk’ta geçirildiğini belirtir. Enstitü arşivinde yer alan daha eski Fransızca biyografide ise üç yıl hapis, üç yıl gözetim altında ikamet kaydı bulunmaktadır. Yargı kararının aslına ulaşılamadığından kesinlikle ne kadar müddet hapiste kaldığını bu belgelerden tek başına belirlemek mümkün değildir. Aynı nedenle bir partinin yayın organının idaresinde adının geçmesiyle o tarihte nerede özgür olarak bulunduğunu birbirinden ayırmak gerekir. PUKmedia’nın kronolojisinde Ehmed, sonradan Rizgarî ve ardından Xebat gibi Kürt siyasi yayınlarının yönetiminde yer alır. Siyasi hayatındaki tutuklanma ve sürgün dönemleri, Kürtçe edebiyat yayıncılığının ortadan kalkmasına yol açmadı; yaşamının ilerleyen yıllarında yazdığı romanlar bu tecrübelerle iç içe gelişti."
+      },
+      {
+        "title": "KDP genel sekreterliği ve 1958’de Barzanî’nin dönüşü",
+        "content": "Ehmed, Irak’taki Kürdistan Demokrat Partisi’nin yönetim kadrosuna yükseldi. Genel sekreterliğe getirildiği yıl, kaynaklarda 1952 veya 1953 şeklinde verilmekte; Enstitü’nün 2000 tarihli vefat yazısı ise daha erken bir döneme bağlamaktadır. Ortaklaşan gerçek, 1950’lerde partinin etkili yöneticilerinden biri olduğu ve Kürt ulusal hareketinin gelişiminde önemli sorumluluk taşıdığıdır. 14 Temmuz 1958’de Irak’ta monarşi sona erdi. Yeni yönetimin davetiyle Sovyetler Birliği’nde sürgünde bulunan Mela Mistefa Barzanî, Ekim 1958’de Irak’a geri döndü. Joyce Blau, dönüş sırasında Barzanî ve yanındakilere eşlik etmek üzere partili arkadaşlarının Ehmed’i görevlendirdiğini kaydeder. Kürt hareketinin önde gelen iki isminin bu aşamada birlikte hareket ettikleri, daha sonraki siyasi ayrılıklar düşünülünce önemli bir ayrıntıdır. Ehmed’in hukuk ve basın tecrübesi ile Barzanî’nin Kürdistan’daki toplum ve siyasi liderlik deneyiminin aynı hareket içinde buluştuğu dönem, onların görüşlerinin her zaman birbirine denk olduğu anlamına gelmez."
+      },
+      {
+        "title": "Kürt ulusal siyasetindeki ayrılıklar ve 1970’ler",
+        "content": "1961’den itibaren Irak’taki Kürt hareketi yeniden savaş koşulları içine girdi. 1960’ların ortalarında, KDP’nin siyasi yönü ve liderliği hakkındaki ayrılık derinleşti. Ehmed ve Celal Talebanî, Mistefa Barzanî’nin liderliğiyle anlaşmazlığa düştüler. PUKmedia 1964’te siyasi bölünmenin meydana geldiğini, Études kurdes ise ayrışmanın 1966 yılında silahlı hareketten kopuşa vardığını bildirir. Bunlar tek bir günde meydana gelmiş olaylar değil, bir süreye yayılan siyasi kırılmanın farklı safhalarıdır. Celal Talebanî, Ehmed’in damadıydı. 1970’te yeniden yakınlaşma yaşanmış olsa da 1975’te Kürt hareketinin çözüldüğü koşullarda yeni siyasi teşkilatlanma meydana geldi. Yekîtiya Niştimanî ya Kurdistanê’nin (YNK) doğuşu bu uzun ayrılık hattıyla bağlantılıdır; örgütün kuruluşundan başlayarak Celal Talebanî tarafından yönetildiği Paris Kürt Enstitüsü’nün kaydında belirtilir. Ehmed’in etkisini aktarmak, ona tek başına örgütün bütün kuruluş kararlarını mal etmeyi gerektirmez."
+      },
+      {
+        "title": "İngiltere’ye sürgünü ve Çirîkey Kurdistan",
+        "content": "6 Mart 1975 Cezayir Anlaşması’nı izleyen siyasi çöküş, çok sayıda Kürt için yerinden edilme ve sürgün anlamına geldi. Ehmed de önce İran’a, ardından İngiltere’ye geçti. Londra’da yaşarken siyasetten tamamen kopmadığı gibi Kürtçe yayıncılığı da bırakmadı. 1979’un Temmuz ayında Çirîkey Kurdistan adlı derginin yayımlanmaya başladığı, Joyce Blau’nun 2000 tarihli vefat yazısında kayıtlıdır. Adı Kürdistan’ın kıvılcımı anlamına gelen bu yayın, ülkesinden uzakta yaşayan bir Kürt aydınının kendi diliyle ve kendi toplumu hakkında yazmayı sürdürmesi bakımından önemlidir. PUKmedia’nın bibliyografisine göre Bawik û Kur (Baba ve Oğul) adlı öyküsü 1979’da, Pirsey Şehîd adlı öyküsü 1980’de bu dergide yer aldı. Ömrünün ilk edebî dergisi Gelawêj ile kırk yıl sonra Londra’da çıkardığı dergi aynı sürekliliği taşır: bulunduğu siyasi koşullar değişse dahi Kürtçe üretim devam etti."
+      },
+      {
+        "title": "Janî Gel: Bir halkın sancısını anlatan roman",
+        "content": "Ehmed’in edebiyat hayatındaki en tanınmış eseri Janî Gel’dir. Romanı 1956’da yazdığı, 1972’de Silêmanî’de yayımlandığı kabul edilmektedir. Paris Kürt Enstitüsü’ne göre eserin ilk sayfalarından bazıları 1969–1970 yıllarında Rizgarî adlı siyasi ve kültürel haftalık yayında da basılmıştı. Eserin adında gel kelimesi halkı ifade eder ve jan, acı veya sancı anlamına gelir. PUKmedia’nın açıklamasında başlıktaki doğum sancısı çağrışımının bir halkın doğuşu ve gelişimi için kullanılan ikili anlama yaslandığı belirtilir. Romanın asıl konusu Kürt toplumunun siyasal ve sosyal sorunlarıdır; baskı altındaki bir toplumda olaylara gözünü açan insanların mücadelesi eserin merkezinde yer alır. Yazar karakterlerinin milliyetini açıkça belirtmemiş olsa da çağdaş Kürt okuru metnin nereden beslendiğini anlamıştı. Eserin yazılış ve basım yılları arasındaki uzun mesafe, dönemin yayın ortamını göz önüne sermektedir. Soranî roman tarihinin ilklerine ilişkin farklı değerlendirmeler bulunduğundan, Janî Gel’i tartışmasız ilk Kürt romanı ilan etmek doğru olmaz; aynı zamanlarda Güney, Doğu ve Sovyet Kürdistan’ında farklı yayın tecrübeleri vardı."
+      },
+      {
+        "title": "Eserlerinin çevirileri ve diğer edebî çalışmaları",
+        "content": "Janî Gel’in Soranî okurları dışında da tanınmaya başlaması bir dizi çeviriyle gerçekleşti. Paris Kürt Enstitüsü’nün kaydı, Mihemed Ehmed Qazî’nin Farsça çevirisini 1978 tarihli Agâh baskısıyla anarken PUKmedia’nın eser listesinde İran’da yayımlanan Farsça baskı 1980 olarak belirtilir. İki farklı yılın basım geçmişindeki farklı edisyonlara ait olması mümkündür; ilk baskı nüshaları görülmeden aynı baskı oldukları ileri sürülmemelidir. Elîşêr’in Kurmancî çevirisi Jana Gel adıyla 1992’de Stockholm’de APEC tarafından basıldı. Fransızca çeviri ise Ismael Darwish tarafından yapıldı ve 1994’te L’Harmattan yayınevinde Mal du Peuple adıyla yayımlandı. Aynı tarihte Türkçe çevirisi de yayımlanmış olarak kaydedilir. Paris Kürt Enstitüsü’ne göre Gelawêj’de önceden yayımlanmış hikâyelerinin derlemesi Kwêrewerî 1959’da Bağdat’ta basılmıştır. 1961 yılında yazdığı belirtilen Dirk û Gul adlı iki ciltlik romanı 1991’de Stockholm’de yayımlandı. PUKmedia listesinde Jiyan û Xebat (1961) ve Herzekarî û Hejarî (1972) adlı romanların yayımlanmamış olarak anıldığı görülür. Bu kayıtların ardından yapılmış herhangi bir baskı burada doğrulanmadığı için günümüzde de mutlaka yayımlanmamış olduklarını söylemek yerine bu bibliyografideki durumlarını kaydetmek daha yerindedir."
+      },
+      {
+        "title": "Ailesi, eşi ve Kürt edebiyatına uzanan ikinci bir Gelawêj",
+        "content": "Îbrahîm Ehmed’in eşi, 1930’da Musul’da doğduğu kaydedilen yazar Sacide Salih Fettah’tı. Eşinin kalem adı Gelawêj’di; Ehmed’in 1939’da çıkarmaya başladığı dergiyle aynı adı taşıması, bu adın sonraki kuşaklar için aile ve Kürt edebiyatı arasındaki bağı da hatırlatmasına yol açar. Joyce Blau’nun Études kurdes’deki vefat yazısı Sacide’yi edebî yetenekleriyle anmıştır. Çocukları arasında Hero Îbrahîm Ehmed ve Şanaz Îbrahîm Ehmed bulunur; PUKmedia 2026’da yayımladığı anmada her iki kızını da adıyla belirtir. Hero, Celal Talebanî ile evliydi. Bu aile bağlarını kayda geçirmenin amacı, Ehmed’in siyasi çevresini ve Kürt tarihindeki kişi ilişkilerini doğru anlamaktır; onun kendi çalışmalarını yakınlarının siyasi görevleriyle karıştırmak değildir. Eşi ve çocuklarının hayatlarının ayrı biyografilerde anlatılması da Kürt kadınlarının siyasi ve kültürel tarihini görünür kılmak açısından değerlidir."
+      },
+      {
+        "title": "Ölümü ve Silêmanî’ye dönüşü",
+        "content": "Îbrahîm Ehmed, 8 Nisan 2000 tarihinde Londra’daki evinde, 86 yaşında hayata veda etti. Sıradan bir sürgün vedasından farklı olarak cenazesi kendi vasiyeti gereğince doğduğu şehir olan Silêmanî’ye getirildi. Paris Kürt Enstitüsü’nün ölümün hemen ardından yayımladığı Nisan 2000 bülteni, cenazeye on binlerce kişinin katıldığını yazar. 1914’te dünyaya geldiği, gençliğinde şiir yazdığı ve Kürt siyasi hayatına katıldığı şehir, böylece hayatının sonunda da ona ev sahipliği yaptı. Londra’daki ölüm tarihi çağdaş vefat duyuruları ve Paris Kürt Enstitüsü’nün kayıtlarıyla sabittir; ölüm nedeni hakkında aynı kaynaklarda açık ayrıntı bulunmadığından bir hastalık adı vermek doğru olmayacaktır. Ehmed’in kendi hayatına, Kürdistan tarihindeki tartışmalara, edebiyatın baskı altındaki toplumlarda oynadığı role ve Kürtçe basının uzun geçmişine ilişkin mirası; romanlarında, hatıratında ve çıkardığı dergilerde izlenebilmektedir. Onu yalnız parti siyasetiyle tanımlamak, bir romancının ve Kürtçe yayın emekçisinin yaşamını eksik anlatmak olur."
+      }
+    ],
+    "sources": [
+      "Paris Kürt Enstitüsü, Nisan 2000, Bulletin 181, ölüm haberi ve çağdaş biyografi | https://www.institutkurde.org/publications/bulletins/181.html",
+      "Joyce Blau, Ibrahim Ahmed, Études kurdes II, 2000, s. 99–101 (çağdaş vefat yazısı) | https://www.institutkurde.org/publications/etude_kurdes/pdf/etud2.pdf#page=99",
+      "Paris Kürt Enstitüsü arşivi, dönem biyografisi, basılı s. 107 | https://bnk.institutkurde.org/images/pdf/F15HG3LP6E.pdf#page=109",
+      "PUKmedia, parti çevresinin biyografik kaydı ve eser listesi, 8 Nisan 2022 | https://www.pukmedia.com/EN/Details/72820",
+      "Digital Archive of the Middle East, Gelawêj 1939–1940 ilk cilt tıpkıbasım kaydı | https://humanities-collections.exeter.ac.uk/dame/s/en/item/17764",
+      "Hashem Ahmadzadeh, World Congress of Kurdish Studies, 2006, Kürt romanının gelişimi | https://www.institutkurde.org/en/conferences/kurdish_studies_irbil_2006/Hashem%2BAHMADZADEH.html",
+      "Lolav Alhamid, University of Kent tez çalışması, Janî Gel'in yayımı | https://kar.kent.ac.uk/64380/1/57Kent%202017%20Lolav%20Alhamid%20Thesis.pdf#page=37",
+      "PUKmedia, 8 Nisan 2026 anma kaydı | https://pukmedia.com/EN/Details/81049",
+      "Janî Gel kitap ve çeviri bibliyografisi | https://www.erostrate.org/en/oeuvres/irak-3.html"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-qedri-can",
+    "name": "Qedrî Can",
+    "slug": "qedri-can",
+    "birth": "1911 (belge araştırmasına göre), Dêrik",
+    "death": "9 Ağustos 1972, Şam",
+    "category": "Şair, yazar, çevirmen ve eğitimci",
+    "tags": [
+      "Hawar",
+      "Kurmancî",
+      "Şiir"
+    ],
+    "aliases": [
+      "Qedrîcan",
+      "Abdulkadir Aziz Can",
+      "Ebdilqadir Ezîz Can",
+      "Kadri Can",
+      "Kedrican"
+    ],
+    "shortBio": "Kürtçe modern şiir ve öykünün Hawar kuşağındaki öncülerinden; öğretmenliği, çevirileri ve sürgünde sürdürdüğü edebî çalışmalarıyla tanındı.",
+    "biography": [
+      {
+        "title": "Dêrik’te doğan bir Kürt çocuğu",
+        "content": "Qedrî Can, asıl adıyla Abdulkadir Aziz Can, 1911 yılında Mêrdîn’in Dêrik ilçesinde dünyaya geldi. Dêrika Çiyayê Mazî, ileride onun şiirlerinde özlemini duyduğu yurt olarak yeniden karşımıza çıkacaktı. Ailesi ona evde Qedrî derdi. Occo Mahabad’ın Dîlawer Zengî’nin çalışmasından hareketle verdiği bilgilere göre annesi Derikli Ayşe Hanım’dı; babası oğlunun öğrenim görmesine önem veriyordu. İlk eğitimini memleketinde aldı. Doğum yılı hakkında 1916 ve 1919 gibi farklı tarihler de ileri sürülmüştür. Zengî’nin incelediğini belirttiği okul ve evlilik belgeleri 1911 yılını desteklediğinden arşivde bu tarih esas alınmıştır. Zengî’nin sözünü ettiği belgelerin asılları ayrıca incelenmediğinden gün ve ay kesinleştirilememektedir. Aile çevresinin ve çocukluk yıllarının bütün ayrıntıları bilinmemekle birlikte, daha sonraki eserleri memleketinin doğasına ve çocukluğunun dünyasına ne kadar bağlı olduğunu göstermektedir."
+      },
+      {
+        "title": "Konya yılları ve sınırın ötesine gidiş",
+        "content": "Öğretmen olmak üzere Konya’da öğrenim gördü. Matematik ve fen derslerindeki başarısı, ailesinin onu bu okula göndermesinde etkili olmuştu. Cumhuriyetin ilk yıllarında Kürtçe eğitim olanaklarının yokluğu ve Kürt kimliği üzerindeki baskılar onun kuşağının en ağır meseleleri arasındaydı. Öğrencilik yıllarında Reşîdê Kurd ile dostluğu gelişti. 1925 ayaklanması sonrasında yaşanan baskılar ve Ağrı hareketinin başlaması genç Kürt aydınlarının yaşamını doğrudan etkiliyordu. Bu ortamda Kürt kültürüyle ilgili çalışmalar yürütmek bile kişisel bir risk hâline gelebiliyordu. İki arkadaş 1928’de Türkiye sınırının güneyine geçerek Amûdê’ye ulaştılar. Cegerxwîn hatıralarında, ikisinin liseyi tamamlamış olarak geldiğini aktarır. Dostları Dr. Xalid Qotreş ise Qedrî Can’ın eğitimi henüz tamamlanmadan ayrıldığını söylemiştir. Zengî’nin bulduğu belgede dördüncü sınıfta okuduğuna dair kayıt bulunması kesin bir mezuniyet hükmü vermek için yeterli değildir. Bu sürgün, mesleğini bırakmasına değil, eğitimciliğe başka bir ülkede devam etmesine yol açtı."
+      },
+      {
+        "title": "Amûdê’den Şam’a öğretmenlik",
+        "content": "Suriye’ye vardığında yeni bir eğitim düzenine uyum sağlaması gerekiyordu. Arapçayı kısa zamanda öğrendi. Qotreş’in aktardığına göre Selemiye’de tarım okulunda öğretmenlik eğitimi gördü, daha sonra Antakya’da çalıştı ve burada Memdûh Selîm ile tanıştı. Amûdê ve Qamişlo’da öğretmenlik yaptıktan sonra Şam’a yerleşti. Kürtlerin yaşadığı mahallelerde çocuklarla kurduğu ilişki, dilin yeni kuşaklara aktarılması açısından özel bir yer taşıyordu. Bir dönem eğitim bakanlığında da görev aldığı nakledilir. Bu yıllarda yazılı Kürtçenin gelişimi, yalnızca edebiyat merakıyla açıklanamayacak kadar acil bir ihtiyaçtı: çocukların kendi dillerini okuyabilmesi, okuryazarlığın genişlemesi ve sürgündeki bir halkın ortak hafızasının korunması gerekiyordu. Öğretmenlik ve yazarlık Qedrî Can’ın yaşamında bu sebeple iç içe geçti. Görev yaptığı okulların ve sınıfların eksiksiz listesi elimizde olmadığından belli bir okulda kaç yıl çalıştığı gibi kesin süreler vermiyoruz."
+      },
+      {
+        "title": "Hawar’ın ilk sayılarından itibaren yazarlık",
+        "content": "Celadet Alî Bedirxan’ın 15 Mayıs 1932’de Şam’da çıkarmaya başladığı Hawar, Qedrî Can’ın sesini Kürt okuruna ulaştıran başlıca yayın oldu. İlk sayıda Osman Sebrî’ye hitaben kaleme aldığı Hawar Hebe Gazî li Dû Ye başlıklı kısa nesrinde karanlık, soğuk ve yalnızlık duyguları içinden konuşuyordu. Erdoğan Alparslan’ın öykü incelemesinde bu yazı modern kısa öykünün küçük ölçekli örneklerinden biri olarak değerlendirilir. İkinci sayının 1 Haziran 1932 tarihli içindekiler sayfasında Gundê Nûava açıkça Qedrîcan imzasıyla kayıtlıdır. Aynı sayının 10. sayfasında Osman Sebrî’nin Qedrî Can’a ithaf ettiği Berdêlk şiiri bulunur. Bu karşılıklı sesleniş, Hawar’ın yalnızca bir yayın değil, birbirlerinden güç alan Kürt yazarlarının buluşma yeri olduğunun güzel bir belgesidir. Kürtçenin yeni Latin yazısıyla yayımlanan metinler, yazarların birbirlerinin dil tercihlerini görebildiği ve okurların da bunlara alışabildiği bir edebî dünya yarattı. Qedrî Can burada hem şiir hem nesir yayımladı; Ronahî ve Roja Nû’daki çalışmalarıyla da bu çevrenin sürekliliğine katkıda bulundu."
+      },
+      {
+        "title": "Modern şiir arayışları",
+        "content": "Qedrî Can’ın şiirinde ilk dönemden başlayarak klasik biçimlerle yeni anlatım imkânları yan yana bulunur. Kürt şiirinin aruz ve geleneksel ölçüyle kurduğu ilişkinin farkındaydı; zamanla serbest biçimde şiir yazan Kurmancî şairlerinin öncüleri arasında yer aldı. Rêya Teze, Xewna Hişyariyê, Dadê, Hesinker ve Di Şorezarekê de gibi metinler onun şiir dünyasını anlamak için önemlidir. Bazılarında toplumsal meseleler ve eşitsizlikler, bazılarında dostluk, anne sevgisi, yurt hasreti ve insanın geleceğe ilişkin umutları vardır. Mesele yalnızca şiirin ölçüsünü değiştirmek değildi. Gündelik hayatta konuşulan Kürtçenin de büyük bir edebiyat dilinin taşıyabileceği duyguları, siyasal düşünceleri ve kişisel deneyimleri anlatabileceğini ortaya koyuyordu. Bu yönüyle Hawar’daki arkadaşlarından Cegerxwîn ve Osman Sebrî ile aynı kuşağın içinde, kendine özgü bir çizgi oluşturdu. 1930’lardan itibaren yayımlanan eserler, onun edebî kişiliğinin bir anda değil, yıllar içinde geliştiğini gösterir."
+      },
+      {
+        "title": "Aile hayatı ve sürgün yılları",
+        "content": "1939’da Nilüfer Hanım ile evlendi. Çiftin çocukları Mizgîn, Şêrîn ve Serwer idi. Occo Mahabad’ın biyografisinde çocukların doğum yılları sırasıyla 1943, 1945 ve 1948 olarak verilir. Öğretmenlik yaparak ailesinin geçimini sağladığı yıllar, aynı zamanda Hawar çevresindeki en verimli dönemine rastlar. Şam’ın Kürt aydınları için taşıdığı anlam, sürgünün güçlüklerini ortadan kaldırmıyordu. Bir ailenin geçimini sürdürürken Kürtçe eser üretmenin ve başkalarının eserlerini yayıma hazırlamanın gerektirdiği emek, onun yaşamının günlük tarafını kavramamızı sağlar. Daha sonraki şiirlerinde memleketine duyduğu özlem güçlü biçimde yaşar. Dêrika Çiyayê Mazî adlı şiiri, doğduğu yeri uzak bir coğrafi noktadan ziyade aile köklerinin bulunduğu yurt olarak anmasının örneğidir. Bu metinlerde ortaya çıkan hasret duygusu, onun gençlikte ayrıldığı topraklarla bağının hiçbir zaman edebî hayatından silinmediğini gösterir."
+      },
+      {
+        "title": "Kürtçe öykünün gelişmesindeki yeri",
+        "content": "Qedrî Can şiirleri kadar öyküleriyle de tanınmayı hak eden bir yazardır. Erdoğan Alparslan’ın 2021’de yayımlanan incelemesinde, ulaşılabilen çalışmalar arasında 14 öykü ve 26 şiir tespit edildiği belirtilir. Bu rakam bütün ömrü boyunca yazdıklarının kesin toplamı değildir. İncelemenin konusu olan metinler arasında Hêva Çardeşevî, Nêçîra Berazan, Buhara Dêrikê, Guneh, Rojên Derbasbûyî, Sond, Serancam, Sehên Zozanan ve Gulçîn vardır. Hêva Çardeşevî’de ayla konuşan anlatıcı, uzak düştüğü yurdu aramaktadır. Rojên Derbasbûyî’de geçmişin hatıraları öğretmenlik ve sürgün deneyimiyle ilişkilendirilen bir anlatının içinde canlanır. Öykülerinde bazen olaydan çok ruh hâli önem kazanır; rüya ile uyanıklığın birbirine karıştığı sahneler okuru anlatıcının iç dünyasına yaklaştırır. Kısa ve etkili sonları, onu döneminin başka öykücülerinden ayıran özellikler arasındadır. Bunlar, modern Kurmancî nesrin gelişmeye başladığı bir dönemde yazıldıkları için bugün özellikle dikkatle okunmalıdır."
+      },
+      {
+        "title": "Çeviriler ve farklı Kürt edebiyat çevreleri",
+        "content": "Kendisi çok yönlü bir yazardı; Kürtçeye başka edebiyatlardan metinler kazandırdı. Mısırlı yazar Mustafa Lütfî el-Menfelûtî’nin bir öyküsünü Tayek Porê Spî adıyla çevirdi; çeviri Ronahî’de yayımlandı. Grigori Petrov’un Beyaz Zambaklar Ülkesinde adlı eserini Kürtçeye aktardı; bölümler hâlinde yayımlanan çeviri Di Welêt Zembeqê Gewr da adıyla anılır. Erebê Şemo’nun Şivanê Kurd romanının çeviri çalışmasına da katkıda bulunmuştur. Dîwana Cegerxwîn’in ilk baskısının önsözünü kaleme aldığı edebiyat incelemelerinde belirtilir. Kürtçenin farklı yazı sistemleriyle yayımlanması ve farklı bölgelerde yayın yapan okurların birbirine erişebilmesi bu tür emeklerin önemini artırıyordu. Eserlerinin bir bölümünün Başûr’daki Hêwa, Gelawêj dergilerinde ve Azadî gazetesinde yer aldığı bilinmektedir. Dolayısıyla Dêrik’te başlayan yazarlık serüveni Şam’la da sınırlı kalmadı; Kürt edebiyatının başka merkezlerine yayıldı."
+      },
+      {
+        "title": "1944 sonrasında siyasal düşünceleri",
+        "content": "Biyografik anlatılarda 1944 yılı onun sosyalist düşünceyle daha yakından ilgilenmeye başladığı dönem olarak gösterilir. Kürtlerin kendi ulusal haklarına sahip olması yönündeki düşüncelerini sınıfsal eşitsizlik ve emek kavramlarıyla birlikte ele alıyordu. Şiirlerinde yoksulluk, köylülerin yaşamı ve yeni bir dünya umudu gibi konuların önem kazanması bu düşünsel dönüşümle ilişkilidir. Bununla birlikte Kürt kimliği onun edebiyatının merkezî meselelerinden biri olarak kaldı. Suriye’deki komünist çevrelerle temasları bulunduğu akademik biyografide aktarılır. Qanatê Kurdo’nun onu Suriye Kürt Demokrat Partisi’nin üyesi olarak tanımladığı da nakledilir; bu husus partiye hangi tarihte katıldığı veya hangi görevleri üstlendiği anlamına gelmez. Yaşamının siyasal tarafı, şiir ve öğretmenliğinden ayrı düşünülemez; ancak belirli örgütsel görevleri konusunda eksik kaynaklar üzerinden kesin iddialar kurmak doğru olmaz."
+      },
+      {
+        "title": "Moskova’ya yolculuk ve Kürdistan’a dönüşü beklenen Barzanî",
+        "content": "1957’de Moskova’da düzenlenen uluslararası gençlik festivaline katıldı. Occo Mahabad’ın Dîlawer Zengî ve çevresindeki anlatılara dayanan çalışması, festival öncesinde Qanatê Kurdo’yla mektuplaştığını ve Celal Talabanî’nin de bulunduğu Kürt gençleriyle yolculuk yaptığını belirtir. Yolculuğuna ilişkin Ez diçim Mosko şiiri bu döneme bağlanmaktadır. Şiirin Rusça olarak İzvestiya’da yayımlandığı bildirilmektedir; gazetenin asıl nüshası doğrulanmadığı için kesin yayın tarihi vermek mümkün değildir. Sovyetler Birliği’nde yaşayan Mistefa Barzanî ile festival döneminde görüştüğü ve ona Serdarê Kurdan Berzanî adlı şiirini armağan ettiği de aynı kaynaklarda anlatılır. 1958’de Barzanî’nin dönüşü sonrasında Bağdat’ta bir kez daha görüştükleri aktarılır. Bu temaslar, Irak’taki gelişmelerin Şam’da yaşayan Kürt aydınları tarafından yakından takip edildiğini göstermesi bakımından önemlidir."
+      },
+      {
+        "title": "Tutukluluk ve son yılları",
+        "content": "1959 ile 1961 arasında siyasi faaliyetleri nedeniyle Suriye’de hapsedildi. Erdoğan Alparslan, Mehmed Uzun’un edebiyat tarihine dayandırdığı bölümde bu dönemde işkenceye maruz kaldığını ve siyasal nedenlerle Lübnan ile Irak’ta kaldığı yıllardan bahseder. Mezê hapishanesi, Qedrî Can’a ilişkin biyografik anlatılarda adı geçen tutukluluk yeridir. Özellikle son yıllarının tam seyahat dökümü, sosyal çevresi ve sağlık durumu eksiksiz belgelenemediğinden bu konuda kronolojiyi hayalî bilgilerle doldurmak doğru değildir. 9 Ağustos 1972’de Şam’da yaşamını yitirdi. Kürt Mahallesi’ndeki Şêx Xalidê Neqşebendî mezarlığına defnedildiği kaydedilir. Yaşamına ilişkin anlatılar, büyük bölümünü doğduğu toprakların dışında geçirdiğini ve memleket özlemini şiirlerinde yaşattığını gösterir."
+      },
+      {
+        "title": "Eserlerinin toplanması ve Kürt edebiyatındaki mirası",
+        "content": "Yaşamı boyunca farklı dergi ve gazetelerde dağınık hâlde çıkan çalışmalarının sonradan bir araya getirilmesi, Qedrî Can’ı daha geniş bir okur kitlesinin tanımasını sağladı. 2009’da Rênas Jiyan’ın hazırladığı Hemû Berhemên Wî, bu çalışmalar için önemli bir başvuru kaynağıdır. Dîlawer Zengî’nin çalışması ise aile ve öğrenim belgelerini kullanan biyografik araştırmasıyla dikkat çeker. Şiirlerinin önemli bir kısmı Dêrik, Kürdistan, sürgün ve ulusal hafıza üzerine kuruludur; fakat modern şiir, öykü ve dünya edebiyatıyla kurduğu temas da onun kalıcı mirasının ayrılmaz parçasıdır. Bugün Hawar’ın ilk sayılarından itibaren eski dergilerin gerçek nüshalarına ve onun edebî çevresinin yazdıklarına bakabilmek, bu birikimin ne büyük zorluklar altında inşa edildiğini anlamayı mümkün kılar. Qedrî Can’ın hikâyesi, sınırlar arasında bölünen bir halkın kendi dilinde öğretmenlik, düşünce ve edebiyat üretmeyi sürdürmesinin tarihidir."
+      }
+    ],
+    "sources": [
+      "Erdoğan Alparslan, Nirxandinek li ser Çîrokên Qedrîcan (Kurdiname, 2021, s. 176–196; yaşam s.179–180) | https://dergipark.org.tr/en/download/article-file/1661774#page=4",
+      "Orijinal Hawar 2 (1 Haziran 1932), içindekiler: Gundê Nûava | https://bnk.institutkurde.org/images/pdf/LK5QDFR2T9.pdf#page=44",
+      "Orijinal Hawar 2, Gundê Nûava sonu ve Osman Sebrî'nin Qedrîcan'a ithafı, s.10 | https://bnk.institutkurde.org/images/pdf/LK5QDFR2T9.pdf#page=54",
+      "Helbesta Kurdî a Modern û Dîroka Wê, Qedrî Can bölümü | https://bnk.institutkurde.org/images/pdf/S563F4L8CN.pdf#page=185",
+      "Occo Mahabad, belge araştırmalarını aktaran biyografi (2025) | https://www.kovarabir.com/1190/sosyalist-bir-sair-qedri-can-occo-mahabad/tr/",
+      "Receb Dildar, Qedrîcan Jiyana Wî (Kovara Bîr arşivi) | https://www.kovarabir.com/static/pdf/kovar-bir-hejmar-8.pdf#page=118",
+      "Nûbihar 117, modern Kurmancî şiirinin yazarları | https://bnk.institutkurde.org/images/pdf/SAT5D2URN3.pdf#page=44",
+      "Encyclopaedia Iranica, Kurdish Written Literature, Hawar ekolü | https://www.iranicaonline.org/articles/kurdish-written-literature/",
+      "Cegerxwîn, Dîwana Cegerxwîn (1945), ilk baskı | https://bnk.institutkurde.org/images/pdf/V7ZY1NSTB7.pdf",
+      "Qedrîcan üzerine yaşam ve şiir incelemesi, Pênûsa Nû (arşiv) | https://portal.arsivakurd.org/wp-content/uploads/2021/08/penusa_nu_04.pdf#page=18"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-erebe-semo",
+    "name": "Erebê Şemo",
+    "slug": "erebe-semo",
+    "birth": "1897, Susuz, Kars",
+    "death": "1978, Rewan (Erivan)",
+    "category": "Yazar ve eğitimci",
+    "tags": [
+      "Kafkasya Kürtleri",
+      "Kurmancî",
+      "Roman"
+    ],
+    "aliases": [
+      "Ereb Şemo",
+      "Arab Şamilov",
+      "Arab Shamilov",
+      "Erebê Şamilov",
+      "Ә'rәb Şamilov",
+      "Араб Шамилов"
+    ],
+    "shortBio": "Kars'ta doğan Êzîdî Kürt yazar ve eğitimci Erebê Şemo, Kafkasya'da Kürtçe okul kitapları ile Latin harfli yazı dilinin gelişimine katkıda bulundu. 1935'te Rewan'da yayımlanan Şivanê Kurmanca adlı otobiyografik romanıyla modern Kürt romanının öncüleri arasına girdi; Stalin döneminin sürgününden sonra Berbang ve Dimdim gibi eserler verdi.",
+    "biography": [
+      {
+        "title": "Kars'ta geçen çocukluk ve ailesi",
+        "content": "Erebê Şemo'nun doğduğu 1897 yılında Susuz, bugünkü devlet sınırları içinde değerlendirilse de Çarlık Rusyası'nın Kars Oblastı'na bağlıydı. Rusça belgelerde adı Arab Şamoyeviç Şamilov olarak geçer. Êzîdî Kürt ailesinin mensup olduğu toplumsal çevre, Kürtlerin Kafkasya'daki varlığının İmparatorluk sınırlarıyla başlamadığını gösteren örneklerden biridir. Doğum günü konusunda yayımlanmış biyografilerde ocak ve ekim tarihleri birbirinden ayrıldığı için yalnızca üzerinde uzlaşılan 1897 yılını kullanmak daha güvenlidir.\n\nÇocukluğunu anlamak için yazarın ilk romanına bakmak gerekir. Şivanê Kurmanca'nın ilk bölümlerinde kahramanın işi koyun güdmektir. Yoksulluk yüzünden karnını doyurmak bile her zaman mümkün değildir. Hashem Ahmadzadeh, roman üzerine çalışmasında, çobanlık yapan çocuğun bir gün çaldığı patatesleri pişirmeye çalışırken kurtların sürüye saldırdığı sahneye dikkat çeker. Sürünün başındaki bu çocuk kurtlarla uğraşırken, yemeyi beklediği patatesleri de kaybeder. Otobiyografik anlatının değeri, kahramanın sonraki siyasi hayatı kadar Kürt köylülerinin gündelik yaşamını kayda geçirmesidir. Bununla birlikte olayın geçtiği köyü, bütün aile fertlerinin adını veya yazarın doğum gününü romandan nüfus kaydı kesinliğiyle çıkarmak doğru olmaz."
+      },
+      {
+        "title": "Okul kapısına varan çoban",
+        "content": "Şemo'nun hayatında eğitimin kazanılması, önceden onu bekleyen düzenli bir okul hayatının devamı değildir. Yayımladığı romanda okumayı arzulayan Kürt çocuğunun bir öğretmenin evinde karşılaştığı gündelik eşyalar bile yeni bir dünyanın işaretidir. Kaşıkla yemek yerken çatal ve bıçağın kendisine hediye edildiğini sanıp cebine koyduğunu anlatır. Ardından suçlanması ve kendisini savunması, yoksul çocuğun okula ve toplumsal çevreye girişinin ne kadar güç olduğunu hissettirir. Ahmadzadeh'in incelemesine göre kahraman okulda ayda üç ruble karşılığında hamallık yapmayı kabul eder; işinin yanında eğitimini sürdürür. Öğretmeninin kızı Marosya'nın kendisine verdiği kitap da gençliğinin unutmadığı ayrıntılar arasındadır.\n\nŞemo'nun Kürtçe yanında Ermenice, Rusça ve Türkçe bilmesi, daha sonraki hayatında eğitim ve çeviri işlerinde etkili oldu. Çocukluk ve gençlik çağında Kars, Ermeni ve Kürt köylerinin, Rus yönetim kurumlarının ve farklı dilleri konuşan toplulukların bulunduğu bir bölgede yer alıyordu. Dil öğrenmenin Şemo açısından doğrudan bir geçim ihtiyacı ile ilişkisi vardı. Bununla birlikte bütün dilleri ne yaşta öğrendiğini gösteren ayrıntılı okul kayıtları henüz ortaya konmuş değildir."
+      },
+      {
+        "title": "Birinci Dünya Savaşı ve devrim yılları",
+        "content": "Birinci Dünya Savaşı Şemo'nun gençliğinin en belirleyici dönüm noktalarındandır. Kars ve çevresindeki yerleşimlerin devletler arasında el değiştirmesi, Kürt ailelerinin yaşam güvenliğini sarstı. Exeter Üniversitesi özel koleksiyonu, Şemo'nun ailesiyle birlikte savaşın ardından Ermenistan'a geçtiğini kaydeder. Bu göçü yalnız bireysel bir eğitim yolculuğu gibi görmek mümkün değildir; bölgede yaygın biçimde yaşanan yerinden edilmeler onun kuşağındaki Êzîdî Kürtleri de kapsıyordu.\n\nŞivanê Kurmanca'da savaş döneminde Rus ordusuna tercümanlık yapmış olmasını, Bolşeviklerle ilişkilerini ve iç savaş yıllarını ele alır. Sonraki dönemde Bolşevik Parti çevresinde Kürt aşiretleri arasında Sovyet örgütlenmesine katıldı. Romanındaki devrimci bakışın kaynağı da bu siyasal deneyimdir. Ancak Kürtlerin Sovyet dönemindeki eğitim ve kültür kazanımları, devletin daha sonra aynı topluluğa yönelttiği baskıları görmezden gelmeyi gerektirmez. Şemo'nun kendi başına gelenler bu çelişkinin en çarpıcı örneklerinden biri olacaktır."
+      },
+      {
+        "title": "Latin harfli Kurmancî ve eğitim seferberliği",
+        "content": "Şemo'nun edebiyat tarihindeki yeri yalnızca romanlarıyla açıklanamaz. 1920'lerin başında Kafkasya'daki Kürtçe eğitim çalışmalarında Ermeni harflerinden uyarlanmış bir alfabe kullanılıyordu. Bir sonraki aşamada yeni bir Latin harf sistemi hazırlandı. Êzîdî Kürt Erebê Şemo ile Asurî dilci Îsahak Marogulov'un çalışması, Kurmancî öğretim ve yayıncılığında kalıcı bir dönüm noktasıdır.\n\nExeter Üniversitesi arşivinin Rya T'eze üzerine yazısında, Xwe bi Xwe Hînbûna Kurmancî (Kendi Kendine Kurmancî Öğrenme) adlı kitabın 1928'de çıktığı belirtilir. Bazı katalog anlatıları ilk Latin alfabeli öğretim kitabını 1929'a tarihler. Bu fark, alfabenin hazırlanması ve basımının ayrı aşamaları da olabileceği için burada 1928–29 dönemi esas alınmıştır. Kafkasya'da kullanılan bu alfabe ile Celadet Alî Bedirxan'ın Şam'da Hawar çevresinde geliştirdiği alfabe aynı tarihsel girişim değildir. Her ikisi Latin harfleri kullanır, fakat gelişim çevreleri ve harf tercihleri farklıdır. Kürtçe basılı eserlerin alfabe değişiklikleri nedeniyle yeni kuşaklar tarafından yeniden çevriyazıya aktarılması gerekmiştir."
+      },
+      {
+        "title": "Leningrad yolu ve yeni aydın kuşağı",
+        "content": "Şemo'nun eğitimle ilgili en önemli girişimlerinden birini 1928'de görmek mümkündür. Kürtçe eğitimde yetişen öğrencilerin yükseköğrenim görmesi için girişimde bulunmuş, Ermenistan Komünist Partisi Merkez Komitesi nezdinde Leningrad'a öğrenci bursu verilmesini istemiştir. Kürt dilbilimci Qanatê Kurdo da gönderilen ilk öğrenciler arasındadır. Bu ilişkiyi Joyce Blau, Qanatê Kurdo biyografisinde açıkça kaydeder. Bir zamanlar çobanlık yapan Şemo'nun, Kürt çocuklarının üniversiteye erişimi için çalışması ile Kürdolojinin sonraki akademik kadroları arasında somut bir bağ böyle kurulmuştur.\n\nŞemo da Leningrad'daki Doğu araştırmaları çevresinde Kürt edebiyatı üzerine çalışmalar yürütmüştür. Ermenistan'da Kürtçe öğretmen yetiştirme, okul kitapları hazırlama ve basın faaliyetleri, dilin yalnız ev içinde konuşulan bir araç olarak kalmaması için çok önemliydi. Şemo'nun bu çabadaki konumu, Kürt okullarının birbirinden uzak yerleşimlere dağılmış bir topluluğa kendi dilinde eğitim olanağı sunmasıyla birlikte düşünülmelidir."
+      },
+      {
+        "title": "Rya T'eze ve Şivanê Kurmanca",
+        "content": "Rewan'da 25 Mart 1930'da Rya T'eze'nin ilk sayısı çıktı. Gazete, Şemo ile Marogulov'un geliştirdiği Latin kökenli harfleri kullanıyordu. Exeter Üniversitesi'nin arşiv araştırmasında ilk dönemde haftada iki kez dört sayfa halinde yaklaşık altı yüz nüsha basıldığı bilgisi bulunur. Kürdistan'ın diğer parçalarında Kürtçe yayınlar çeşitli baskılarla karşılaşırken, Kafkasya'da Kürtçe okur yetiştiren eğitim kurumları ile bu gazete arasında önemli bir ilişki kurulmuştu. Şam'da Hawar'ı çıkaran Celadet Alî Bedirxan'ın 1932'de Rya T'eze'ye dikkat çekmesi de iki yayın çevresinin birbirinden haberdar olduğunu gösterir. Herekol Azîzan imzasıyla Hawar'ın sekizinci sayısında bu gazeteden söz edilmiştir. Bununla birlikte Şemo'yu Rya T'eze'nin bütün ilk sayılarının başyazarı saymak için dayanak yoktur; gazetenin yönetimi zaman içinde değişmiştir.\n\n1935 yılında Rewan'da yayımlanan Şivanê Kurmanca, Kürt edebiyatının ilk modern romanı olarak kabul edilen eserdir. Paris Kürt Enstitüsü koleksiyonunda özgün basımın bibliyografik kaydı bulunur. Şemo, yoksulluktan çıkan bir Kürt çobanının hikâyesinden hareket ederek yaşadığı çağın toplumsal değişimlerini anlatır. Gücü, Kürtçe sözlü anlatımın imgelerini roman gibi modern bir tür içinde kullanmasındadır. Şairlerin ve dengbêjlerin dilini yazılı edebiyatın yeni bir biçimine taşırken, gündelik konuşmanın ve köy hayatının ayrıntılarını da romanın merkezine alır."
+      },
+      {
+        "title": "Romanın içindeki Kürt toplumu",
+        "content": "Şivanê Kurmanca'yı yalnızca Şemo'nun kişisel hatıralarının toplamı olarak okumak eksik kalır. Kürt toplumunun o günkü sınıfsal ilişkileri, göçleri, aşiret düzeni, kadınların yaşamı ve eğitime ulaşma mücadelesi eserin örgüsünü oluşturur. Hashem Ahmadzadeh, kahramanın kuzeni Kare'ye duyduğu sevginin sonuçsuz kalmasını, toplumda kadınların evlilik kararları üzerindeki sınırlı söz hakkının işlendiği bir örnek olarak ele alır. Bir zamanlar kendisinin yaşadığı yoksulluğu romanının başkahramanına taşıması, okura soyut bir hüküm değil, yaşanmışlığa yakın bir hikâye verir.\n\nYazar, devrimin ve sosyalist dönüşümün yanında yer alan bir Kürt aydınıydı. Romanın sonundaki siyasal iyimserlik, sosyalist gerçekçiliğin edebi anlayışıyla ilişkilidir. Bu seçimleri kendi dönemi içinde okumak gerekir. Esere tarihsel bir belge olarak yaklaşırken, anlatıcının bakışını bağımsız tarih kayıtlarından ayırmak Kürt tarihinin daha sağlam temeller üzerinde değerlendirilmesini sağlar. Romanın ilk kez basıldığı yıllarda diğer Sovyet Kürt aydınlarının da folklor, eğitim ve edebiyat alanlarında eserler verdiği unutulmamalıdır. Örneğin 1936 tarihli Folklora Kurmanca'nın asıl derleyicileri, Paris Kürt Enstitüsü ve Avesta kayıtlarına göre Heciyê Cindî ile Emînê Evdal'dır; kimi özetlerde bu eser Şemo'ya yanlışlıkla mal edilir."
+      },
+      {
+        "title": "Stalin döneminin sürgünü",
+        "content": "Şemo'nun önceki yıllarda Sovyet kurumları içinde görev üstlenmiş olması, 1930'ların sonundaki siyasi tasfiyelerden korunmasına yetmedi. 1937'de Sibirya'ya sürgün edildi. Stalin döneminde Kürtçe eğitim ve yayıncılığın devamlılığı sarsıldı. Ermenistan, Gürcistan ve Azerbaycan'da yaşayan Kürtlerin bir bölümü Orta Asya'ya tehcir edildi. Rya T'eze'nin yayını da 1937'de kesildi. Bu yıllarda Kürt kültürü, yetiştirdiği yazarların ve öğretmenlerin önemli bir bölümünden uzun süre mahrum kaldı.\n\nSürgünün bitiş tarihi hakkında kaynaklar aynı bilgiyi vermez. Ahmadzadeh'in akademik incelemesi Sibirya'daki zorunlu ikametin 1954'e kadar sürdüğünü belirtir; Exeter Üniversitesi koleksiyon yazısı ise Şemo'nun 1956'ya dek dönemediğini yazar. Mutlu Çiviroğlu, Wezîrê Eso'nun hatıralarını anarak Şemo'nun sürgünde Kürt masallarını tekrarladığını, böylelikle dilinin canlılığını muhafaza etmeye çalıştığını aktarır. Bu ağızdan ağıza ulaşan hatıra, mahkeme ve kamp kayıtlarının yerini tutmaz; sürgündeki insanın diline tutunması bakımından ise kıymetli bir tanıklıktır. Şemo hakkındaki kesin hüküm numarası, tutuklama günü ve serbest bırakma belgesi henüz burada kullanılan kaynaklarla doğrulanamamıştır."
+      },
+      {
+        "title": "Rewan'a dönüş, Berbang ve Dimdim",
+        "content": "Sürgün yıllarının ardından Şemo yeniden Kürtçe edebiyata döndü. 1958'de çıkan Berbang (Tan Vakti), Şivanê Kurmanca ile başlayan otobiyografik anlatının genişlemiş biçimi olarak değerlendirilir. Bu nedenle iki eseri birbirinden tamamen bağımsız iki hikâye gibi sıralamak doğru olmaz. İlk kitabın büyük bölümü yazarın çocukluk, gençlik ve devrim deneyimleri etrafında kuruluyken, sonraki yayınları okuyucuya değişen dönemlerin Kürt yaşamına ilişkin farklı bakışlar sundu.\n\n1966'da Rewan'da yayımlanan Dimdim ise Şemo'nun tarihsel romana yönelişidir. Dimdim Kalesi'nin hikâyesi Kürtlerin hafızasında yüzyıllardır sözlü anlatılarla yaşatılmıştır. Romanın dayandığı tarihsel olay, Safevi hükümdarı I. Şah Abbas döneminde Beradost Kürtleri ile devlet güçleri arasındaki çatışmadır;  Şemo bu destansı malzemeyi yeniden işleyerek tarih, toplumsal hafıza ve romanı bir araya getirir. Burada destanın bütün ayrıntıları olayın çağdaş belgelerinde karşılığı olan gerçekler gibi sunulamaz. Eserin edebî önemi geçmişin Kürtçe anlatılmasında ve yazıya geçirilmesindedir."
+      },
+      {
+        "title": "Eserlerinin sınırları aşan yolculuğu",
+        "content": "Şivanê Kurmanca farklı alfabeler, diller ve ülkeler arasında uzun bir yol izledi. Hashem Ahmadzadeh'in incelemesine göre Rusça ve Ermenice çevirileri 1935'te çıktı. Basil Nikitin 1946'da Rusçadan Fransızcaya aktardı. Nûredîn Zaza'nın adı bu Fransızca metin üzerinden 1947'de Beyrut'ta yayımlanan Kürtçe baskının hazırlanışıyla ilişkilidir. Paris Kürt Enstitüsü 1989'da Kürtçe ve Fransızca metni ortak bir ciltte yayımladı. Bu yayınların tarihçesi ilk basımdaki metin ile yeniden çeviriler arasındaki farkları anlamak açısından önemlidir.\n\nHewlêr'de Aras Yayınevi 2006'da Arap kökenli harflerle hazırlanmış bir baskıyı okura sundu. İstanbul'da Lîs Yayınevi'nin 2009 tarihli neşrinde özgün metnin yeniden yayımı ve Mustafa Aydoğan'ın incelemesi bir araya getirildi; PEN Türkiye de bu baskıyı duyurdu. Günümüzde aynı romanı okuyan iki Kürt okurun elindeki nüshaların yazısı, imlası veya bazı ifadeleri birbirinden ayrılabilir. Bu çok katmanlı yayın tarihi, Kürt edebiyatının farklı ülkelerdeki parçalanmışlığının ve buna rağmen eserlerinin dolaşımını sürdürebildiğinin somut örneğidir."
+      },
+      {
+        "title": "Son yılları, ölümü ve ardında kalan miras",
+        "content": "Erivan'da Şemo'nun yaşadığı Abovyan Caddesi'ndeki evin duvarında bir anma levhası bulunmaktadır. Mutlu Çiviroğlu'nun 2026 tarihli saha anlatısı ve Kurdistan24'ün levhaya ilişkin haberi burada 1963–1978 tarih aralığının yazıldığını aktarır. Ölüm yılı 1978 olarak tarihsel yayınlarda ortaklaşmakla birlikte kesin gün farklı anlatımlara konu olduğundan burada yalnız yıl belirtilmiştir. Naaşı Erivan'daki Panteon mezarlığında toprağa verildi. Çiviroğlu'nun aktardığı, törene katılan yazar Eskerê Boyîk'in hatıralarında Ermenistan, Gürcistan ve Azerbaycan'dan gelen Kürtler ile ağıt okuyan kadınların anılması, Şemo'nun hatırasının Kafkasya toplumu içindeki yerini gösterir.\n\nKürtçe romanın tarihi araştırılırken Şemo'nun adını yalnızca ilk romanın basım yılıyla birlikte anmak yetersizdir. Onun çabası Kürt dilinin hem okulda öğretilebilir hem gazetede yayımlanabilir hem de modern bir romanda insanın iç dünyasını anlatabilir bir dil olduğunu gösterdi. Çocukken ulaşmakta güçlük çektiği eğitimin kapılarını başkalarına açmayı amaçladı. Bir Kürt aydınının hem siyasal dönüşüme katılması hem aynı sistemin baskısına uğraması, hayatını çelişkileriyle birlikte anlamayı gerekli kılar. Bugün Şivanê Kurmanca'nın farklı basımlarını, Dimdim'i ve Kafkasya Kürt yayınlarının özgün kayıtlarını bir arada okumak onun mirasına ulaşmanın en iyi yollarındandır."
+      }
+    ],
+    "sources": [
+      "Hashem Ahmadzadeh, Stylistic and Thematic Changes in the Kurdish Novel, s. 223–225 (otobiyografik roman ve yayın tarihçesi) | https://srii.org/public/documents/transactions/transaction-22/f0367916-6063-401a-9c8e-78203ac1c7b6.pdf#page=6",
+      "University of Exeter Special Collections, Rya T'eze and the Kurds in Armenia, 17 Eylül 2021 | https://specialcollections.exeter.ac.uk/2021/09/",
+      "Joyce Blau, Qenate Kurdoev, Encyclopaedia Iranica (1928 öğrenci bursları) | https://www.iranicaonline.org/articles/kurdoev-qenate/",
+      "Paris Kürt Enstitüsü, Şivanê Kurmanca (1935) katalog listesi | https://pmb.institutkurde.org/opac_css/index.php?dcote=&id=49&lcote=0&location=9&lvl=section_see&main=&nb_per_page_custom=25&nbr_lignes=2980&nc=0&page=99&plettreaut=&ssub=0",
+      "Paris Kürt Enstitüsü, Ereb Şemo eser kataloğu (Berbang 1958; katalog otorite ölüm yılı hatalı) | https://pmb.institutkurde.org/opac_css/index.php?id=6871&lvl=author_see",
+      "PEN Türkiye, Şivanê Kurmanca yeniden basım duyurusu | https://www.pen.org.tr/kategori/uyelerimizin-yayinlari/73412/ilk-kurtce-roman-sivane-kurmanca-kurt-cobani-lis-yayinevinden-okurlariyla-bulusuyor/",
+      "Ebubekir Gören, Şivanê Kurmanca, International Journal of Kurdish Studies 8/1 (2022) | https://dergipark.org.tr/tr/pub/ijoks/article/1017583",
+      "Kurdish Written Literature, Encyclopaedia Iranica (Berbang ve Dimdim) | https://www.iranicaonline.org/articles/kurdish-written-literature/",
+      "Avesta, Folklora Kurmanca, 1936 derleyicilerinin kaydı | https://www.avestakitap.com/folklora-kurmanca",
+      "Mutlu Çiviroğlu, saha ve hatıra anlatısı, Rudaw, 2 Kasım 2026 | https://www.rudaw.net/turkish/categories/news/1286745/s%C3%BCrg%C3%BCn-hayatta-kalma-m%C3%BCcadelesi-ve-k%C3%BCrt-roman%C4%B1n%C4%B1n-do%C4%9Fu%C5%9Fu-ereb%C3%AA-%C5%9Femo-nun-miras%C4%B1",
+      "Kurdistan24, Abovyan Caddesi anma levhası ve mezarlık bilgisi | https://www.kurdistan24.net/tr/story/469770"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-qanate-kurdo",
+    "name": "Qanatê Kurdo",
+    "slug": "qanate-kurdo",
+    "birth": "12 Eylül 1909, Kars",
+    "death": "31 Ekim 1985, Leningrad",
+    "category": "Dilbilimci ve akademisyen",
+    "tags": [
+      "Kürdoloji",
+      "Kurmancî",
+      "Soranî"
+    ],
+    "aliases": [
+      "Qanatê Kurdoev",
+      "Qenatê Kurdo",
+      "Kanat Kalaşeviç Kurdoev",
+      "Kanat Kurdoev",
+      "Канат Калашевич Курдоев",
+      "Qanat Kurdo"
+    ],
+    "shortBio": "Êzîdî Kürt dilbilimci Qanatê Kurdo, 1909'da Kars'ta doğdu. Göç ve yetimhane yıllarının ardından Leningrad'da eğitim görerek Kürdoloji araştırmalarının kurumsallaşmasına öncülük etti. Kurmancî ve Soranî gramerleri, sözlükler, folklor derlemeleri ve klasik edebiyat incelemeleriyle Kürt diline önemli bir bilimsel miras bıraktı.",
+    "biography": [
+      {
+        "title": "Kars'ta doğumu, aile kökleri ve zorunlu göç",
+        "content": "Qanatê Kurdo'nun doğduğu köy, kendi çalıştığı Rus Bilimler Akademisi'nin biyografik kaydında Kars Oblastı'nın Kağızman bölgesinde Sısus olarak belirtilir. Kurdo'nun doğum tarihi aynı kayıtta 12 Eylül 1909'dur. Joyce Blau, Encyclopaedia Iranica'daki biyografide köyün adını Susiz, Kağızman yakınlarında diye kaydeder. Yer adının günümüzde kullanılan başka Susuz yerleşimleriyle kolayca karışabileceği göz önünde bulundurulmalıdır.\n\nYoksul bir köylü ailesinin çocuğuydu. Êzîdî Kürt ailesi, Birinci Dünya Savaşı'nın sonlarında Kars bölgesinden göçe zorlandı. 1918'de ailesiyle birlikte, Kürtlerin yaşadığı Ermenistan'ın Aparan bölgesindeki Korblax'a (daha sonra Cinkani) sığındı. Blau'nun anlatımında Türk ordusunun ilerleyişi üzerine aile ikinci kez yer değiştirmiş ve nihayet Tiflis'e ulaşmıştır. Çarlık yönetiminin çökmesi, savaş ve savaşın ardından bölgede yürütülen yeni sınır mücadeleleri yüzünden doğduğu köyden koparılan bu çocuk, ileride dilini ve halkını araştırmayı yaşamının merkezine koyacaktı.\n\nRus Bilimler Akademisi biyografisine göre Kurdo, anne babasını erken yaşta kaybetti ve bir yetimhanede büyüdü. Aile bireylerinin ölüm tarihleri, evliliği ve varsa çocuklarına dair ayrıntılar erişilen güvenilir belgelerde açık biçimde doğrulanmadığından bu konularda tahmin yürütülmemiştir."
+      },
+      {
+        "title": "Tiflis'teki Kürtçe okul ve Lazo",
+        "content": "1921 yılında Kurdo'nun hayatında yeni bir dönem başladı. Tiflis'te Hagop (Lazo) Gazarian ile eşi Olga'nın Kürt çocukları için yürüttüğü eğitim çalışmalarıyla tanıştı. İlkokulunu bu şehirde tamamladı. Lazo'nun Ermeni harfleri temelinde oluşturduğu Kürtçe alfabe, Kafkasya'nın erken Kürtçe okul kitaplarında kullanıldı. Birçok dilin konuşulduğu Tiflis'te yoksul Kürt çocuklarının kendi dilinde öğrenim görmesi, okulun önemini artırıyordu.\n\nKurdo'nun yetiştiği ortam, öğretmenlerin ülkesiz ve yoksul bir halkın çocuklarına nasıl imkân açabildiğini gösterir. Kürdistan'ın çeşitli bölgelerinden Kafkasya'ya ulaşan göçmen Kürtlerin gündelik yaşamı ve Êzîdî köylerindeki sözlü kültür, onun çocukluk çevresini oluşturuyordu. İleride yazacağı gramer ve sözlüklerde Kurmancîye bu kadar dikkatle eğilmesinin arka planında anadilinin canlı biçimde konuşulduğu bu toplumsal ortamı görmek mümkündür. Ancak bir dilbilimcinin bilimsel tercihlerini sadece çocukluğuna bağlamak yeterli olmaz; Kurdo'nun akademik hocaları da çalışmalarına önemli katkıda bulunmuşlardır."
+      },
+      {
+        "title": "Erebê Şemo'nun yardımıyla Leningrad'a gidişi",
+        "content": "1928 yılı, Tiflis'ten ayrılıp yükseköğretime geçmesinin başlangıcıdır. Erebê Şemo, Lazo'nun başarılı öğrencileri için Ermenistan Komünist Partisi merkezine başvurarak Leningrad'da öğrenim görmelerine yardım edilmesini istedi; Qanatê Kurdo bu bursu alan ilk öğrenciler arasında yer aldı. Kürtçenin ilk modern romanını yazacak olan aydının, gelecekte Kürt dilinin en önemli araştırmacılarından birinin eğitimine katkıda bulunması dikkat çekici bir tarihsel bağdır.\n\nRus Bilimler Akademisi'nin kaydına göre Kurdo, Leningrad'daki Yaşayan Doğu Dilleri Enstitüsü bünyesinde ulusal azınlıklara yönelik işçi fakültesine kabul edildi. 1931'de toplumsal ve iktisadi eğitim bölümünü tamamlayıp Leningrad Tarih, Felsefe, Dilbilim ve Edebiyat Enstitüsü'ne geçti. 1936–1939 yılları arasında Leningrad Üniversitesi Filoloji Fakültesi'nde lisansüstü çalışma yürüttü. İran dilleri ve Kürt dilini araştıran A. A. Freĭman ve İ. A. Orbeli'nin çevresinde yetişti; İ. İ. Zarubin ile N. Y. Marr'ın derslerinde Beluçça ve Pamir dilleri üzerine de bilgi edindi. Birden çok İran dilini öğrenmesi, Kürtçenin yapısını tarihî ve karşılaştırmalı dilbilim çerçevesinde anlamasına yardım etti."
+      },
+      {
+        "title": "İlk bilimsel çalışmalar ve savaşın araya girmesi",
+        "content": "Joyce Blau'nun biyografisine göre Kurdo, 1934'te filoloji ve işçilere yönelik öğretim kurumlarında ders vermeye başladı. Kürtçedeki birleşik fiillerin yapısı üzerine çalıştı. Bu konuda araştırma yaparken yalnızca kelimeleri listelemekle kalmıyor, isim ve fiillerin birleşerek yeni anlamlar kurduğu yapıların hangi ilkeler doğrultusunda işlediğini ele alıyordu. Akademi kaydında 1939–1941 yıllarında Sovyet Bilimler Akademisi Etnografya Enstitüsü'nde kıdemli araştırmacı olduğu belirtilir.\n\nİkinci Dünya Savaşı sırasında akademik çalışması kesildi. 1941–42'de Leningrad'daki bir fabrikada ulaşım biriminin yönetiminde çalıştı, ardından savaş yıllarında orduda görev aldı. Blau savaşta yaralandığını, Rus Akademisi ise savaş sonuna kadar askerî hizmetini sürdüren Kurdo'ya çeşitli madalyalar verildiğini kaydeder. 1945'te bilimsel hayatına döndü; 1945–47 arasında Leningrad Devlet Üniversitesi Doğu Fakültesi'nde öğretim görevlisiydi. Hayatındaki savaş kesintisi, ölümüne kadar devam edecek araştırma döneminin öncesinde yer alır."
+      },
+      {
+        "title": "Anadilinde öğretimden bilimsel gramerlere",
+        "content": "Kurdo'nun öğretim anlayışı okul çağındaki Kürt çocuklarından üniversite öğrencilerine kadar geniş bir çevreyi kapsıyordu. 1949 yılında Rewan'da üçüncü ve dördüncü sınıflara yönelik kısa Kurmancî gramerini yayımladı. Kitap, Ermenistan'da anadilinde öğrenim gören çocukların dilinin yapısını kendi dilleri üzerinden tanıması açısından önemliydi. 1960'ta yine Rewan'da Kürtçe bir dil ders kitabı yayımlaması, bu alandaki çalışmalarını sürdürdüğünü gösterir.\n\n1957'de Moskova ve Leningrad'da yayımlanan Grammatika kurdskogo jazyka (kurmandzi): fonetika, morfologia, Kürtçe dilbiliminde kapsamlı bir kaynak oluşturdu. Rus Doğu El Yazmaları Enstitüsü'nün yayın kaydı kitabın editörünün M. N. Bogolyubov olduğunu belirtir. Kurdo eserin yöntemini, Kürtçeyi başka bir dilin kurallarına zorla uydurmadan, kendi gramer olaylarıyla açıklamak üzerine kurmuştur. İsimlerin ve fiillerin çekimleri, zamirler, ses bilgisi ve biçim bilgisi, bir arada sistemli biçimde incelenir. Kürtçenin kendi başına nasıl çalıştığını gösteren böyle eserlerin değeri, Kürtçe eğitim için güvenilir temel malzeme üretmelerinde de yatar."
+      },
+      {
+        "title": "Leningrad Kürdoloji merkezinin kuruluşu",
+        "content": "Kurdo, 1950'den sonra Sovyet Bilimler Akademisi Doğu Araştırmaları Enstitüsü'nün Leningrad şubesinde çalıştı. Bu şehirde bir Kürdoloji grubunun kurulması yılların birikimiyle mümkün oldu. Kurdo'nun meslektaşı ve ortak yazarı Zarê Yusupova'nın 2008'de yayımlanan hatıra ve araştırmasında, İ. A. Orbeli'nin 28 Şubat 1959 tarihli kurum emrinden söz edilir. İran araştırmaları bünyesinde çalışan Kürt dili ve tarihi uzmanları, 1 Mart 1959'dan itibaren bağımsız bir çalışma grubu haline getirildi. Kuruluşun kesin tarihi ile Kurdo'nun yönetimi devraldığı tarih birbirine karıştırılmamalıdır. Rus Akademisi ve Yusupova 1960 yılını, Joyce Blau'nun Iranica maddesi 1961'i verir. Her iki anlatım da Kurdo'nun ölünceye kadar yaklaşık çeyrek asır gruba başkanlık ettiğini doğrular.\n\nO yıllarda bu kurum, Kürt edebiyatının yazma nüshaları, sözlükler, halk edebiyatı ve tarih araştırmalarının aynı çatı altında yürütülmesini sağladı. Türkiye, Suriye, Irak ve İran'daki Kürtlerin dil ve edebiyat çalışmalarının önündeki engeller göz önüne alındığında Leningrad'daki merkezin önemi daha belirgin hale gelir. Leningrad'ın uzaklığına rağmen araştırma sonuçları Kürdistan'a da ulaştı. Burada öğrenim gören Iraklı ve Suriyeli Kürt öğrencilerin bir bölümü daha sonra ülkesine dönerek Bağdat ve Irak Kürdistanı'ndaki akademik çalışmalara katılmıştır."
+      },
+      {
+        "title": "Kurmancî ve Soranî sözlüklerinin hazırlanışı",
+        "content": "1960'ta Moskova'da yayımlanan Ferhenga Kurdî-Rusî (Kürtçe-Rusça Sözlük), Kurdo'nun dağınık Kürtçe söz varlığını başvurulabilecek bir kitapta toplama çabasının ürünüdür. Sözlüğün kaynağı Kurmancîdir; 1983'te çıkan Soranî-Rusça Sözlük ise Zarê A. Yusupova ile birlikte hazırlanmıştır. Bu işbirliğinin ortak yazarlık niteliğini korumak gerekir. Her iki sözlük farklı Kürtçe lehçelerinden Rusça konuşan araştırmacılara doğrudan metin okuma imkânı verir. Aynı zamanda kelime hazinesinin farklı bölgelerdeki kullanımlarını kıyaslamayı kolaylaştırır.\n\n1978'de Kurdo, Kurmancî ve Soranî malzemesini birlikte ele alan Grammatika kurdskogo jazyka, na materiale dialektov kurmandzi i sorani adlı kitabını yayımladı. 1957 tarihli eseriyle birlikte değerlendirildiğinde onun araştırmasının bir lehçenin betimlenmesinden, farklı lehçelerdeki gramer yapılarını karşılaştıran daha geniş bir incelemeye doğru geliştiği görülür. Rus Akademisi'nin biyografisi, onun Kürtçenin lehçe çeşitliliğini daraltmaya çalışan yorumlara karşı bilimsel tartışmalarda sesini yükselttiğini de kaydeder. Kurmancî ve Soranînin birbirinden farklı özelliklerini incelemek, aralarındaki ortak tarihî ve dilsel bağları yok saymak anlamına gelmez. Kurdo'nun çalışmalarını bu bakımdan Kürtçenin bütününü anlamaya yönelik bir emek olarak okumak gerekir."
+      },
+      {
+        "title": "Folklor, Êzîdî kültürü ve halkın belleği",
+        "content": "Kürtçenin tarihini yalnızca gramer kitaplarından öğrenmek mümkün değildir. Kurdo, atasözleri, deyimler, destanlar ve halk hikâyelerinin de bilimsel araştırmanın bir parçası olması gerektiğini savunan çalışmalar yürüttü. Margarita Rudenko'yla birlikte derlediği ve çevirdiği Kürt atasözleri ve deyimleri, 1961'de Moskova'da yayımlanan Doğu halklarının atasözleri ve deyimleri kitabında 330–339. sayfalarda yer aldı. Böyle sözlü metinler bir dilin gündelik kullanımının canlı örnekleridir; kelime oyunlarını, benzetmelerini ve toplumun gündelik düşünüşünü gelecek kuşaklara taşır.\n\nKurdo'nun Kürtçe folklor derlemesi için kendi kurumu ve Yusupova'nın yazısı Bağdat 1972 tarihini verirken, Blau'nun bibliyografyasında Komele têkstî folklorî kurdî adıyla Bağdat 1976 kaydı görülür. Ayrı baskılar olup olmadığı doğrudan nüsha karşılaştırmasıyla belirlenmedikçe iki katalog tarihi ayrı tutulmalıdır. Ayrıca 1973'te Moskova'da çıkan bir bilimsel derlemede Êzîdî Kürtlerin yazılı ve sözlü dini metinleri üzerine incelemesi yer alır. Bu çalışma, kendi topluluğunun kültürüne yönelik bir araştırmadır. Êzîdî inanç ve geleneklerinin ağızdan ağıza aktarılan anlatılarını kayda geçirme faaliyeti, dönemin toplumsal baskıları ve göçlerle yaşanan kopuşlar bağlamında değerlendirilmelidir."
+      },
+      {
+        "title": "Mem û Zîn ve klasik Kürt edebiyatı",
+        "content": "Kurdo'nun çalışmaları Kürt dilinin modern öğretimiyle sınırlanmadı. Ehmedê Xanî'nin Mem û Zîn'i üzerine yetiştirdiği akademisyenlerin çalışmalarını destekledi. Rudenko'nun lisansüstü araştırması, Kurdo'nun danışmanlığı altında Mem û Zîn üzerine kurulmuştu. Rudenko daha sonra Kürtçe metni Rusçaya aktardı, Leningrad'daki yazma koleksiyonlarında bulunan klasik Kürt edebiyatı nüshalarını inceledi ve kurumsal araştırmayı ileri taşıdı. Böylece bir akademik danışmanlık işi yüzyıllar önce yazılmış bir Kürtçe eserin başka bir dilde tanınmasına katkı sağladı.\n\nKurdo kendisi de sözlü Memê Alan anlatılarıyla Xanî'nin yazılı metni arasındaki ilişkiye eğildi. 1978'de Bağdat'taki Govarî Korî Zanyarî Kurd dergisinin altıncı sayısında, 78–110. sayfalar arasında yayımlanan makalesi folklor ve yazılı Kürt edebiyatının birbirine temas ettiği noktaları inceler. Bu bakış halkın dilinden yayılan bir aşk hikâyesi ile şairin bundan kurduğu edebî eserin hem bağını hem farklılıklarını anlamaya yöneliktir."
+      },
+      {
+        "title": "İki ciltlik edebiyat tarihi ve Kürt basını",
+        "content": "Qanatê Kurdo'nun Kürt edebiyatına başlıca katkılarından birisi Tarixa Edebyeta Kurdi'dir. Birinci cildi 1983, ikinci cildi 1985'te Stockholm'de yayımlanmıştır. Kurmancî ve Soranînin klasik şairleri üzerinde duran bu çalışma, şiir örneklerini ve bunların edebiyat tarihindeki yerini araştırır. Avrupa'ya göç etmiş Kürtler için bu kitapların Stockholm'de yayımlanması Leningrad'da yürütülen araştırmanın diasporanın ihtiyaçlarıyla buluşmasına olanak verdi. Kurdo, Kürt basını tarihine ilişkin makaleler de yazdı; Kürtçe gazetelerin ve dergilerin farklı dönemlerde taşıdıkları kültürel rolü kendi ilgi alanına dahil etti.\n\nKürdoloji grubunun çalışmaları arasında kaynakların ve yayınların bibliyografik kaydı da vardı. Önceden yayımlanan Kürtçe eserlerin metinlerini tespit etmek, eski ve yeni araştırmaları birbirine bağlamak, araştırmacıların tekrar aynı sorunun peşinden koşmasını önlemek bakımından bu iş değerlidir. Yusupova'nın kendi hatıralarından ve kurumsal kayıtlardan yararlanarak yazdığı anma makalesi, Kurdo'nun grubunun düzenli bibliyografya çalışmaları yürüttüğünü belirtir."
+      },
+      {
+        "title": "Kürt tarihinin elyazmalarını erişilebilir kılmak",
+        "content": "Kurdo'nun son döneminde üzerinde çalıştığı en dikkat çekici araştırma, Mela Mehmûdê Bazîdî'nin Şerefname tercümesidir. Farsça yazılan Şerefxan Bedlîsî'nin Şerefname adlı tarih eserinin Kurmancî tercümesi, 19. yüzyılda Erzurum'da görev yapan Rus konsolosu Auguste Jaba'nın isteğiyle Bazîdî tarafından hazırlanmıştır. Tercümenin önsözündeki bilgiye göre çalışma Hicrî 1275'te (1858–59) yapılmıştır. Rudenko'nun katalog araştırmalarıyla eldeki elyazmasının Leningrad kütüphanesindeki yeri belirginleşti.\n\nKurdo, öğrencisi ve çalışma arkadaşı Jaklina Musaelyan ile tercümenin metnini, önsözünü ve dizinlerini hazırladı. Rus Doğu El Yazmaları Enstitüsü'nün yayım kaydına göre çalışma 1986'da Moskova'da, Tevarîx-i Qedîm-i Kurdistan adı altında yayımlandı. Kurdo bir önceki yıl hayatını kaybettiği için kitabın basımı ölümünden sonradır. Bu edisyon, yalnız Kürt siyasi tarihinin önemli bir kaynağını yayına hazırlamakla kalmaz; 19. yüzyıl Kurmancî yazı dilini de doğrudan araştırılabilir kılar. Şerefname'nin yazarı Şerefxan, Kurmancî tercümenin yazarı Bazîdî ve bilimsel neşri yapan Kurdo-Musaelyan birbirinden ayrı tarihsel kişilerdir."
+      },
+      {
+        "title": "Uluslararası tanınırlığı ve yetiştirdiği öğrenciler",
+        "content": "Kurdo'nun akademi çevresinde yetiştirdiği öğrencilerin çalışmalarını anlamak, kendi yaşamının etkisini ölçmek için önemlidir. Margarita Rudenko'nun yanı sıra Jaklina Musaelyan ve Zarê Yusupova ile bağlantılı araştırmaları, klasik metinlerden lehçe incelemelerine uzanan bir bilimsel çevrenin ortaya çıkışını gösterir. Rus kurumunun kayıtlarına göre farklı ülkelerdeki Kürdoloji araştırmacılarıyla sürekli yazışma içindeydi. Almanya, Fransa, İsveç, Suriye ve Irak ile kurulan ilişkiler, Leningrad'ın araştırma sahasıyla Kürtlerin yaşadığı bölgeler arasında daha doğrudan bir bağlantı oluşmasını sağladı. Kürt Bilimler Akademisi'nin (Irak) asıl üyeliğine ve Paris Kürt Enstitüsü'nün onursal üyeliğine seçildi.\n\nKurdo'nun bilimsel çalışmaları, tek bir ülkede, tek bir lehçe ve tek bir alfabe içinde kalan bir kültür tasavvuruna dayanmaz. Kürtlerin farklı bölgelerde yaşamasını dikkate alan araştırma yaklaşımı, bu dilin çeşitliliğini ve tarihsel edebiyatını görünür kılmıştır. Onu siyasal parti yöneticisi veya belirli bir silahlı hareketin üyesi saymaya dayanak bulunmamıştır; yaşamındaki belirgin katkı bilimsel araştırma ve Kürt dili üzerine kurduğu kurumsal çalışmadır."
+      },
+      {
+        "title": "Ölümü ve ölümünden sonraki çalışmalar",
+        "content": "Qanatê Kurdo 31 Ekim 1985'te, o dönemde Leningrad adını taşıyan bugünkü St. Petersburg'da hayatını kaybetti. Ölüm tarihini çalıştığı Rus Bilimler Akademisi'nin biyografik kaydı doğrulamaktadır. Sağlığının son aylarına ilişkin ayrıntılar ve mezarının tam konumu bu incelemede elde edilen belgelerde açık olmadığı için bunlara dair kesin bilgi verilmemiştir. Joyce Blau, ölümünün ardından 1986'da Studia Iranica dergisinde bir anma yazısı kaleme aldı. Aynı yıl Paris Kürt Enstitüsü'nün Hêvî dergisinde Kürtçe bir anma metni yayımlandı.\n\nŞerefname'nin Kurmancî tercümesinin 1986'daki edisyonunun ardından Kurdo'nun çalışmaları yayımlanmaya devam etti. Kurmancî halk şiirleri üzerine Musaelyan ile birlikte hazırladığı çevriyazı, çeviri, önsöz ve notlardan oluşan Kürt Halk Lirik Şiiri kitabının Moskova'da 2002'de basılması bunun güzel bir örneğidir. Bir ömür boyunca topladığı malzeme, kendi ölümünden sonra da Kürtçe okuyan ve Kürt dilini araştıran insanlar için bir kaynak oldu. Kars'taki zorunlu göçten Tiflis'teki yetimhaneye, oradan öğretim kurumlarına ve dünya çapındaki kütüphanelere uzanan yaşamı, Kürt halkının kendi tarihini araştırabilme gücünü gösteren çok değerli bir örnektir."
+      }
+    ],
+    "sources": [
+      "Rus Bilimler Akademisi Doğu El Yazmaları Enstitüsü, Qanatê Kurdo: kurum biyografisi ve yayınları | https://www.orientalstudies.ru/eng/index.php?Itemid=74&option=com_personalities&person=546",
+      "Joyce Blau, Qenate Kurdoev, Encyclopaedia Iranica | https://www.iranicaonline.org/articles/kurdoev-qenate/",
+      "Z. A. Yusupova, Kanat Kalaşeviç Kurdoev, Pismennye Pamiatniki Vostoka (2008), s. 51–52; 1959 kurum emri, çalışma arkadaşlarının anıları | https://www.orientalstudies.ru/rus/images/pdf/PPV_2008_1-8_5_yusupova_co.pdf#page=1",
+      "Rus Bilimler Akademisi, Qanatê Kurdo yayın bibliyografyası (PDF) | https://www.orientalstudies.ru/eng/images/personalia/pdf/kurdoev.pdf",
+      "Rus Bilimler Akademisi, Grammatika kurdskogo jazyka (kurmandzi), 1957, yayım kaydı | https://www.orientalstudies.ru/eng/index.php?Itemid=75&option=com_publications&pub=725",
+      "Rus Bilimler Akademisi, Mela Mehmûdê Bazîdî'nin Şerefname tercümesinin 1986'da neşri, metin tarihçesi | https://www.orientalstudies.ru/eng/index.php?Itemid=75&option=com_publications&pub=1112",
+      "Michiel Leezenberg, A People Forgotten by History: Soviet Studies of the Kurds, Iranian Studies | https://www.cambridge.org/core/journals/iranian-studies/article/abs/people-forgotten-by-history-soviet-studies-of-the-kurds/45B00164D6FFD2BBE74C28E1E434D221",
+      "Joyce Blau, Qanate Kurdoev (1909–1985), Studia Iranica 15/2, 1986, s. 249–256, sayı içeriği | https://poj.peeters-leuven.be/content.php?issue=2&journal_code=SI&url=issue&vol=15",
+      "Paris Kürt Enstitüsü, Joyce Blau bibliyografyası (Hêvî dergisindeki 1986 anma yazısı) | https://www.institutkurde.org/en/info/passing-of-joyce-blau-1232552391"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-mesture-erdelani",
+    "name": "Mestûre Erdelanî",
+    "slug": "mesture-erdelani",
+    "birth": "1805 civarı, Sine (Senendec)",
+    "death": "1847 (bazı kaynaklarda 1848), Silêmanî",
+    "category": "Tarihçi, şair ve yazar",
+    "tags": [
+      "Erdelan Mirliği",
+      "Kürt kadın tarihi",
+      "Goranî"
+    ],
+    "aliases": [
+      "Mesture Erdalanî",
+      "Mastura Ardalan",
+      "Mestûre Kurdistanî",
+      "Mah Şeref Hanım",
+      "Māh Sharaf Khānum Mastūrah"
+    ],
+    "shortBio": "Erdelan Kürt Mirliği’nin tarihini kendi tanıklığı ve yazılı kaynaklarla kayda geçiren tarihçi, Farsça ve Goranî şiirleriyle de tanınan Kürt kadın aydını.",
+    "biography": [
+      {
+        "title": "Sine’de bir Kürt mirliğinin gölgesinde doğmak",
+        "content": "Mestûre Erdelanî’nin asıl adı Mah Şeref Hanım’dır. Kürdistan tarihinin 19. yüzyılında, Kürt mirliklerinin birbiri ardına özerkliklerini kaybettiği bir çağda doğdu ve yaşadı. Doğduğu şehir, Kürtlerin Sine adını verdiği, bugünkü İran sınırları içindeki Senendec’tir. Doğum yılı çoğu kaynakta 1805, kimi çalışmalarda 1804 olarak gösterilir. British Library’nin yazma eser kataloğunda ismi Māh Sharaf Khānum Kurdistānī (1805–1847) şeklinde kayıtlıdır. Çocukluğunda Erdelan Mirliği’nin başında Emanullah Han bulunuyordu. Sine bir yönetim merkezi olmanın yanında ulemanın, şairlerin, tarihçilerin ve hattatların yaşadığı bir şehirdi. Şiirin ve yazılı tarihin önemsendiği bu çevre, Mestûre’nin yetişmesinde önemli bir yere sahipti. Kadınların öğrenim imkânına erkekler kadar kolay ulaşamadığı bir zamanda kitapla, yazıyla ve tarihî bilgilerle erken yaşta tanışabilmesi onun sonraki hayatının yönünü belirledi."
+      },
+      {
+        "title": "Ailesi, annesi ve edebî eğitimi",
+        "content": "Babası Ebü’l Hasan Bey, Erdelan yönetimine yakın olan tanınmış ailelerden birine mensuptu. Hatice Yılmaz Aslan ile İlham Zare’nin biyografik incelemesinde baba tarafının Hemedan’daki Dergozin ailesinden geldiği ve büyükbabası Kadir Bey’in 1741’de Sine’ye yerleştiği aktarılır. Ailenin yönetimle ilişkileri bir kuşakla sınırlı değildi; Muhammed Ağa Nazır Kadirî’nin uzun yıllar hazine işlerini yürüttüğü kaydedilir. Annesi Mülk Nisa Hanım ise Vezir ailesinden Mirza Abdullah Han’ın kızıydı. Böylece Mestûre hem anne hem baba tarafından mirliğin idari ve kültürel çevresine yakın bir evde büyüdü. Aram Ali Mustafa’nın Süleymaniye Üniversitesi kaynaklı araştırması da ailesinin eğitimine gösterdiği ilgiyi ve yetiştiği çevrenin tarihçilik üzerindeki etkisini vurgular. Dönemin ilim dili olan Arapça, edebî ve idari yazı dili olan Farsça ve Kürtçe ile bağlantılı bir eğitim aldı. Öğreniminin her aşamasındaki hocalarını veya okuduğu bütün kitapları belirlemek mümkün değildir. Buna rağmen yetişkinlikte bıraktığı tarih, fıkıh ve şiir eserleri, eğitimini tasdik eden canlı örneklerdir."
+      },
+      {
+        "title": "Erdelan’ın siyasal ve kültürel dünyası",
+        "content": "Erdelan, Kürt tarihinde uzun süre varlığını sürdüren mirliklerden biridir. Pierre Oberling’in Encyclopaedia Iranica’daki çalışması bu yönetimin, Safevî hâkimiyetine girdikten sonra yarı özerk bir sınır vilayeti statüsü kazandığını açıklar. Mirliğin başındaki aile, çevredeki çeşitli Kürt topluluklarının yaşadığı bölgeyi Sine merkezli olarak yönetiyordu. Emanullah Han'ın 1799’da başlayan idaresi altında tarımsal faaliyetler, bahçeler ve imar çalışmaları gelişti. Kaçar hükümdarı Feth Ali Şah ile Erdelan ailesi arasında evlilik bağları da kurulmuştu. Bu ilişkiler, Kürt mirlerinin kendi yönetim alanlarını korumak için merkezî iktidarla sürdürdükleri karmaşık mücadelenin parçasıydı. Mestûre’nin gençliğinde tanıdığı bu dünya, yetişkinlik yıllarında gözlerinin önünde değişmeye başladı. Tarihini yazdığı düzen, onun için uzak geçmişe ait bir konu değil, aile ve çevresinin bizzat yaşadığı bir siyasal gerçeklikti. Bugünkü ulusal devlet anlayışını o döneme aynen yansıtmak ise doğru değildir; Erdelan’ın tarihini kendi devrinin idari ve toplumsal koşullarında değerlendirmek gerekir."
+      },
+      {
+        "title": "Hüsrev Han ile evliliği ve saray hayatı",
+        "content": "1824 dolaylarında Emanullah Han öldüğünde Erdelan’ın yönetimi oğlu Hüsrev Han-ı Nâkam’a geçti. Hüsrev Han da şiirle ilgileniyordu. Mestûre, yeni mir ile evlenerek Erdelan’ın yönetim çevresinin doğrudan içinde yer aldı. 2023 tarihli Kurdiname araştırması evliliği 1828’e tarihler ve onun Hüsrev Han’ın ikinci eşi olduğunu belirtir; erken Kaçar döneminin kadın şairleri üzerine yapılan başka bir çalışma ise yaklaşık 1825 tarihini vermektedir. Dolayısıyla evliliğin kesin yılını tartışmasız kabul etmek doğru değildir. Mestûre’nin şiirleri zaman zaman eşine bağlanan aşk, hasret ve ayrılık duygularını işler. Evliliğinin ona sağladığı saray çevresi ve tarihî bilgilere erişim, sonradan yazacağı hanedan tarihinin kaynakları açısından önemlidir. Ancak şiirindeki her sevgili imgesini mutlaka biyografik bir olayın doğrudan kaydı olarak okumak da yanıltıcı olabilir. Klasik şiirin kendi imgeleri, biçimleri ve anlatım kuralları vardır. Mestûre hem bu kuralları kullanır hem de kendi deneyimleriyle onlara yeni anlamlar kazandırır."
+      },
+      {
+        "title": "1834’te eşinin ölümü ve sonrasında yaşananlar",
+        "content": "Hüsrev Han 1834’te vefat etti. Kurdiname’deki inceleme ölüm nedenini veba olarak kaydeder. Eşini kaybettiğinde henüz otuz yaşlarında olan Mestûre bir daha evlenmedi. Hüsrev’in ardından yönetimi ele alan Rıza Kuli Han, Kaçar ailesiyle kurulan akrabalık ilişkilerinin ve İran merkezî yönetiminin müdahalelerinin etkili olduğu bir siyasal ortamda görev yaptı. Rıza Kuli Han’ın annesi Kaçar ailesine mensuptu; bu sebeple onu Mestûre’nin kendi oğlu olarak tanımlamak doğru değildir. Sonraki yıllarda tutuklanıp Tahran’a götürülmesi, kardeşi Emanullah Han’ın idareye gelmesi ve mirlik içindeki anlaşmazlıklar, Sine’deki eski düzenin sarsılmasını hızlandırdı. Mestûre’nin yaşamını sadece Hüsrev Han’ın eşi olarak değerlendirmek büyük eksikliktir. Dul kaldıktan sonra edebî ve ilmî çalışmalarını sürdürmesi ve Erdelan’ın geçmişini kaleme alması, kendi ismiyle tarih sahnesine çıkmasını sağlayan en önemli gelişmeydi."
+      },
+      {
+        "title": "Silêmanî’ye göç ve hayatının son dönemi",
+        "content": "1840’larda Erdelan’daki siyasi karışıklıklar birçok ailenin başka bölgelere göç etmesine yol açtı. Mestûre de Sine’den ayrıldı ve Baban Mirliği’nin başkenti Silêmanî’ye (Süleymaniye) yerleşti. Aram Ali Mustafa’nın 2019 tarihli makalesi, Erdelan’dan göçenlerin Baban bölgesindeki Kürtler tarafından karşılandığını kaydeder. İki mirlik arasında geçmişte toprak ve yönetim anlaşmazlıkları yaşanmıştı; yine de insanların, hanedan ailelerinin ve kültürel çevrelerin sınırların her iki tarafıyla bağları güçlüydü. Mestûre’nin yaşamı bu ilişkinin görünür örneklerinden biriydi. Rojhelat’ta doğan bir Kürt kadınının ömrünün sonunda Başûr’da yaşaması ve eserlerinin her iki bölgede tanınması, Kürt kültür tarihinin yalnızca bir devletin idarî sınırlarıyla okunamayacağını gösterir. Erdelan Mirliği’nin Kaçar yönetimince ayrı statüsünün kesin olarak kaldırılması ise 1867–1868 yıllarında, Mestûre’nin ölümünden yaklaşık yirmi yıl sonra gerçekleşti. Dolayısıyla onun göçü ile mirliğin sonunun aynı olay olarak anlatılmaması gerekir."
+      },
+      {
+        "title": "Tarih-i Erdelan: geçmişi yazıya geçirme iradesi",
+        "content": "Mestûre’nin en önemli tarih eseri, Tarih-i Erdelan yahut Tarihü’l-Ekrad adıyla bilinen kitaptır. Farsça kaleme alınan metin Erdelan yöneticilerinin tarihini, önceki kuşaklar hakkındaki anlatılardan yazarın kendi zamanına uzanan bir çizgide ele alır. Kürt mirliğinin tarihini merkeze alan bu eser, Kürtlerin geçmişini yalnızca çevredeki büyük devletlerin kroniklerinden okumak zorunda olmadığımızı gösteren kaynaklardan biridir. Tarihî anlatısını oluştururken daha önceki yazılı eserlerin yanında sözlü bilgi ve olayların tanıklarından da yararlanmıştır. Döneminin kronik geleneğine uygun olarak nesir içerisinde şiir ve dinî göndermeler de kullanmıştır. Hatice Yılmaz Aslan ve İlham Zare’nin metin incelemesi, eserinin özellikle yönetim ve siyaset konularında güçlü olduğunu, fakat giyim, gündelik âdetler veya sosyal hayatın her ayrıntısını kapsamadığını gösterir. Bu nedenle kitap, diğer yerel tarihler ve arşivlerle birlikte okunması gereken önemli bir kaynaktır. Mestûre’nin hanedanla kurduğu yakınlık hem ulaştığı bilgileri hem anlatısının bakış açısını belirler."
+      },
+      {
+        "title": "British Library’deki yazma ve eserin yayımlanması",
+        "content": "Bugün kitabın önemli bir nüshasının künyesine British Library’nin kataloğundan ulaşılabilmektedir. Or 14108 referansıyla korunan Farsça yazma, toplam 168 varaktan oluşur. Katalogda 2v–92v varakları Mestûre’ye ait Tarihü’l-Ekrad olarak kaydedilmiş, anlatının hicri 1250 yılına kadar sürdüğü belirtilmiştir. Aynı ciltte 92v–155v varaklarında Mirza Ali bin Muhammed’in 1306 yılına kadar gelen devam metni yer alır. Bu sebeple yazmanın sonraki bölümünü Mestûre’ye mal etmek doğru değildir. Katalog cildi hicri 13. yüzyılın sonuna tarihler; eserin içerdiği metin ile eldeki yazma nüshasının tarihi birbirinden ayrılmalıdır. Nasır Azadpur tarafından yayıma hazırlanan başka bir nüsha için 2023 araştırması 1946 tarihini verirken, 2024 tarihli kültürel miras araştırmasında 1949 yılı geçer. İlk yayının yılı hakkındaki bu farklılığa rağmen sonraki baskılar açıkça belgelenmiştir: Cemal Ahmedî Ayin’in hazırladığı metin 2005’te Hewlêr’de Aras Yayınları tarafından yayımlandı. Cafer Açar’ın iki nüshayı karşılaştırarak yaptığı Türkçe çeviri 2020 yılında Nûbihar tarafından Erdelan Tarihi adıyla basıldı."
+      },
+      {
+        "title": "Şiir dünyası: aşk, ayrılık ve Kürt edebî mirası",
+        "content": "Mestûre’nin tarihçiliği kadar güçlü bir başka yönü, şiiri hayatının önemli bir parçası hâline getirmesidir. Farsça gazelleri geniş ölçüde klasik geleneğe dayanır. Hâfız ve Sa‘dî gibi şairlerin şiirlerinde de görülen bahar, sevgili, çiçek, ayrılık gibi imgeleri kendi anlatımında geliştirir. Women Poets Iranica’da yayımlanan gazel incelemesi, onun geleneksel imgeleri yalnızca tekrar etmediğini, bazen onları genişlettiğini ve farklı anlamlar oluşturacak şekilde değiştirdiğini gösterir. Hüsrev Han’ın kaybı üzerine yazdığı ağıtlar da şiir mirasının önemli bir bölümüdür. Şiirlerinin yalnız Farsça olduğu uzun süre düşünülmüş, daha sonra Goranî Kürtçesiyle dizelerinin bulunduğu bildirilmiştir. Farsçayı kullanması, onun Kürt tarihindeki yerini ortadan kaldırmaz; Kürdistan’ın tarih boyunca çeşitli yazı dilleriyle eser veren şair ve bilim insanlarının oluşturduğu birikimin parçasıdır. Buna karşılık günümüze ulaşmış bütün şiirlerinin Kürtçe olduğunu söylemek de kaynaklarla uyuşmaz. Eski yerel kaynaklar çok geniş bir divandan söz eder. 2023 incelemesine göre şiirlerinin yaklaşık iki bin mısralık bir bölümü 1925’te Hacı Şeyh Yahya Kurdistanî’nin çabasıyla yayımlanmıştır; divanın tamamının günümüze ulaşmadığı kabul edilmektedir. Yayımlanan şiirlerin ve kayıp olduğu söylenen dizelerin kesin sayısı, farklı kaynakların kullandığı ölçüler nedeniyle ihtiyatla değerlendirilmelidir."
+      },
+      {
+        "title": "Kadınlara dönük dinî bilgi: Şeri’yât Risalesi",
+        "content": "Mestûre, tarih ve şiirin yanında fıkıh alanında da bir eser kaleme aldı. Şeri’yât Risalesi adıyla bilinen Farsça kitabında, önsözünde belirttiği üzere, kadınların mezhepleri ve dinî vecibeleri hakkında bilgi edinmesini amaçladı. Üç bölümden oluşan risale ilk bölümde inanç ve peygamberlik meselelerini; ikinci bölümde temizlik, abdest ve namazı; son bölümde ise yıkanma ve ölülerin yıkanmasına ilişkin konuları ele alır. Şafiî mezhebine dayanan eser yer yer Şiî uygulamalarla karşılaştırmalar içerir. Bu çalışma, onun yalnızca bir hanedan çevresini anlatan yazar olmayıp toplumdaki okuryazar kadınlar için bilgi üretmesi açısından da dikkate değerdir. Kitap daha sonra Türkçeye çevrilerek Nûbihar’ın yayınları arasına girmiştir. Böylece onun üç farklı alandaki yazılı mirasına, tarihinden şiirlerine ve dinî risalesine kadar, yeni kuşaklar kendi okuma dillerinde erişebilme imkânı bulmuştur."
+      },
+      {
+        "title": "Ölümü ve halkının hafızasındaki yeri",
+        "content": "Mestûre Erdelanî ömrünün son yıllarını Silêmanî’de geçirdi. Çoğu akademik çalışma 1847 tarihini kullanırken, bazı biyografiler 1848’i verir. Kadim bir tezkirede hicri 1263 olarak gösterilen ölüm tarihi de farklı miladi karşılıklarla aktarılmıştır. Gün ve ay konusunda bağımsız biçimde doğrulanmış kayıt olmadığı için kesin bir tarih ileri sürmek doğru olmaz. Kısa ömrüne rağmen Kürt tarihçiliğinde yeri benzersizdir. Birçok araştırmacı onu Kürtlerin ilk kadın tarihçisi ve bölgedeki kadın tarih yazıcılığının en erken temsilcilerinden biri olarak tanımlar. Bütün İslam dünyasının ilk ve tek kadın tarihçisi olduğuna dair daha geniş bir hüküm ise karşılaştırmalı araştırma gerektirir. Bugün Sine ve Hewlêr’deki heykelleri, hakkında yapılan akademik araştırmalar ve yayımlanan kitapları bu tarihsel figürün Kürdistan'ın farklı parçalarındaki ortak hafızada yaşamaya devam ettiğini gösterir. Diyarbakır’ın Bağlar ilçesinde de adını taşıyan bir kütüphane açılmıştır. Onun kalıcılığını sağlayan başlıca şey, yaşadığı dünyayı gelecek kuşaklara yazıyla ulaştırmış olmasıdır."
+      }
+    ],
+    "sources": [
+      "British Library, Or 14108, Tarihü’l-Ekrad (ff.2v–92v) ve devam metni | https://searcharchives.bl.uk/catalog/032-004343318",
+      "Hatice Yılmaz Aslan ve İlham Zare, Tarih-i Erdelan incelemesi, Kurdiname 9 (2023), s.67–68 yaşam ve eserler | https://dergipark.org.tr/tr/download/article-file/3243347#page=3",
+      "Hatice Yılmaz Aslan ve İlham Zare, makale kaydı | https://dergipark.org.tr/tr/pub/kurdiname/article/1322581",
+      "Aram Ali Mustafa, Mah Sharaf Khanoum Ardalani, her life and her epoch (2019) | https://journals.uhd.edu.iq/index.php/juhd/en/article/view/267",
+      "Pierre Oberling, Bani Ardalan, Encyclopaedia Iranica | https://www.iranicaonline.org/articles/bani-ardalan-a-kurdish-tribe-of-northwestern-iran-now-dispersed-in-sanandaj-senna-and-surrounding-villages/",
+      "Women Poets Iranica, Inclusion and Exclusion of Literary Elements in Mastūrah Kurdistānī’s Ghazals | https://poets.iranicaonline.org/article/inclusion-and-exclusion-in-masturah-kurdistani-ghazals/",
+      "Women Poets Iranica, bibliyografya | https://poets.iranicaonline.org/bibliography/masturah-kurdistani/",
+      "Encyclopaedia Iranica, Kurdish Written Literature, Goranî şiirlerinin ortaya çıkarılması | https://www.iranicaonline.org/articles/kurdish-written-literature/",
+      "Qajar Confection: The Production and Dissemination of Women’s Poetry in Early Nineteenth-century Iran (evlilik tarihi yaklaşık 1825) | https://doi.org/10.1080/1475262X.2014.928040",
+      "Dissonant Heritage and Women Empowerment: Mestûre Erdelan (1805–1847), 2024 | https://doi.org/10.1080/2159032X.2024.2363578",
+      "Nûbihar Yayınları, Erdelan Tarihi, Cafer Açar çevirisi | https://www.nubihar.com/kitap/erdelan-tarihi-mesture-erdelani-3055",
+      "Historical Perspective of Kurdistani Mastura, Süleymaniye Üniversitesi | https://sjh.univsul.edu.iq/article?id=2163",
+      "Martin van Bruinessen, Agha, Shaikh and State, Erdelan kronikleri | https://bnk.institutkurde.org/images/pdf/NTA65M34VJ.pdf#page=140",
+      "Reading Kurdish Heritage Anew, Mestûre’nin Sine ve Hewlêr’deki heykelleri ve hatırlanması | https://link.springer.com/chapter/10.1007/978-3-031-83537-7_6",
+      "Bağlar Belediyesi, Mestûre Erdelan Kütüphanesi açılışı | https://www.baglar.bel.tr/ku/haberler/adini-kurt-kadin-tarihci-ve-yazardan-alan-mes"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-piremerd",
+    "name": "Pîremêrd",
+    "slug": "piremerd",
+    "birth": "1867 (yaygın kabul), Silêmanî",
+    "death": "19 Haziran 1950, Silêmanî",
+    "category": "Şair ve Yazar",
+    "tags": [
+      "Soranî",
+      "Kürt basını",
+      "Newroz"
+    ],
+    "aliases": [
+      "Piremerd",
+      "Pîremerd",
+      "Hacı Tevfik Bey",
+      "Tewfîqê Silêmanî",
+      "Tevfîk b. Mahmûd b. Hamza"
+    ],
+    "shortBio": "Silêmanî doğumlu Kürt şair, hukukçu, gazeteci ve eğitimci. İstanbul’daki Kürt matbuatının kuruluş yıllarında görev aldı; Jîyan ve Jîn gazetelerinde Kürtçe eğitimi, şiiri, tiyatroyu ve halk kültürünü geliştirdi.",
+    "biography": [
+      {
+        "title": "Silêmanî’de doğan Tewfîq",
+        "content": "Pîremêrd’in asıl adı Tewfîq’tir. Mahmud Ağa’nın oğlu, Hemze Ağa’nın torunudur. Yaygın kabul gören 1867 yılına göre Silêmanî’de dünyaya geldi. Jafar Hassanpour, Secadî’nin 1867, Thomas Bois’nın ise 1863 tarihini verdiğini kaydeder; doğum yılına ilişkin bu küçük ayrılık sürmektedir. Ailenin Masrafî olarak tanınması, dedesinin Baban Emirliği’nin son döneminde maliye işleriyle ilgilenmiş olmasıyla bağlantılıdır. Ahmed Paşa’nın yanında görev yapan Hemze Ağa, Silêmanî’de bir cami de yaptırmıştı. Küçük Tewfîq, 6 yaşında Kur’an okumaya başladı. Ahmet Özel’in çalışmasına göre ilk hocaları Mela Hüseyin Gûce ile Mela Saîd Zelzelî idi; dede yadigârı camide Mela Mahmud’dan medrese dersleri aldı. Arapça, Farsça ve Türkçe öğrendi. Babasının mesleğiyle annesinin adına dair aynı açıklıkta kayıt bulunmadığından bunları kesinleştirmek mümkün değildir.\n\nŞairin doğduğu şehir, Kürt medrese geleneğinin yanı sıra Soranî yazılı edebiyatının da önemli bir merkeziydi. Tewfîq genç yaşta Farsça ve Arapça şiir denemeleri yaptı; Kürdistan içinde yaptığı gezilerde sözlü anlatı, halk şiiri ve atasözlerine yakınlaştı. Nalî, Mewlewî ve Hacî Qadirê Koyî gibi şairlere duyduğu ilgiyi hayatı boyunca sürdürdü. Bunlardan Mewlewî’nin Hewramî şiirlerini çok daha sonra Soranîye aktararak iki edebiyat çevresini birbirine yaklaştıracaktı."
+      },
+      {
+        "title": "Genç yaşta devlet kâtipliği",
+        "content": "Henüz on beş yaşlarındayken yerel idarede çalışmaya başladı. TDV kaydı, 1882 senesinde Silêmanî’de nüfus ve mahkeme kayıtlarıyla, ertesi yıl Helebce’de devlet mülklerinin kâtipliğiyle ilgilendiğini belirtir. 1886’da Şarbajêr’de mahkeme başkâtipliği yaptığı; 1895’te Şeyh Mustafa en-Nakib’in özel yazışmalarını yürüttüğü aynı çalışmada yer alır. Keith Hitchins ise 1886’daki mahkeme görevini Silêmanî’de, 1895’teki görevini Kerbelâ’da idareye bağlı bir yargı makamında gösterir. Dolayısıyla görev yerleri ve unvanlarda küçük ama önemli bir kaynak ayrılığı vardır.\n\nBu ilk meslek yıllarının, Arapça, Farsça ve Osmanlı Türkçesini bilen bir Kürt aydını olarak yetişmesinde etkisi büyüktür. Aile çevresinin imkânları onu çağının resmî eğitim ve çalışma dünyasına taşıdı. Kürtçe edebiyatla ilgilenen genç Tewfîq, ömrünün ilerleyen kısmında memuriyetini geride bırakacak; kalemini doğduğu ülkenin eğitimine ve matbuatına verecekti."
+      },
+      {
+        "title": "İstanbul'a gidiş ve hukuk eğitimi",
+        "content": "1898’de Şeyh Mustafa en-Nakib ve Şeyh Said Berzencî ile İstanbul’a gitti. Burada anılan Berzencî, daha sonra Güney Kürdistan’da siyasi bir hareketin başına geçecek Şêx Mehmûdê Berzencî’nin babasıdır. Ertesi yıl Hicaz'a giderek hac görevini yerine getiren Tewfîq, bundan böyle Hacı Tevfik Bey olarak da bilindi. TDV, 14 Eylül 1899’da Meclis-i Âlî üyeliğine seçildiğini ve 1905’te Mekteb-i Hukuk’tan mezun olduğunu kaydeder. Bu durum onun yalnız medrese öğrenimi görmüş bir şair değil, hukuk ve modern idare eğitimi almış bir aydın olduğunu gösterir.\n\nİstanbul yıllarında bir süre avukatlık yaptı. Resimli Kitap, İctihad, Musavver Muhît, İkdam, Serbestî ve Tercümân-ı Hakîkat’te yazıları yer aldı. Farsça yayın yapan Şems ile İran’daki Ferheng ve Şafak-ı Surh gazetelerine de katkı verdi. Heybeliada’da bir dönem yaşadı; Heybeliada’da Gece şiiri bu yıllardan kalan edebî bağlardan biridir. Tevfik Fikret kuşağıyla çağdaş olan sanatçının İstanbul’daki temasları arasında Recaizade Mahmud Ekrem, Halit Ziya, Ahmed Rasim ve Abdülhak Hamid gibi isimler de sayılır. İran ve Osmanlı yayın çevreleriyle ilişkisi, daha sonra Kürtçe basında kullanacağı tecrübeyi genişletti."
+      },
+      {
+        "title": "1908: Kürt matbuatının içinde",
+        "content": "II. Meşrutiyet'in ardından Kürt Teâvün ve Terakkî Cemiyeti etrafında toplanan Kürt aydınları arasında Tewfîq de yer aldı. Ahmet Özel, onu 1908’de kurulan bu cemiyetin on asıl üyesinden biri olarak gösterir. Seyyid Abdülkadir Nehrî’nin başkanlığı altında ortaya çıkan oluşum, Kürtlerin eğitimine, toplumsal meselelerine ve gelişmesine ilişkin yayınlar yaptı. Tewfîq, Kasım 1908’de yayımına başlanan Kürd Teâvün ve Terakki Gazetesi’nin ruhsat ve sorumlu müdürlük işlerini üstlendi. Süleymaniyeli M. Tevfik ve benzeri imzalarla yazdı. Yayın, Haziran 1909’a kadar sürdü.\n\nGazetenin İstanbul’da çıkması önemlidir: Kürtler kendi toplumsal meselelerini aynı zamanda Türkçe okuyan bir kamuoyunun karşısında doğrudan dile getirebiliyorlardı. Tewfîq’in yıllar sonra kendi adına ve kendi matbaasında gazete çıkarması, bu dönemle kurduğu devamlılık içinde anlaşılmalıdır. Kürt basınındaki iki Jîn’i karıştırmamak gerekir: 1918’de İstanbul’da çıkan dergi ile 1930’ların sonunda Silêmanî’de yayınlanan gazete aynı adlı fakat farklı yayınlardır."
+      },
+      {
+        "title": "Kaymakamlık yılları, savaş ve ayrılık",
+        "content": "1909’da Colemêrg’de görevlendirildi. Karamürsel (1912), Palu (1915), Beytüşşebap (1916), Gümüşköy, Adapazarı ve Heybeliada (1917) görevleri daha sonra geldi. 1918’de Amasya mutasarrıflığına atandı; ancak Amasya’da tam olarak ne zamana kadar kaldığı tespit edilmiş değildir. Ahmet Özel, Haziran 1919’daki bir karşılama heyetinde kendisinin değil vekilinin adının geçtiğini özellikle belirtir. Aynı yılın sonrasındaki görev süresini kesin göstermek doğru olmaz. 1918’deki Kürdistan Teâlî Cemiyeti’ne mensubiyeti ve cemiyet çevresinin Jîn dergisindeki yazıları da TDV maddesinde belirtilir.\n\nİstanbul’dan ayrılışı konusunda farklı anlatılar vardır. Hitchins, eşi ve iki çocuğuyla 1920’de Silêmanî’ye dönmüş olduğunu yazar. Özel ise 1924’te İstanbul’da eşi ile Nejad ve Vedad adlı iki çocuğunu bırakıp Bağdat’a geldiğini, Silêmanî’ye 1925’te döndüğünü aktarır. Mahroo Rashidirostami’nin Exeter Üniversitesi tezinde ise Pîremêrd’in kendi Jîn anlatısına dayanılarak 1922 sonlarında Erzurum’daki Kürt bağımsızlık komitesiyle ilişkisinden ve aleyhinde verilmiş olduğunu söylediği ölüm kararından söz edilir (s. 89-90). Asıl mahkeme belgesi görülmeden bu karar kesinleştirilmemelidir. Böylece farklı anlatıların ortak noktası, 1920’lerin ortasında Pîremêrd’in yeniden Güney Kürdistan’da yaşadığı ve İstanbul devrinin sona erdiğidir."
+      },
+      {
+        "title": "Silêmanî basınında Jîyan ve Jîn",
+        "content": "Silêmanî’ye dönen Pîremêrd’in yeniden kurduğu hayatın merkezinde artık Kürtçe yayıncılık vardı. Şehir belediyesinin Jiyanewe adıyla çıkardığı haftalık yayın 1925’te Jîyan adını aldı; Özel’e göre Pîremêrd 1926’da başyazar oldu. Hüseyin Nazım Şehrdar’ın 1933’teki vefatından sonra sorumluluğu daha da arttı. 1932’de 312. sayıdan itibaren kullandığı Pîremêrd imzası, Kürtçede yaşlı adam anlamına gelir. Tek bir imza altında yazmadığı için İstanbul ve Silêmanî yazılarını ararken Hacı Tevfik ve Tewfîqê Silêmanî adları önem taşır.\n\nJîyan’ın Jîn adını alışının yılı kaynaklarda farklıdır. Hitchins 1937’yi, Rashidirostami ise 1938’deki kapatmanın ardından yeniden çıkışı belirtir. Özel’in verdiği sayı dizisine göre 1938’de 553. sayıda duran gazetenin ardından Ocak 1939’da 554. sayı Jîn başlığıyla yayımlanmıştır. Rashidirostami, 10 Mart 1938’de Latin harflerini kullanması ve Newroz ateşi yakması yüzünden şaire İslam karşıtı düşünceler yayma suçlaması yöneltildiğini; dönemin Silêmanî mutasarrıfı Macid Yakubî tarafından gazetenin ve eğitim kurumunun kapatıldığını aktarır. Devamlılık yalnız ad değişikliği değildir: sayılar sürdürülerek iki yayın birbirine bağlanmıştır. Pîremêrd kendi matbaasını edinerek gazeteyi hayatta tutmuş, son sayının yayımlanmasından dört gün sonra hayatını kaybetmiştir (Rashidirostami, s. 90-91)."
+      },
+      {
+        "title": "Eğitim ve tiyatro ile yeni bir okur kitlesi",
+        "content": "Pîremêrd, kentte Cemiyet-i Maarif içinde üyelik ve yöneticilik yaptı. Kürt Bilim Derneği’nin (Komeleya Zanistî ya Kurdan) gündüzleri çalıştıkları için okula gidemeyenlere yönelik kurduğu gece okulunda bir süre müdürlük üstlendi. Bu faaliyet Kürtçe eğitimin matbu metin kadar yaşanan bir toplumsal ihtiyaç olduğunun göstergesiydi. Aynı kurum çevresinde tiyatro da gelişti. Pîremêrd’in Ehmedê Xanî’nin destanından esinlenerek sahne için yeniden işlediği Mem û Zîn 1935’te sahnelendi. Rashidirostami, Pîremêrd’in oyunu 1934’te yazdığını; 1935 gösterisinin şehirdeki yeni tiyatro ilgisi açısından dönüm noktası sayıldığını açıklar. Şairin kendi değerlendirmesi, yabancı dil ve yabancı coğrafyaların hikâyeleriyle yeterince bağ kuramayan seyircinin Kürtçe anlatılara yöneldiği şeklindedir. Burada oyunun ilk Kürt tiyatrosu olduğu gibi geniş bir iddia yerine, Güney Kürdistan’daki özgün Kürtçe basılı oyun ve sahne geleneğinin önemli başlangıçlarından biri olduğunun altı çizilmelidir.\n\nPîremêrd’in memleket hikâyeleri sahneye taşıma gayreti, yazılı edebiyata ulaşamayan insanlara da hitap etmekteydi. Kadınların kamusal hayattaki yerini sınırlayan anlayışları eleştirmesi, kızların eğitimini savunması ve 1948 tarihli Xozge gibi şiirleri bu eğitim ufkunun parçasıdır. Çocuklar için şiirler kaleme alması da Kürtçenin öğrenilmesi ve kuşaktan kuşağa aktarılması açısından anlamlıdır."
+      },
+      {
+        "title": "Halk sözünü şiire dönüştürmek",
+        "content": "Şiirindeki dil, ilk yıllarda yetiştiği divan geleneğinden kopmadı; ama Kürtçenin konuşulan zenginliğini yazıya taşıyarak genişledi. Halkın atasözlerini toplaması, kısa dizeler ve şiirler hâline getirerek gazetesinde yayımlaması bu özelliğini en iyi gösteren çalışmalardır. TDV, bu yolla kayıt altına alınan atasözü, deyim ve hikmetlerin yaklaşık 6.400 olduğunu belirtir. Pendî Pêşînan (1936), bu emekle bağlantılıdır; sonraki yıllarda gazetelerde kalan metinler ayrıca toplanmıştır. 1969-1980 arasında yayımlanan Le Pendekanî Pîremêrd derlemeleri ölümünden sonra halk sözünün yeniden okura ulaşmasını sağlamıştır.\n\nPîremêrd’in halk kültürüne ilgisi mizahı da kapsadı. Gâlte û Gep’in 1947 ve 1970 tarihli baskıları, konuşma dilinin ve nüktelerin yazıda korunmasına bağlıdır. Tarihî anlatılardan Dwazde Swarey Merîwan (1935), Mehmûd Axa Şîvegel (1942); toplumun belleğindeki Kürt tarihini yeni türlere taşıyan başlıca eserleridir. Kemançejen (1942), Almancadan Türkçeye yapılan bir çeviriden Kürtçeye aktardığı hikâyedir. Farklı dillerdeki edebiyatlar arasında böyle bir aktarım, henüz Kürtçe çeviri külliyatı geniş değilken yeni bir okuma alanı açıyordu."
+      },
+      {
+        "title": "Hewramî, Soranî ve Kürt edebî mirası",
+        "content": "Pîremêrd’in en dikkat çekici çalışmalarından biri, Mewlewî’nin şiirlerini iki cilt hâlinde hazırlamasıdır. 1935 tarihli baskının ilk cildinde Hewramî/Goranî metin, ikinci cildinde Soranî aktarım bulunur; şair bunları Asl ve Ruh diye adlandırdı. Böylece metnin kaynak dildeki varlığı korunurken başka bir Kürtçe yazı çevresine de ulaştırılmış oldu. Welî Dîwane ve Beysaranî gibi şairlerden derlediği şiirleri aynı anlayışla Soranîye taşıdı. Mevlana Halid-i Bağdadi’nin Farsça divanının Kürtçe çevirisini ise gazetede yayımladı (toplu baskı 1987). Bu çalışmalar Kürt dilinin edebî çeşitliliğini bir eksiklik değil, korunacak bir miras olarak ele alma imkânı sunar."
+      },
+      {
+        "title": "Newroz ateşi, son yılları ve bıraktığı eserler",
+        "content": "Pîremêrd’in adı bugün Bahdinan’dan Hewraman’a, Silêmanî’den Kürdistan dışında yaşayan topluluklara kadar Newroz ile de anılır. Hamza Ağa Camii çevresinde dinî törenlerin yanı sıra Newroz kutlamalarına öncülük etmesi, onun gelenekle yeniliği nasıl bir arada ele aldığını gösterir. Keith Hitchins’in 1948 tarihini verdiği Newroz şiiri toplu kutlamalarda büyük yankı buldu. Şiir bir resmî millî marş ilan edilmiş değildir; fakat bir halk şarkısı olarak geniş çevrelerde benimsendi. Kürdistan’ın ortak hatıralarının kitaptan meydana taşınması, şiirin onun için neden toplumsal bir mesele olduğuna dair güzel bir örnektir.\n\n19 Haziran 1950’de doğduğu şehir Silêmanî’de vefat etti ve Girdî Mamê Yarê mezarlığına defnedildi. 25 Ağustos 1950’deki anma toplantısında okunan şiir ve konuşmaları Elaeddîn Sucadî, Yadî Pîremêrd adıyla 1951’de kitaplaştırdı. Dîwan’ı ölümünden sonra farklı derlemeciler tarafından yayımlandı: Muhammed Resûl Hawar’ın 1387 hicrî tarihli baskısı, Fayeq Huşyar’ın 1990 Bağdat baskısı ve Arif Zêrevan’ın Latin harfli 2005 Stockholm baskısı bu yayınlar arasındadır. Bir şairin dağılmış metinlerini okura geri kazandıran bu farklı girişimler, Pîremêrd’in ömrünü adadığı Kürtçe okuma kültürünün kendisinden sonra da devam ettiğinin somut kanıtıdır."
+      }
+    ],
+    "sources": [
+      "Ahmet Özel, TDV İslâm Ansiklopedisi, Pîremerd (aile, memuriyet, eserler ve yayın tarihleri) | https://islamansiklopedisi.org.tr/piremerd",
+      "Keith Hitchins, Encyclopaedia Iranica, Pîremêrd (biyografi ve farklı tarihler) | https://www.iranicaonline.org/articles/piramerd/",
+      "Mahroo Rashidirostami, Theatre and Cultural Nationalism, University of Exeter, s. 89-91 (Jîn’deki şahsi anlatı, sürgün ve basın) | https://ore.exeter.ac.uk/repository/bitstream/10871/19578/1/RashidirostamiM.pdf#page=90",
+      "Mahroo Rashidirostami, tiyatro tarihi ve Mem û Zîn (1935 sahnelemesi) | https://ore.exeter.ac.uk/repository/bitstream/10871/19578/1/RashidirostamiM.pdf#page=109",
+      "Pîremêrd’in 20. ölüm yıldönümüne yazılmış şiir, VejinBooks | https://books.vejin.net/en/text/1327",
+      "Jafar Hassanpour, dil çalışması, Mewlewî’nin Soranîye aktarımı ve Pîremêrd’in dil düşüncesi | https://www.kurdipedia.org/files/books/2013/75797.PDF#page=74",
+      "Dîwanî Pîremêrd, dijital şiir külliyatı | https://books.vejin.net/nk/book/61"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-ebdulla-goran",
+    "name": "Goran (Ebdulla Silêman)",
+    "slug": "ebdulla-goran",
+    "birth": "1904 civarı, Helebce",
+    "death": "18 Kasım 1962, Silêmanî",
+    "category": "Şair, öğretmen ve çevirmen",
+    "tags": [
+      "Soranî",
+      "Modern Kürt şiiri",
+      "Edebiyat"
+    ],
+    "aliases": [
+      "Goran",
+      "Abdullah Goran",
+      "Abdulla Goran",
+      "Ebdulla Silêman",
+      "Abdullah Süleyman",
+      "عبدولڵا گۆران",
+      "Ebdulla Goran"
+    ],
+    "shortBio": "Helebce’de doğan Soranî şairi, öğretmen, çevirmen ve gazeteci. Kürt şiirini yeni biçimlere açarken halk dilini, Kürdistan tabiatını, toplumsal adaleti ve özgürlüğü şiirinin merkezine yerleştirdi.",
+    "biography": [
+      {
+        "title": "Helebce'de bir şair ailesinin çocuğu",
+        "content": "Ebdulla Silêman, edebiyat dünyasında Goran adıyla tanındı. Yaygın kabul gören doğum yılı 1904’tür. Dahir Latif Karim’in 1985 tarihli Glasgow Üniversitesi doktora tezinde 1904 veya 1905 ihtimali birlikte verilir (s. 96); bundan ötürü kesin bir gün tespit edilememiştir. Helebce’de doğan şairin ailesi, Caf aşiretinin Merîwan tarafındaki Mîran Bey koluna bağlıydı. Önce Qeredax’a, sonra Helebce’ye yerleşmişlerdi. Dedesi Ebdulla Bey'in hem Kürtçe hem Farsça şiir yazdığı, Caf ileri gelenlerinden Osman Paşa tarafından Kâtib-i Fârisî adıyla anıldığı ve onun çocuklarını yetiştirmekle görevlendirildiği anlatılır. Babası Silêman Bey de şiirle uğraşmış ve aynı çevrede çalışmıştır. Osman Paşa’nın eşi Adile Hanım ile bu ailenin kâtiplik ilişkisi de TDV maddesinde yer almaktadır.\n\nKarim’in araştırmasında babasının üç erkek çocuğunun Ali, Muhammed ve Ebdulla; kızının ise Şemse Hanım olduğu belirtilir. Ali ve Şemse genç yaşta öldüler. Küçük Ebdulla, Helebce’de ilkokulda Türkçe öğrendi; Paşa Camii’ndeki dersler ve babası vasıtasıyla dinî öğrenim gördü. Kur’an’ı ezberlediği aktarılır. Refîq Hilmî’nin hatırladığına göre on iki, on üç yaşlarına geldiğinde Kürtçe ve Farsça şiir okuyabiliyor, bunları örnek alarak ilk klasik şiirlerini kaleme alıyordu."
+      },
+      {
+        "title": "Çocukluk kayıpları, Kerkûk ve yarım kalan okul",
+        "content": "Birinci Dünya Savaşı’nın ardından İngilizlerin Helebce’yi işgali üzerine aile 1919’da evini terk etmek zorunda kaldı. Karim’in tezinde Hewraman’daki Biyare tarafına gittikleri ve yıl içinde yeniden Helebce’ye döndükleri belirtilir. Bu sarsıntının ardından babası Silêman Bey’i kaybetti. Ağabeyi Muhammed ailesinin sorumluluğunu üstlendi; Ebdulla’yı o yılın sonlarında Kerkûk’ta Medrese-i İlmiyye’ye gönderdi. Ağabeyi 1921’de öldürülünce Ebdulla öğrenimini sürdüremedi, 1922’de Helebce’ye annesinin yanına döndü. Öldürülme olayına ilişkin ayrıntılar araştırmalarda sınırlıdır. Bu nedenle sebebi hakkında tahmin yürütmek doğru olmaz.\n\nBundan sonraki üç yıl aile için maddi zorluklar içinde geçti. Karim’in çalışması, 1925’te dostlarının desteği sayesinde Helebce’de öğretmenlik görevine başlayabildiğini belirtir. 1937’ye kadar Helebce ve çevresinde ilkokul öğretmenliği yaptı. Çalışma koşullarının ve ücretlerin yetersizliğinden duyduğu rahatsızlık, onu daha sonra başka bir iş aramaya yöneltti. Öğrenimi yarım kalmış olsa da şiire ilgisi sürüyordu. Kendi çalışmasıyla İngilizce, Farsça ve Arapçasını ilerletti, Türkçe edebiyatın yanı sıra Batı edebiyatını okumaya yöneldi. Kürtlerin kendi dilinde eğitim ve kültür alanının henüz dar olduğu yıllarda, bu bağımsız okuma birikimi yeni Kürt şiirine taşınacaktı."
+      },
+      {
+        "title": "İlk şiiri ve Goran adının doğuşu",
+        "content": "TDV biyografisine göre yayımlanan ilk şiiri 1921’de Pêşkevtin’in 61. sayısında yer aldı. 1926-1938 arasında şiirlerini Silêmanî’deki Jîyan gazetesinde yayımladı. Refiq Hilmî, 1930 yazında Reşîd Necîb’in Jîyan’da onun bazı şiirlerini yayımladığını ve Goran adını kendisine onun vermiş olabileceğini aktarır. Bu mahlasın Pîremêrd’den geldiğini söyleyenler de vardır. Bir başka yorum, Caf ve Goran aşiretleri arasındaki düşmanlık yüzünden iki topluluğun barışmasını isteyen şairin bu adı bizzat seçtiğidir. Bu yorum Huseyn Alişanov'a aittir. Aşiret aidiyetinin toplumu böldüğü bir ortamı eleştiren bu anlamlı yorum kaynaklarda kesin olarak doğrulanmış bir mahlas hikâyesi değildir.\n\nİlk şiirleri arasında klasik biçimlere bağlı örneklerin bulunmasına rağmen şair, zamanla dil ve vezin konusundaki tercihlerinin değişmesini saklamadı. Beheşt û Yadgar’ın önsözünde erken dönem şiirlerini sonraki dil anlayışına göre baştan yazabilirdi ama böyle bir müdahalenin Kürt edebî dilinin geçirdiği merhaleleri inceleyen araştırmacılar için olumsuz olacağını düşündüğünü açıklar (Karim, s. 99-100). Bu ifade, şiirinin dönüşümüne kendi tanıklığını içerir."
+      },
+      {
+        "title": "Hewraman’dan Filistin'e: öğretmenlik, memuriyet ve radyo",
+        "content": "1937’de öğretmenlikten ayrılan Goran, Silêmanî’de inşaat idaresinde işe girdi. İkinci Dünya Savaşı sırasında, 1942 Eylül’ünde bir grup arkadaşıyla birlikte Yafa’ya gitti. Filistin'de İngiltere tarafından Nazi propagandasına karşı kurulan Near East Radio Broadcasting'in Kürtçe biriminin başına getirildi. Kürtçe sesin radyodan duyulması, o dönemde Kürt dili açısından yeni bir iletişim imkânıydı. Ahmet Özel, şairin Kürt vatanseverliğine ilişkin yayınları nedeniyle görevinden ayrılmak zorunda bırakıldığını belirtir; Karim bu görevin Mart 1945 sonunda bittiğini tespit eder. Goran Irak’a döndü, bir süre Hewlêr’de muhasebeci olarak çalıştı; Özel’e göre 1950’ye kadar burada ikamet mecburiyeti vardı.\n\nBu yıllar edebî yöneliminde de değişime sahne oldu. Kürdistan’ın manzaralarını ve bireysel duyguları işleyen şiirlerine çalışma hayatı, yoksulluk, siyasi baskı ve toplumun geleceği gibi konular eklendi. İkinci Dünya Savaşı sonrası Irak monarşisinin baskısı altında Kürt toplumundaki eşitsizlikleri ve demokrasi taleplerini dile getiren Goran, Irak Komünist Partisi’ne katıldı. Bu üyelik, Kürt dili ve edebiyatına ilişkin vatansever yaklaşımını ortadan kaldırmadı. Kürtçeyi kendi edebiyatının merkezi olarak görmeyi sürdürürken daha geniş bir eşitlik ve adalet fikrini savunuyordu."
+      },
+      {
+        "title": "1951: şiir yüzünden cezaevi",
+        "content": "Karim, şairin ilk hapis cezasının 1951’de Kuzey Kore’yi konu alan Lawkî Sur bo Koreay Aza adlı şiirinin yayımlanmasının ardından geldiğini yazar. 1952’de tahliye olunca Pîremêrd’in ölümünün ardından Silêmanî’de yayınını sürdüren Jîn gazetesinin yönetimini üstlendi. Gazetenin edebî ve kültürel içeriği yanında emekçilerin meseleleri, savaş karşıtı düşünceler ve emperyalizm eleştirileri öne çıkmaya başladı. 1954’te önceki yayın çevresi gazetenin yönetimini yeniden alırken Goran görevinden ayrıldı. Bu ayrılık hem döneminin Kürt aydınlarının ortak meseleler yanında toplumsal ve siyasi tercihler bakımından farklılaşmasını hem de basındaki fikir ayrılıklarını gösterir.\n\n17 Kasım 1954’te bir yıl hapis ve bir yıl sürgün cezasına mahkûm edildiğini Karim belirtir. Silêmanî, Kerkûk, Kut, Bakuba ve Nuqret Selman cezaevlerinde bulunduğu; sürgün dönemini İran sınırındaki Bedre’de geçirdiği kaydedilir. 22 Eylül 1956’da serbest kaldı. Doğduğu bölgeye dönüp iş bulamayınca Bağdat’a gitti ve bir inşaat işletmesinde çalışmaya başladı. Fakat yeniden siyasi suçlamalarla Kerkûk’taki askerî mahkemeye çıkarıldı. Karim’e göre üç yıl hapis veya bin dinar para cezası arasında seçim yapılmasını gerektiren hükümde para cezasını karşılayamadı. Karim, bu son mahkûmiyetin tam gerekçesini tespit edemediğini belirtir. Özel, 1956’daki Süveyş Savaşı sırasında Mısır’a yardım gösterilerini de bu dönemin siyasi faaliyetleri arasında sayar."
+      },
+      {
+        "title": "14 Temmuz 1958 ve yeniden özgürlük",
+        "content": "Goran 14 Temmuz 1958’de Irak monarşisinin yıkılışına kadar hapiste kaldı. Cumhuriyetin ilanıyla siyasi mahkûmlar serbest bırakılınca dışarı çıktı. Irak barış heyetinde görev alarak Sovyetler Birliği’ne seyahat etti. Ahmet Özel, Bakü, Çin ve Kore’nin ardından Moskova’ya uğradığını aktarır. 1959 başında Silêmanî’de Şafaq (sonraki adı Beyan) dergisinin yazı işleri müdürlüğünü üstlendi. Karim’in çalışmasına göre 1960 ortasında Şeqlewa’da düzenlenen ikinci Kürdistan Öğretmenleri Konferansı’na katılmak için görevinden ayrıldığı günler nedeniyle işten çıkarıldı. Ardından Bağdat Üniversitesi Edebiyat Fakültesi’nin Kürtçe bölümünde ders vermeye başladı, aynı dönemde Azadî gazetesinin yayın kuruluna katıldı. Kürtçenin üniversite seviyesinde öğretilmesine katkıda bulunduğu bu son yıllar, onun çocuğunu okutmak isteyen bir ailede başlayıp yarım kalan eğitimden geldiği nokta açısından ayrıca dikkat çekicidir."
+      },
+      {
+        "title": "Kürt şiirini değiştiren biçim ve dil arayışı",
+        "content": "Goran’dan önce Kürt edebiyatında heceyle yazmayı deneyen veya dilde yabancı kelimeleri azaltmak isteyen şairler vardı. Amr Taher Ahmed’in 2026’da Cambridge University Press tarafından yayımlanan incelemesi, Goran’ın bu arayışın ilk ve tek temsilcisi olmadığını; ama ilk dönemlerinden itibaren modernizmi açıkça savunması, şiir biçimlerinin çeşitlenmesine, serbest şiirin yaygınlaşmasına ve Kürt şiirinin uluslararası edebiyatla ilişki kurmasına yaptığı katkılarla benzersiz bir yer edindiğini vurgular. Kendi dil ve ölçü tercihlerini Kürt yurtseverliğiyle ilişkilendiren Goran, klasik aruz ölçüsünün yerine hece ritimlerini koydu. Kafiye düzenini değiştirdi, serbest şiirler ve mensur şiir biçiminde eserler yazdı. 1950’de yayımlanan Awatî Dûrî, aruzun tamamen bırakıldığı örnekler arasında gösterilir.\n\nGoran’ın yeniliği Kürt klasiklerini ve halk şiirini birlikte okuyabilmesinde yatıyordu. Şiirinin kaynağı yalnızca dışarıdan alınan biçimler değildi. Kürdistan’ın dağlarında, Hewraman’ın halk ezgilerinde, yüzyıllardır konuşulan dilde var olan ritimler de ona malzeme sağladı. Yazdıklarında ağırlıklı olarak Soranîyi kullanırken Kurmancî ve Soranîyi birbirine yaklaştıracak ortak bir edebiyat dili fikri üzerinde çalıştı. Bu yaklaşım Kürtçenin farklı yazı gelenekleriyle yeni anlatım dünyaları kurabileceğini gösteriyordu."
+      },
+      {
+        "title": "Hewraman tabiatından toplumsal şiire",
+        "content": "Hewraman Goran’ın şiir coğrafyasının merkezindedir. Geşt le Hewraman bu manzaraların uzun ve zengin bir tasviridir. Geşt le Qeredax, Payîz ve benzeri eserlerinde de mevsimlerin ve coğrafyanın değişimi insanın ruh hâliyle birleşir. Tabiatın tasviri şiirde salt dekor olmaktan çıkar; insanın kendisiyle, yaşadığı yerle ve toplumla ilişkisini anlatır. Goran’ın erken dönemindeki romantik şiirler zamanla toplumsal gerçekliğe daha çok yer verdi. Savaş sonrasında özellikle Kürt toplumunda kadınların yaşadığı haksızlıklar, emek, yoksulluk ve özgürlük gibi meseleler onun temel konuları arasında yer aldı.\n\nGułî Xwênawî (Kanlı Gül, 1950), bir aşk hikâyesinin adaletsiz toplumsal şartlar altında felakete dönüşmesini şiir diliyle anlatır. Kürtçe özgün metin, Beheşt û Yadgar’da yer alır. Kadının güzelliğini ve varlığını öne çıkaran şiirlerinin yanı sıra namus cinayeti gibi uygulamaları eleştirdiği eserler kaleme aldı. Petrol işçilerinin çalışma koşulları, köyden kente gelen insanların yaşadığı güçlükler ve halklar arasındaki dayanışma da şiirinde görünür. Dinî öğeler taşıyan Sabah Ezanı, Cami ve Köy Mollası Misafir Odasında gibi eserleri ise Kürt halkının günlük yaşamındaki dinî kültürün edebiyattan dışlanmadığını gösterir."
+      },
+      {
+        "title": "Kitapları ve çeviri emeği",
+        "content": "Beheşt û Yadgar (Cennet ve Hatıra, Bağdat, 1950), Goran’ın romantik şiirleri ile değişen üslubunun izlerini birlikte taşır. VejinBooks metin dizininde Awatî Dûrî, Gułî Xwênawî, Jin (Kadın) ve diğer şiirler okunabilir. Firmêsk û Huner (Gözyaşı ve Sanat) için Iranica ve TDV 1950 tarihini verir; VejinBooks’ta 1968 tarihli metin yer alır. Dolayısıyla dijital edisyonun tarihiyle ilk yayın kaydını aynı saymamak gerekir. Bu ikinci derlemede Geşt le Hewraman ve Geşt le Qeredax gibi şiirleri de bulmak mümkündür. İngiliz ve Fransız edebiyatından çevirdiği kısa hikâyeleri 1953’te Bağdat’ta Helbizarde (Seçmeler) adıyla yayımladı. Ayrıca Farsça ve Türkçe gibi başka dillerden şiirler çevirdi.\n\nŞairin ölümünden sonra Siruşt û Derûn (1968), Lawik û Peyam (1969) ve Muhammed Mela Abdülkerim’in hazırladığı Dîwana Goran (Bağdat 1980) basıldı. Firmêsk û Huner’de yer alan şiirlerinden yirmisi B. Amin, Farhad Shakely ve L. Bäckström tarafından İsveççeye çevrilerek Tårar och konst (Stockholm, 1986) adıyla yayımlandı. İzzeddin Mustafa Resul’un hazırladığı Arapça toplu şiirler Bağdat’ta 1991 ve 2014 yıllarında yayımlandı. Goran’ın şiirinin yeni dillere taşınması, kendisinin başka edebiyatlardan Kürtçeye yaptığı çeviri emeğinin ters yönlü devamı sayılabilir."
+      },
+      {
+        "title": "Son hastalığı, ölüm ve edebiyattaki yeri",
+        "content": "1962 yazında mide kanseri nedeniyle tedavi olmak için bir kez daha Sovyetler Birliği’ne gitti. Karim, yaklaşık üç ay boyunca orada kaldığını ve sonra Irak’a döndüğünü belirtir. Aynı çalışmanın s. 262-264’te aktardığı şahsi ifadelerine göre, Kürdistan tarihi üzerine yazdığı şiirlerin dönemin yönetimi rahatsız etmesin diye değiştirilmesi ve tedavisinin tamamlanmaması Goran’da komünizmle ilgili hayal kırıklığı oluşturdu. Bu tanıklığı, ideolojik geçmişinin bütünüyle reddi veya doğrulanmış bir parti istifası gibi yorumlamak için yeterli kaynak yoktur.\n\n18 Kasım 1962’de Silêmanî’de hayatını kaybetti ve Seywan mezarlığına defnedildi. Ölüm tarihi Iranica, TDV ve Glasgow çalışmasında aynıdır; Baba Merduh’un verdiği 21 Aralık tarihi azınlıkta kalan bir kayıttır. Eşi ve çocukları gibi aile hayatının başka ayrıntıları ulaşılabilen akademik kaynaklarda aynı açıklıkla belirtilmediğinden isim vermek doğru olmaz. Onun Kürt edebiyatındaki yeri yalnızca yeni şiir biçimlerini denemiş olmasından gelmez. Bir Kürt öğretmeni olarak başladığı hayatını şiir, gazete, radyo, çeviri ve üniversite dersleri arasında sürdürmesi; edebiyatta hem Hewraman’ın sesini hem cezaevlerinden ve emek dünyasından gelen gerçekliği duyurması Goran’ın mirasını oluşturur."
+      }
+    ],
+    "sources": [
+      "Keith Hitchins, Encyclopaedia Iranica, Gorān, ʿAbd-Allāh Solaymān (biyografi, şiirler ve kaynakça) | https://www.iranicaonline.org/articles/goran-2/",
+      "Ahmet Özel, TDV, Goran, Abdullah (aile, okul, basın, tutukluluk, eserler) | https://islamansiklopedisi.org.tr/goran-abdullah",
+      "Dahir Latif Karim, Glasgow Üniversitesi doktora tezi, 1985 (özellikle s. 96-100, 114-116, 262-264) | https://theses.gla.ac.uk/3061/01/1985karimphd.pdf",
+      "Amr Taher Ahmed, Reassessing Abdulla Goran’s Contribution to Kurdish Poetic Modernity, Cambridge University Press, 2026, s. 84-102 | https://doi.org/10.1017/9781009753258.008",
+      "Christine Allison, Kurdish in Iraq, British Institute for the Study of Iraq (şiir dilinin değişimi) | https://www.bisi.ac.uk/wp-content/uploads/languages_of_iraq.pdf#page=161",
+      "VejinBooks, Beheşt û Yadgar (Kürtçe metin ve içerik dizini) | https://books.vejin.net/en/book/13",
+      "VejinBooks, Firmêsk û Huner (Kürtçe metin ve içerik dizini) | https://books.vejin.net/nk/book/79",
+      "Kurdish Academy of Language, Abdulla Goran ve Farhad Shakely çeviri örnekleri | https://kurdishacademy.org/?page_id=866"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-fayeq-bekes",
+    "name": "Fayeq Bêkes",
+    "slug": "fayeq-bekes",
+    "birth": "1905, Sîtek (Silêmanî)",
+    "death": "18 Aralık 1948, Helebce",
+    "category": "Şair",
+    "tags": [
+      "Soranî",
+      "Kürt şiiri",
+      "Silêmanî"
+    ],
+    "aliases": [
+      "Fayiq Bêkes",
+      "Faik Bekes",
+      "Faeq Bekas",
+      "Faîq Ebdulla",
+      "فایەق بێکەس"
+    ],
+    "shortBio": "Güney Kürdistan'ın millî şiir geleneğini yirminci yüzyıla taşıyan Fayeq Bêkes, öğretmenlik, yoksulluk, hapis ve sürgünle geçen yaşamına rağmen Soranî şiirinin en etkili seslerinden biri oldu. Şêrko Bêkes'in babasıdır.",
+    "biography": [
+      {
+        "title": "Doğumu ve Silêmanî çevresindeki ailesi",
+        "content": "Fayeq Bêkes, 1905 yılında Silêmanî'nin kuzeydoğusundaki Sîtek köyünde doğdu. Dönemin Şarbajêr kazasının merkezi olan bu yerleşim, kentin yaklaşık yirmi kilometre uzağındadır. Kürt edebiyat tarihçisi Elaedîn Secadî, şairin asıl adını Fayeq, babasını ise Kake Heme'nin oğlu Ebdulla Beg olarak kaydeder. Ailesinin kökleri Qelaçûlan'a uzanıyordu. Ebdulla Beg'in Osmanlı ordusundaki görevi sebebiyle aile, çocukların erken yaşlarından itibaren yer değiştirmek zorunda kalmıştı. Annesi Silêmanî'nin tanınmış ailelerinden geliyordu. Şairin ilk iki yılı köyde geçti; ardından Silêmanî'ye yerleştiler. Secadî'nin ölümünden kısa süre sonra hazırladığı edebiyat tarihindeki bilgilere göre Fayeq üç yaşında geçirdiği çiçek hastalığı yüzünden görme yetisinin önemli bir kısmını yitirdi. Bir gözünü bütünüyle, diğerinin görme gücünün bir bölümünü kaybettiği aktarılır. Bu durum yetişkinlikte de devam etti. Onun çocukken uğradığı ilk kayıp böyleydi; çok geçmeden aile hayatını da altüst edecek bir dizi ölüm ve ayrılık yaşandı."
+      },
+      {
+        "title": "Bağdat'ta geçen çocukluk ve savaşın getirdiği yoksulluk",
+        "content": "Babasının 1911'de Xaneqîn'e, oradan da Bağdat'a gönderilmesi aileyi Güney Kürdistan'daki evinden uzaklaştırdı. Bir süre sonra Ebdulla Beg bugünkü Türkiye topraklarına gitti; Fayeq onunla yeniden görüşemedi. Ağabeyi Heme Seîd Dicle'de boğuldu; annesini de kısa bir süre içinde kaybetti. Bağdat'taki dayısının ölümüyle küçük kardeşi Tahir'le birlikte kimsesiz kaldılar. Birinci Dünya Savaşı'nın patlak vermesi, Bağdat ile Silêmanî arasındaki ulaşımı ve ailelerin birbirinden haber almasını güçleştirmişti. Secadî'nin anlatısında Silêmanî'deki amcası Hacî Emîn, Bağdat'ta yaşayan Hacî Elî Ağa aracılığıyla çocuklara sahip çıkılmasını sağladı. Bir Kürt subayının eşi olan Hebexan, kardeşlerin bakımını üstlendi ve eğitimleriyle ilgilendi. 1918'de onları Silêmanî'ye, amcalarının yanına getirdi. Bu dönemin ayrıntılarının büyük kısmı, şairin çağdaşı Secadî'nin Mêjûy Edebî Kurdî'sinden gelmektedir; aile arşivindeki bağımsız belgeler henüz görülmediği için anlatı bu kaynakla ilişkilendirilmelidir. Bêkes mahlasının taşıdığı kimsesizlik anlamını kavramada ise yaşadığı bu çocukluğun yeri kuşkusuz büyüktür."
+      },
+      {
+        "title": "Okul yılları ve alın teriyle geçim",
+        "content": "Silêmanî'ye dönüşüyle yeniden eğitim görme imkânı buldu. Üçüncü sınıftan başladığı okulda başarılı bir öğrenci olduğu, sıklıkla ilk sıralarda yer aldığı belirtilir. 1923'te Kerkûk'taki İlmiye okuluna gitme teşebbüsü sonuçsuz kaldı. 1924-1925 öğretim yılında Bağdat'ta Dârü'l-Ulûm'da bulundu. Maddi güçlükler eğitimini yarıda kesmesine yol açtı; 1926-1927'de yeniden Silêmanî'ye geldi ve kentte açılmış ortaokul sınıfında öğrenimine devam etti. O yıllarda kendisine düzenli bir gelir sağlayacak ailesi ya da mesleği yoktu. Secadî, bir ara küçük bir tütün dükkânı açtığını, dükkân geçimini sağlayamayınca sigara ve kibrit satmak üzere sokakları dolaştığını anlatır. Daha sonra yol çalışmalarıyla ilgili işlerde çalıştığı belirtilir. Gündelik kazanç peşinde koşarken kitaplarla bağını koparmadı. Arapçayı iyi biliyor, Farsçaya da aşinaydı; Arap şiirini yakından tanıması, kendi şiirlerinin dil ve ölçüsünü anlamak açısından önem taşır. Bu eğitim yolculuğu, Bağdat'ta veya Kerkûk'ta tamamlanmış bir yükseköğrenim diploması aldığı şeklinde yorumlanmamalıdır."
+      },
+      {
+        "title": "Bir şairin adını bulması",
+        "content": "Soranîde Bêkes, kimsesiz anlamına gelir. Secadî, Fayeq'in bu adı yalnız kendi ailesindeki kayıplar için değil, ait olduğu halkın durumunu düşündüğü için benimsediğini anlatır. Bugün onun soyadı gibi kullanılan Bêkes, aslında edebî mahlas olarak seçilmişti. Şairin büyüdüğü yıllarda Osmanlı İmparatorluğu'nun dağılması, savaş sonrası düzen ve Irak devletinin kuruluşu Kürdistan'ın güneyinde büyük bir siyasal değişime yol açtı. Çocukluğunda tanıdığı kentlerin artık farklı idari ve siyasi ilişkiler içindeki yerini görüyordu. Bu nedenle şiirlerindeki vatan özlemi soyut bir söylemden ibaret değildi; kişisel tecrübeleri ile Kürtlerin siyasal koşulları birbirine temas ediyordu. Mahlasın anlamı, daha sonra oğlu Şêrko'nun adında da yaşayacaktı."
+      },
+      {
+        "title": "1929-1930: Babasının izini sürmek ve Silêmanî'ye dönüş",
+        "content": "1929'da babasının Mereş'te hayatını kaybettiğini öğrendiği kaydedilir. Ertesi yıl babasından kalmış olabilecek mirastan pay alabilmek umuduyla yola çıktı. Secadî'nin çizdiği güzergâh Bağdat, Heleb ve Türkiye üzerinden ilerliyordu; girişim sonuçsuz kaldı ve ağustosta Silêmanî'ye döndü. Yıllardır görmediği babasını bulamamış, bir gelir kaynağı da edinememişti. Tam bu sırada doğduğu bölgenin siyasi geleceğine ilişkin tartışmalar daha sert bir biçim almaktaydı. Irak'ta İngiltere ile yapılan 1930 Antlaşması ve yaklaşan siyasal değişimler bağlamında Kürtlerin hakları konusunda kitlesel itirazlar yükseldi. Bêkes'in bundan sonraki yaşamında öğretmenlik ve şiir kadar siyasi baskılar da belirleyici olacaktı."
+      },
+      {
+        "title": "6 Eylül 1930: Berderkî Serayê olayları",
+        "content": "Silêmanî'deki protestolar 6 Eylül 1930'da kentin hükümet binaları önünde yoğunlaştı. Kürt siyasi çevreleri, Britanya ile Irak arasındaki yeni antlaşmada Kürtlerin haklarını güvenceye alan açık hükümlerin bulunmamasına ve seçimlerin dayatılmasına itiraz ediyordu. Büyük Kürt kentlerinden gelen başvurular ve protestolar, yalnız seçimlere ilişkin bir tartışma değil, Kürdistan'ın yönetimi meselesini de gündeme taşıdı. Jordi Tejel'in Britanya mandası döneminde Silêmanî'deki kent hareketlerini araştıran çalışması, 1930 olaylarının Kürt şiirine etkisini değerlendirirken Pîremêrd, Fayeq Bêkes ve Şêx Selam Ezabanî'yi özellikle anar. Şêrko, babasının protestolara katıldığını, yaralandığını, yakalandığını ve sürgüne gönderildiğini anlatır. Secadî de tutuklanıp serbest kaldığını, daha sonra öğretmenlik yaparak geçimini sağlamaya çalıştığını kaydeder. Hapis süresini bazı biyografiler üç yıl olarak belirtir; ancak gözaltı, cezaevi ve sürgün aşamalarını gün gün doğrulayan bir karar metni görülmediğinden kesin bir süre vermek güçtür. Kürtlerin siyasi taleplerini dile getiren bu genç şair, yaşadığı olayları edebiyata taşımıştı."
+      },
+      {
+        "title": "Öğretmenlik, mezralar ve sürgün yılları",
+        "content": "Serbest kaldıktan sonra Silêmanî'de özel dersler verdi ve okul açtı. 1933'te eğitim bakanlığına bağlı öğretmen olarak atanarak Bazyan bölgesindeki Murtike köyünde çalışmaya başladı. Daha sonra Tewêle'de de görev yaptığı aktarılır. 1935 yazında Bağdat'ta bir öğretmenlik kursuna katıldı; aynı grupta modern Kürt şairi Goran da bulunuyordu. Secadî, 1937'de Hille'ye gönderildiğini ve 1938'de Amare'ye atanmayı kabul etmeyerek görevinden ayrıldığını yazar. Tekrar Silêmanî'de kendi okulunu işletti; 1941'de yeniden devlet okullarında görev aldı. Son yılları Qeredax, Silêmanî, Surdaş ve Helebce'de geçti. Oğlu Şêrko da babasının öğretmenlik yaptığı bu son üç bölgedeki ev değişikliklerini ve çocukluk hatıralarını bizzat anlatmıştır. Kürtçe eğitim haklarının sürekli tartışıldığı bir dönemde, küçücük yerleşimlerde çalışan bir şairin insanlara okuma ve yazma öğretmesi, eserlerine de yansıyan bir deneyimdir. Onun öğretmenliğini yalnızca geçim aracı olarak görmek eksik kalır; eğitim şiirlerinde ortak bir toplum bilinci geliştirmek amacı açıkça görülür."
+      },
+      {
+        "title": "Şiirlerinde vatan, emek ve insan",
+        "content": "Bêkes'in şiirleri Soranîde yazılmıştır. Dîwan'ının içindekiler bölümünde Ey weten, Yadî nîştimanî Kurdistan, Wefdî Kurdistan, Ey kurd besyetî, Amojgarî bo millet ve Fikirî serkewtin gibi başlıklar bir araya gelir. Bu başlıkların kendisi bile şairin yurda, eğitim ve ilerlemeye, Kürtler arasındaki dayanışmaya ne kadar yoğun biçimde eğildiğini gösterir. Vatanı yalnız tepeler, vadiler ve doğal güzelliklerle anmaz; insanın ülkesinin kaderine karşı sorumluluğunu da hatırlatır. Şiirde yurtseverliğin yükselişi Bêkes'le başlamamıştı. Hacî Qadirê Koyî'nin on dokuzuncu yüzyılda geliştirdiği millî uyanış düşüncesi, sonraki kuşakların sesinde yeni biçimlere kavuştu. Bu bağlamda Bêkes'in şiirleri, daha sonraki modernist kuşağın edebiyatına geçişte de önemlidir. Fayeq şiirlerinde yoksulluktan ve kişinin yalnızlığından bahsederken toplumsal yaşamdaki sorunları da sorguluyordu. Kürt okuyucu kendi dilinde hem kişisel duygularını hem de ortak yurdunun meselelerini okuyabiliyordu."
+      },
+      {
+        "title": "Ey Mang ve romantik şiir",
+        "content": "Bêkes'i yalnız siyasi şiirleriyle tanımak, onun edebiyatını tek bir konuya sıkıştırır. Ey Mang adlı şiiri, şairin gökyüzündeki ayı kendi acı ve sevincini anlatabildiği bir muhatap olarak kullandığı eserlerinden biridir. Kerkûk Üniversitesi'nin 2017 tarihli beşerî bilimler dergisinde Najat Ismael Sayakhan ile Kwestan Jamal Salam, bu eseri İngiliz şair Philip Sidney'in ayı konu alan şiiriyle karşılaştırmıştır. Araştırmacılar her iki eserin doğa, aşk, acı ve insanın yalnızlığıyla kurduğu bağlantıyı çözümlemektedir. Fayeq'in şiirinde aşkın kırgınlığı ile kendine bir sığınak arayan insanın duygu dünyası birbirini tamamlar. Başka bir deyişle, onun dizelerinde kürdî bir hayatın bütün renkleri vardır; siyasi talepler bunlardan yalnızca biridir. Çağdaşı Goran'la aynı yıllarda şiir yazmış olsa da ikisinin edebî yönelişlerinin bütünüyle aynı olduğu ileri sürülemez."
+      },
+      {
+        "title": "Evlilikleri ve çocukları",
+        "content": "Kurdipedia'daki Kürtçeden çevrilen aile biyografisi, 1935'te yaptığı ilk evlilikten bir kızı olduğunu ve eşinin ertesi yıl hastalık nedeniyle hayatını kaybettiğini belirtir. İkinci evliliğinden de iki kız ve bir oğlu dünyaya geldiği kaydedilir. Oğlu Şêrko 2 Mayıs 1940'ta Silêmanî'de doğdu. Şêrko'nun kendi ifadelerine göre babasının öğretmenliği sebebiyle aile uzun yıllar tek bir şehirde kalamadı, çocukluğu farklı Kürt kasabalarında geçti. Babasıyla geçirdiği kısa yıllar ona doğrudan uzun bir şiir eğitimi vermeye yetmemişti. Fakat onu tanıyan çevrenin ve evdeki Kürtçe hikâyelerin sonraki edebiyat hayatında kuvvetli etkileri oldu. Fayeq'in eşlerinin ve kızlarının isimlerini, doğrulanmış aile belgeleri olmadan tamamlamaya çalışmak doğru değildir."
+      },
+      {
+        "title": "Ölümü, mezarı ve sonraki baskılar",
+        "content": "Secadî'nin verdiği tarihe göre Fayeq Bêkes 18 Aralık 1948'de, Helebce'de kırk üç yaşında yaşamını yitirdi. Bedeni Silêmanî'ye getirilip Girdî Seywan mezarlığında toprağa verildi. 2017 tarihli akademik karşılaştırma da aynı ölüm tarihini ve yeri verir. Bazı ikincil kaynaklar 11 Aralık tarihini zikreder, Şêrko'nun Türkçeye çevrilmiş son söyleşisinin bir bölümünde ise 1941 yazılıdır; söyleşinin ilk kısmında açıkça 1948 denilmektedir. 18 Aralık kaydı daha erken biyografik kaynakla desteklendiği için esas alınmıştır. Şairin eserleri ölümünden sonra yeniden toplanarak kitaplaşmıştır. Muhammed Mele Kerîm'in hazırladığı Bêkes'in divanının 1981 Bağdat baskısı kaydedilir. Paris Kürt Kütüphanesi 1986 Bağdat, Hîsam yayınevi, 240 sayfalık üçüncü baskıyı da kataloglar. Bane'de 2020'de çıkan ve aynı araştırmacının hazırladığı baskı (ISBN 978-622-6832-02-1), VejinBooks'ta okunabilen elektronik metne temel olmuştur. Bu baskılar sonraki kuşakların şairi doğrudan kendi dilinden okumasını mümkün kılar."
+      }
+    ],
+    "sources": [
+      "Elaedîn Secadî, Mêjûy Edebî Kurdî, Bêkes bölümü | https://books.vejin.net/nk/text/29597",
+      "Kurdipedia, Fayaq Bekas (Kürtçeden Rozh Hazhar çevirisi) | https://www.kurdipedia.org/default.aspx?q=20220730232543425605",
+      "Şêrko Bêkes'in babası ve çocukluğuna ilişkin kendi anlatısı, Rûdaw | https://www.rudaw.net/turkish/categories/interview/961735",
+      "Jordi Tejel, Urban Mobilization in Iraqi Kurdistan during the British Mandate: Sulaimaniya 1918–30 | https://doi.org/10.1080/00263200802120608",
+      "British Colonialism and the Kurds in Iraq: 1926–1930 | https://www.archive.globalpolicy.org/component/content/article/169-history/36382.html",
+      "Najat Ismael Sayakhan ve Kwestan Jamal Salam, Faeq Bekas ve Philip Sidney'in şiirinde ay imgesi (2017) | https://iasj.rdd.edu.iq/journals/uploads/2024/12/18/ce987afeaf3c7512022bb7f8697acee7.pdf",
+      "Hawar Dergisinin Yazarları, s. 128-129 | https://www.kurdipedia.org/files/books/2022/430306.PDF?ver=133059178805668691#page=140",
+      "Dîwanî Fayiq Bêkes, Muhammed Mele Kerîm edisyonu, Bane 2020 | https://books.vejin.net/en/book/266",
+      "Paris Kürt Kütüphanesi, 1986 üçüncü baskı katalog listesi | https://pmb.institutkurde.org/opac_css/index.php?dcote=&id=83&lcote=0&location=46&lvl=section_see&main=&nbr_lignes=2340&nc=0&page=35&plettreaut=&ssub=0"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
+    "importFormatVersion": 2,
+    "legacyBiographyHash": ""
+  },
+  {
+    "id": "archive-serko-bekes",
+    "name": "Şêrko Bêkes",
+    "slug": "serko-bekes",
+    "birth": "2 Mayıs 1940, Silêmanî",
+    "death": "4 Ağustos 2013, Stockholm",
+    "category": "Şair",
+    "tags": [
+      "Soranî",
+      "Modern Kürt şiiri",
+      "Sürgün"
+    ],
+    "aliases": [
+      "Sherko Bekas",
+      "Şêrko Bêkas",
+      "Sherko Bekes",
+      "Şerko Bekes",
+      "شێرکۆ بێکەس"
+    ],
+    "shortBio": "Modern Kürt şiirinin büyük isimlerinden Şêrko Bêkes, Soranî şiirini yeni biçimlerle zenginleştirdi. Kürdistan'ın mücadele, sürgün, doğa ve insan hikâyelerini eserlerine taşıdı; Güney Kürdistan'ın ilk bölgesel hükümetinde Kültür Bakanlığı yaptı.",
+    "biography": [
+      {
+        "title": "Fayeq Bêkes'in evinde doğan çocuk",
+        "content": "Şêrko Bêkes 2 Mayıs 1940'ta Güney Kürdistan'ın Silêmanî kentinde dünyaya geldi. Babası Fayeq Bêkes (1905-1948), Soranî şiirinin millî kimlik ve özgürlük duygusuyla anılan şairlerinden biriydi. Öğretmen olan Fayeq'in görev yerleri değiştikçe aile de taşınıyordu. Şêrko kendi hayatını anlattığı son söyleşisinde Qeredax, Surdaş ve Helebce'deki evlerini hatırlar. Silêmanî'de doğmuş olmasına rağmen ilk çocukluk yılları bu yerleşimler arasında geçti. Babasının hayatı siyasi baskılar, tutuklamalar ve geçim kaygılarıyla iç içeydi. Henüz çocuk yaştayken, 1948'de Helebce'de babasını kaybetti. Sonraki yıllarda Şêrko, babasının kendisine uzun uzun şiir okumaya veya hayat tecrübelerini anlatmaya vakit bulamadan öldüğünü söyler. Fayeq'in şiirleri ve kişiliği, onu tanıyan insanların hafızası yoluyla Şêrko'nun yaşamında yer almaya devam etti. Doğum ve ölüm tarihleri esas alındığında Şêrko sekiz yaşındaydı; kimi söyleşilerde yedi yaşında olduğunu belirtmiştir. Bu küçük fark nedeniyle babasını kaç yaşında kaybettiğini kesin bir anı ayrıntısı olarak değerlendirmektense 1948 tarihi üzerinde durmak gerekir."
+      },
+      {
+        "title": "Annesinin sesi, yoksulluk ve eğitim",
+        "content": "Fayeq'in ölümünden sonra ailenin yükü Şêrko'nun annesinin omuzlarına kaldı. Çocuklarına bakmak zorunda kalan annenin sözlü anlatıları, oğlunun Kürtçeyle kurduğu ilişkinin temel taşlarından biri oldu. Şêrko, babasının kendisine şair olma cesareti verdiğini, annesinin Kürtçe masallarıyla dilini daha çok sevdiğini anlatmıştır. Bu hatıra yıllar sonra şiirine de işledi. Paris Kürt Enstitüsü 2013'teki ölümünün ardından yayımladığı bültende La nuit des contes adıyla Fransızca bir şiirine yer verir. Şiirin dünyasında anlatıcı, annesinin karşısında oturur; Klasik Kürt anlatı dünyasından Las ile Xezal'ın hikâyesi, dağlar ve nehirlerle iç içe geçer. Böylelikle evde sözlü olarak edinilen kültür bir edebî esere dönüşür. Şêrko, ilköğretim ve ortaöğretimini Silêmanî'de tamamladı. Maddi güçlükler eğitiminin önünde ciddi bir engeldi. Paris Kürt Enstitüsü'nün yakın dönem biyografisine göre 1959'da teknik eğitim görmek için Bağdat'a gitti. Hangi teknik okulun hangi programından diploma aldığını teyit eden bir belge henüz görülmemiştir."
+      },
+      {
+        "title": "İlk şiirler: Jîn, Hetaw ve Goran'ın kuşağı",
+        "content": "Şêrko on yedi yaşlarında şiirlerini yayımlamaya başladı. Jîn gazetesi ilk şiirlerini okurlarla buluşturdu; Hetaw dergisinde öyküleri çıktı. Sonraki şiirleri Rojî Nûwê ve Hîwa gibi Kürtçe yayınlarda yer aldı. Bu yıllar, genç şairin yalnız kitaplara değil, gazete ve dergilerin oluşturduğu edebiyat çevresine girmesini sağladı. New York Kürt Kültür Merkezi'nin biyografisinde, Jîn'in editörü olan Goran'ın genç şair üzerindeki edebî etkisine dikkat çekilir. Şêrko'nun ilk seçkisi, 1968'de çıkan Tirîfey Helbest (Ay Işığı Şiirleri), klasik nazım alışkanlıklarının izlerini taşımaktadır. Şiirde biçim özgürlüğünü arayış, bir anda oluşmamış; okudukları ve yayımladığı ilk şiirler üzerinden zamanla gelişmiştir. Fayeq'in şiirlerinin millî duygusu ile Goran kuşağının modern şiir anlayışı onun için birbirinden farklı ama birbirini besleyen iki kaynaktı. Sonraki kitaplarında geleneksel biçimi aşarken Kürt edebiyatının tarihsel birikimini kaybetmemeye özen gösterdi."
+      },
+      {
+        "title": "1965: Dağ yılları, Kürtçe radyo ve yazı",
+        "content": "1960'larda Irak'taki siyasal şartlar sertleştiğinde Kürtlerin kültürel ve siyasi hakları da ağır baskı altına girdi. Şêrko, yirmi beş yaşındayken 1965'te, tutuklanma tehlikesiyle karşı karşıya kaldı ve Kürt hareketine katıldı. Dağdaki Kürtçe radyo Dengê Şoreşê'de ve Dengî Peşmerge gazetesinde çalıştı. Radyo, Kürtçenin halka gündelik haber ve edebiyat aracılığıyla ulaşabildiği önemli bir mecraydı. Şêrko, kendi hatıralarında dağda geçirdiği yılların insanlara bakışını değiştirdiğini vurgular; kentin gündelik ilişkilerinden farklı bir yaşamla karşılaştı. Şiirlerinde yer alan köy insanları, yurt özlemi ve savaşın ailelerde bıraktığı acılar bu tecrübeden beslendi. Kürdistan'ın kendi dili ve kültürüyle varlığını sürdürme iradesi, onun şiirlerinde güçlü biçimde duyuldu. Yıllar sonra Keşkola Peşmerge adlı divanında o dönemlerle ilgili bazı şiirlerini bir araya getirdiğini kendi söyleşisinde belirtti. Siyasi hayatının şiir üzerindeki etkisi büyüktü; buna rağmen eserlerini bir siyasi örgütün emirleriyle yazmadığını, sanatçının düşünce özgürlüğünü koruması gerektiğini savunuyordu."
+      },
+      {
+        "title": "11 Mart 1970 ve Rûwange bildirisi",
+        "content": "Irak hükümeti ile Kürt hareketi arasında 11 Mart 1970'te varılan anlaşma, Kürt edebiyatı ve sanatının gelişmesine bir süre için daha elverişli bir ortam sağladı. Şêrko, bu dönemi öncesinde bastırılmış düşünce ve duygular için bir açılma olarak hatırlar. Nisan 1970'te romancılar Husên Arif ve Kake Mem Botanî, şairler Celal Mîrza Kerîm ve Cemal Şarbajêrî ile birlikte edebî görüşlerini bir bildiride yayımladı. Paris Kürt Enstitüsü'nün aktardığı Arapça Marsad başlıklı metin, modern edebiyatın kendi çağının meseleleriyle ilişki kurmasını ve topluma karşı duyarlı olmasını savunuyordu. Kürt edebiyatının geçmişteki mirasına körü körüne karşı çıkmıyor, yeni eserlerin bu mirastan yararlanarak gelişebileceğini düşünüyordu. 1971'de yayımlanan Rûwange (Bakış) kitabı ve hareketi de aynı düşünsel arayışın izlerini taşır. Bu tarihler birbirine karıştırılmamalıdır; 1970'te manifesto, 1971'de aynı adla anılan edebî yayın ve yeni şiir anlayışı öne çıkar. Şêrko'nun şiirdeki yeniliklerinin ortaya çıktığı ortam böyle oluştu."
+      },
+      {
+        "title": "1974-1986: Baskı, sürgün ve şiirde yeni biçimler",
+        "content": "1974'te çatışmalar tekrar başladığında Şêrko da yeniden Kürt hareketinin içindeydi. 1975 Cezayir Antlaşması'nın ardından Kürt hareketinin yenilgiye uğramasıyla Silêmanî'ye döndü. Paris Kürt Enstitüsü, Irak yönetiminin bir süre onu Kürdistan dışındaki Batı Irak'a gönderip zorunlu ikamete tabi tuttuğunu kaydeder. Şiirleri bu dönemde gizli yollardan okuyuculara ulaşıyordu. Edebî çalışmalarına ara vermedi; 1975 dolaylarında kısa, doğrudan ve yoğun görsel imgelere dayanan afiş şiiri biçimini geliştirdi. Bu şiirlerde bir ağacın, bir çiçeğin yahut gündelik bir nesnenin küçük bir ayrıntısı, insanın hayatındaki daha büyük bir gerçeği görünür kılar. Şêrko'nun şiirindeki yenilik, az kelime kullanmaktan çok, o kelimeler arasında alışılmadık ilişkiler kurmasındaydı. 1984'te yeniden dağlara çıktı ve 1986'ya kadar orada kaldı. Kürtçe radyoda çalışmayı sürdürdü, Kürt yazarlarının örgütlenmesine katkıda bulundu ve Kürt hareketinin denetimindeki bölgelerde çıkan yayınlara yazdı. 2013'te yayımlanan son söyleşisinin Türkçe çevirisinde ikinci dağ dönemine 1947 denilmiştir; şairin o tarihte henüz çocuk olması ve diğer kaynakların verdiği kronoloji, bu ifadenin 1974'e ilişkin bir çeviri veya dizgi hatası olduğunu düşündürür."
+      },
+      {
+        "title": "İsveç'te sürgün ve Tucholsky Ödülü",
+        "content": "1986'da ülkesinden ayrılan Şêrko, Avrupa'da çeşitli edebiyat çevreleriyle buluştu. 1987'den itibaren İsveç'te yaşadı. Kürdistan'da bastırılmaya çalışılan şiirin bir Avrupa ülkesinde sesini duyurması, Kürtlerin edebiyat yoluyla tanınması için de yeni bir olanak oldu. İsveç PEN'in verdiği Tucholsky Ödülü bu dönemdeki en dikkat çekici tanınmalarından biridir. Bazı biyografiler 1987'yi ödül yılı olarak kaydeder. Nitekim Paris Kürt Enstitüsü'nün koruduğu 15 Ağustos 1987 tarihli Dagens Nyheter haberinde ödülden bahsedilmektedir. Ancak ödülü veren Svenska PEN'in resmi geçmiş ödül sahipleri listesinde Şêrko Bêkes 1988 için gösterilir. Burada İsveç PEN'in kendi kaydı esas alınmalı, 1987 tarihli basın yansıması da farklı tarihlemenin sebebi olabileceği düşünülerek ayrıca anılmalıdır. Floransa'daki ödül ve Avrupa'nın çeşitli kentlerindeki şiir buluşmaları da onun yaşamının bu bölümünde gerçekleşti. İsveç, şair için Kürtçe kitaplar bastırabildiği ve başka dillerdeki okuyuculara ulaşabildiği bir yer oldu. Ülkesinden uzakta yaşaması şiirinin coğrafyasını değiştirmedi; aksine Kürdistan'ı hatırlatan imgeler daha geniş bir söyleyiş dünyasına kavuştu."
+      },
+      {
+        "title": "Derbendî Pepûle: Enfal ve Helebce'nin edebî hafızası",
+        "content": "Şêrko'nun sürgünde yazdığı uzun şiirlerden Derbendî Pepûle (Kelebekler Vadisi), 1991'de Stockholm'de Apec tarafından yayımlandı. Kitap, Baas rejimi dönemindeki Enfal soykırımı ve Helebce felaketinin ardından kaleme alınmıştır. Şairin yurdundan uzakta olduğu bu dönem, Kürdistan'dan gelen ağır haberlerle doluydu. Olayların tarihsel ağırlığını, giderek birbirine eklenen şiirsel imgeler aracılığıyla aktardı. Sürgünden yurda bakarken geçmiş Kürt şairlerinin seslerini ve doğduğu coğrafyanın hatıralarını da eserine dahil etti. Bir kitap boyunca sürdürülen bu uzun şiir biçimi, kısa afiş şiirlerinin tam karşısında duran başka bir edebî imkân gösterir. Şiirdeki yas, Kürdistan'ın insanları ve doğası arasında kurduğu derin ilişkiye dayanır. 2018'de Kürt şair ve araştırmacı Choman Hardi'nin İngilizce çevirisi Butterfly Valley adıyla Arc Publications tarafından yayımlandı ve English PEN'in PEN Translates programınca desteklendi. Bu iki dilli baskı sayesinde okur hem Soranî asla hem de İngilizce çevirisine ulaşabilir. Şêrko'nun yazdıklarını tarihsel bir olayın tek belgesi yerine, o olayın Kürt toplumunda bıraktığı duygusal ve kültürel hafızanın edebî tanıklığı olarak okumak gerekir."
+      },
+      {
+        "title": "Ülkesine dönüş ve Kültür Bakanlığı",
+        "content": "1991 sonrasında Güney Kürdistan'da yeni bir siyasi dönem açıldı. Şêrko, uzun süren sürgünden sonra Kürdistan'a döndü. Rûdaw'ın biyografisi dönüşü 1991'e, Paris Kürt Enstitüsü ve New York Kürt Kültür Merkezi ise 1992'ye tarihler; ilk bölgesel hükümette görev alışı 1992'de gerçekleşti. Kürdistan Bölgesel Yönetimi'nin ilk Kültür Bakanı olarak görev yaptı. Beklentisi, Kürt dilinin ve sanatının daha rahat gelişebileceği bir kültürel düzenin kurulmasıydı. Ancak yönetimle yaşadığı görüş ayrılıklarının ardından 1993'te istifa etti ve yeniden İsveç'e döndü. Bir şairin bakanlık makamına karşı kendi yazı özgürlüğünü savunması, onun siyasi duruşundaki sürekliliği gösterir. Şêrko daha sonraki söyleşisinde halkının siyasi geleceğiyle ilgilenmeyi sanatçının hakkı sayar, fakat şairin parti talimatıyla şiir yazmak zorunda olmadığını da açıkça belirtir. Bu yüzden onu siyasi hayatına katıldığı partilerden herhangi birinin sözcüsü saymak, edebî kişiliğini eksik anlamak olur."
+      },
+      {
+        "title": "Kürtler arasındaki iç çekişme ve yurdun birliği",
+        "content": "Şêrko, Kürdistan'da 1990'ların iç savaşına ve Kürtlerin birbirlerine karşı silah kullanmasına da şiirleriyle itiraz eden isimlerdendi. Haç ile Yılan ve Bir Şairin Günsayımı adlı metnini kendi ifadesiyle şiirsel öyküye, yer yer şiirsel romana yaklaşan bir eser olarak nitelendirdi. Kardeş kavgasına duyduğu öfke, Kürdistan'ın özgürlüğünün kendi iç çekişmeleri yüzünden zarar gördüğünü düşünmesinden kaynaklanıyordu. Toprak, Kürdistan'ın doğası ve siyasi özgürlük, şairin kendi tarif ettiği üç temel konusuydu. Son söyleşisinde coğrafyanın siyasi sınırlarla birbirinden ayrılması karşısında ortak Kürdistani bir düşünüşü savundu. Amed'i, Mehabad'ı ve Silêmanî'yi aynı büyük kültürel yurdun parçaları olarak görüyordu. Bu düşünce yalnız siyasi şiirlerinde değil, farklı Kürt lehçelerine ve farklı bölgelerden okurlara gösterdiği yakınlıkta da belirgindi. Şêrko'nun millî duygusu aynı zamanda kendine eleştirel bir bakış içermekteydi. Edebiyatın ve özgürlüğün korunmasının, şairin siyasi çevrelere karşı da bağımsız kalabilmesini gerektirdiğine inanıyordu."
+      },
+      {
+        "title": "Eserleri, çevirileri ve Serdem",
+        "content": "Şêrko Bêkes'in Kürtçe kitapları arasında Tirîfey Helbest (1968), Qasida Koç (1970), Kawey Asinger (1971 Mehabad baskısı), Awêne Biçûkekan (Küçük Aynalar, 1988), Dall (Stockholm, 1989), Derbendî Pepûle (1991), Bonname (1998), Çirakanî Ser Helemût (1999) ve Qesîdey Rengdan (2001) sayılabilir. Bu başlıklar şairin farklı tür ve boyutlarda yazdığı eserlerden bir seçkidir. Dîwanî Şêrko Bêkes'in çeşitli cilt ve baskıları İsveç'te yayımlandı; kimi kaynaklar iki, kimileri üç ciltlik baskıları anlatmaktadır. Bunların aynı basım olduğu varsayılmamalıdır. Şiirleri 1989'da İsveççe Små speglar, 1993'te Almanca Geheimnisse der Nacht pflücken, 1995'te Fransızca Les petits miroirs gibi kitaplarda yer aldı. Çeviri çalışmaları da yaptı; Hemingway'in Yaşlı Adam ve Deniz'iyle ve García Lorca'nın Kanlı Düğün'üyle Kürt okurlarını buluşturdu. 1998'de kurulan Serdem kültür merkezi ve yayıncılık çevresinde önemli bir rol üstlendi. Paris Kürt Kütüphanesi kataloğunda Serdem'in yayımladığı Ezmûn 1985-2000, onun söyleşilerini bir araya getiren eserlerinden biri olarak geçer. Şiirlerinin yayımlanması kadar başka yazarların kitaplaşması için oluşan kültürel ortam da Şêrko'nun mirasının parçalarındandır."
+      },
+      {
+        "title": "Son yılları, ailesi ve ölümü",
+        "content": "Şêrko son yıllarında da yeni eserler yayımladı ve ülkesinin kültürel hayatıyla bağını sürdürdü. Oğlu Halo Şêrko Bêkes de şiirle uğraştı. Ulrike Tabbert ve Mahmood K. Ibrahim'in 2023'te yayımlanan Şêrko Bêkes üzerine dilbilimsel araştırması, şairin oğluyla yapılan özgün bir söyleşi içerir; böylece ailedeki üç kuşağın edebî yönelimlerine ilişkin birinci elden bir kayıt oluşmuştur. Şêrko, kanser tedavisi gördüğü İsveç'in başkenti Stockholm'de 4 Ağustos 2013'te, yetmiş üç yaşında hayatını kaybetti. Naaşı doğduğu şehre getirildi. Silêmanî'nin Azadî Parkı'nda büyük bir törenle toprağa verildi; Paris Kürt Enstitüsü'nün o ay yayımladığı bülten töreni, halkın katılımını ve hazır bulunan Kürt siyasi temsilcileri kayda geçirmiştir. Şairin yaşadığı evin müzeye dönüştürülmesi de 2024'te gündeme geldi. Oğlu Halo, müzede babasına ait kişisel eşyaların, kitapların ve el yazmalarının sergilenmesini amaçladıklarını anlattı. Bu haber, tasarlanan müzenin bugünkü ziyaret durumunu tek başına doğrulamaz. Ancak Şêrko'nun yazılı mirasının korunması için ailesi ve yaşadığı kentin gösterdiği çabayı belgelemektedir. Fayeq'ten Şêrko'ya, ondan sonraki kuşaklara uzanan edebî hat, Kürdistan'ın modern kültür tarihinin en dikkat çekici aile hikâyelerinden biri olarak yaşamaktadır."
+      }
+    ],
+    "sources": [
+      "Paris Kürt Enstitüsü, Ağustos 2013, Bulletin no. 341, s. 5-6, ölüm ve kronoloji | https://www.institutkurde.org/publications/bulletins/pdf/341.pdf#page=7",
+      "Şêrko Bêkes, son söyleşisi, Rûdaw Türkçe | https://www.rudaw.net/turkish/categories/interview/961735",
+      "Şêrko Bêkes, On Poetry, 2012 söyleşisi | https://kurdistantribune.com/on-poetry-sherko-bekas/",
+      "New York Kurdish Cultural Center, biyografi, eserler ve çeviri listesi | https://nykcc.org/sherko-bekas-poet/",
+      "Svenska PEN, Tucholsky ödülü resmî kazananlar listesi | https://www.svenskapen.se/tucholskypriset-pristagare",
+      "Paris Kürt Enstitüsü basın arşivi, Dagens Nyheter 15.8.1987 | https://www.institutkurde.org/publications/bulletins/pdf/29.pdf#page=26",
+      "English PEN, Butterfly Valley, Choman Hardi çevirisi | https://www.englishpen.org/translation/the-world-bookshelf/titles/butterfly-valley/",
+      "Tabbert ve Ibrahim, Sherko Bekas: A Kurdish Voice under the Lens of Critical Stylistics (2023) | https://doi.org/10.1007/978-3-031-30602-0",
+      "Immigrant-institutet İsveççe kitap kataloğu | https://immigrant.org/bibliotekskatalog/H09.htm",
+      "Paris Kürt Kütüphanesi, Serdem yayın listesi | https://pmb.institutkurde.org/opac_css/index.php?id=788&l_typdoc=&lvl=publisher_see&nbr_lignes=100&page=3",
+      "Halo Şêrko Bêkes'in babasının edebî mirasına dair görüşleri, Rûdaw | https://www.rudaw.net/english/categories/people-places/1024987",
+      "Halo Şêrko Bêkes, ev müzesi projesiyle ilgili açıklama (2024) | https://en.964media.com/19673/",
+      "Serdem kültür merkezinin tarihçesi | https://yeniyasamgazetesi9.com/bekesin-mirasina-odenek-yok/"
+    ],
+    "originalFileName": "KURDNAME biyografik araştırması",
+    "sourceKind": "editorial",
+    "importedAt": "2026-12-22",
     "importFormatVersion": 2,
     "legacyBiographyHash": ""
   }
