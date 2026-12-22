@@ -43,6 +43,8 @@ const newArchivePeople: ImportedPerson[] = [
   "id": "archive-haco-aga",
   "slug": "haco-aga",
   "name": "Haco Ağa (Haco Axayê Hevêrkan)",
+  "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hadjo_Agha.jpg",
+  "imageCredit": "Haco Ağa, 1920’ler; Nezirê Cibo / Kovara Bîr arşivi; fotoğrafçı bilinmiyor, Commons PD-Turkey",
   "birth": "19. yüzyılın ikinci yarısı (kesin değil)",
   "death": "Nisan 1940",
   "category": "Aşiret lideri ve siyasi şahsiyet",
@@ -141,6 +143,7 @@ const newArchivePeople: ImportedPerson[] = [
     }
   ],
   "sources": [
+    "Görsel kaynağı ve künye (Commons PD-Turkey) | https://commons.wikimedia.org/wiki/File:Hadjo_Agha.jpg",
     "Martin van Bruinessen, Agha, Shaikh and State: The Social and Political Structures of Kurdistan, Heverkan incelemesi | https://dspace.library.uu.nl/bitstream/handle/1874/420970/ASS_Zed.pdf?sequence=1#page=112",
     "Martin van Bruinessen, Haco ve Heverkan konfederasyonu, Türkçe metin | https://www.mizizex.net/tr/kitap-edebiyat/martin-van-bruinessen-haco-ve-heverkan-konfederasyonu",
     "Nelida Fuccaro, Sömürge Yönetimi Altındaki Suriye’de Kürtler ve Kürt Milliyetçiliği: Siyaset, Kültür ve Kimlik | https://kovarabir.com/yazi/somurge-yonetimi-altindaki-suriyede-kurtler-nelida-fuccarove-kurt-milliyetciligi-siyaset-kultur-ve-kimlik/?lang=kmr",
