@@ -83,11 +83,14 @@ async function getPerson(slug: string): Promise<Person | null> {
 
     const people = Object.values(data) as Person[];
 
-    const person = people.find(
-      (item) => item.slug === decodeURIComponent(slug)
-    );
+    const requestedSlug = decodeURIComponent(slug);
+    const person = people.find((item) => item.slug === requestedSlug)
+      || (requestedSlug === "arjen-ari"
+        ? people.find((item) => item.slug === "arjen-ar")
+        : undefined);
 
-    return mergeImportedPerson(person || null, slug);
+    const merged = mergeImportedPerson(person || null, requestedSlug);
+    return merged?.slug === "arjen-ar" ? { ...merged, slug: "arjen-ari" } : merged;
   } catch (error) {
     console.error("Kişi alınamadı:", error);
     return findImportedPerson(slug);

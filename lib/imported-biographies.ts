@@ -1008,7 +1008,11 @@ export function findImportedPerson(slugOrName: string): ImportedPerson | null {
 }
 
 export function mergeImportedPeople<T extends { id: string; slug: string; name: string }>(remote: T[]): T[] {
-  const result = [...remote];
+  // Keep the editor's Firebase record, but publish the canonical spelling of Arjen Arî.
+  const hasCanonicalArjen = remote.some((entry) => entry.slug === "arjen-ari");
+  const result = remote
+    .filter((entry) => entry.slug !== "arjen-ar" || !hasCanonicalArjen)
+    .map((entry) => entry.slug === "arjen-ar" ? { ...entry, slug: "arjen-ari" } : entry);
   for (const record of importedPeople.filter((item) => isCurrentArchiveEdition(item.slug))) {
     const index = result.findIndex((entry) => matches(entry, record));
     if (index >= 0) {

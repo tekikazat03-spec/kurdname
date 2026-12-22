@@ -36,7 +36,8 @@ async function getRecordUrls(
         typeof record?.slug === "string" &&
         record.slug.trim()
       ) {
-        slugs.add(record.slug.trim());
+        const slug = record.slug.trim();
+        slugs.add(route === "kisiler" && slug === "arjen-ar" ? "arjen-ari" : slug);
       }
     }
 
