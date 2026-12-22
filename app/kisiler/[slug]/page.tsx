@@ -233,6 +233,26 @@ export default async function PersonPage({
         </section>
       )}
 
+      {(person.slug === "serif-pasa" || findImportedPerson(person.slug)?.slug === "serif-pasa") && (
+        <section className="mx-auto max-w-5xl px-6 pt-12 lg:px-10 lg:pt-16" aria-label="Şerîf Paşa mini belgeseli">
+          <p className="text-[10px] uppercase tracking-[0.3em] text-[#a99f8b]">KURDNAME GÖRSEL ARŞİV</p>
+          <h2 className="mt-4 text-3xl font-light text-white">1919 — Paris'te Yalnız Bir Kürt: Şerîf Paşa</h2>
+          <p className="mb-5 mt-3 text-sm leading-7 text-[#bcb5a8]">Şerîf Paşa’nın yaşamı ve Paris Barış Konferansı dönemindeki faaliyetleri üzerine mini belgesel.</p>
+          <div className="aspect-video overflow-hidden border border-white/15 bg-black">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/L4LMPOFd7CI?rel=0"
+              title="1919 - Paris'te Yalnız Bir Kürt: Şerif Paşa - Mini Belgesel"
+              className="h-full w-full"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <p className="mt-3 text-xs text-white/50">Kaynak: YouTube — 1919 - Paris'te Yalnız Bir Kürt: Şerif Paşa - Mini Belgesel.</p>
+        </section>
+      )}
+
       {/* BİYOGRAFİ */}
       <section className="mx-auto max-w-5xl px-6 py-20 lg:px-10 lg:py-28">
         <div className="mb-14">
