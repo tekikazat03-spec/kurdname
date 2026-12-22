@@ -27,6 +27,7 @@ type Person = {
   biography: BiographySection[];
   sources: string[];
   imageUrl: string;
+  imageCredit?: string;
 };
 
 export default function EditPersonPage() {
@@ -34,7 +35,7 @@ export default function EditPersonPage() {
   const router = useRouter();
 
   const id = params.id as string;
-  const isImported = id.startsWith("pdf-");
+  const isImported = importedPeople.some((person) => person.id === id);
 
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -45,6 +46,7 @@ export default function EditPersonPage() {
   const [tags, setTags] = useState("");
   const [shortBio, setShortBio] = useState("");
   const [imageUrl, setImageUrl] = useState("");
+  const [originalImage, setOriginalImage] = useState({ url: "", credit: "" });
   const [imageFile, setImageFile] = useState<File | null>(null);
   const [imagePreview, setImagePreview] = useState("");
   const [saveStatus, setSaveStatus] = useState("");
@@ -67,7 +69,7 @@ export default function EditPersonPage() {
         if (isImported) {
           const record = importedPeople.find((person) => person.id === id);
           if (!record) {
-            alert("PDF biyografisi bulunamadı.");
+            alert("Arşiv biyografisi bulunamadı.");
             router.push("/admin/kisiler");
             return;
           }
@@ -104,6 +106,10 @@ export default function EditPersonPage() {
         setTags(Array.isArray(data.tags) ? data.tags.join(", ") : "");
         setShortBio(data.shortBio || "");
         setImageUrl(data.imageUrl || "");
+        setOriginalImage({
+          url: data.imageUrl || "",
+          credit: data.imageCredit ?? (imported?.imageUrl === data.imageUrl ? imported?.imageCredit || "" : ""),
+        });
         setSources(
           Array.isArray(data.sources)
             ? data.sources.join("\n")
@@ -278,8 +284,8 @@ export default function EditPersonPage() {
       const payload = {
         ...(editionRecord && isCurrentArchiveEdition(editionRecord.slug) ? { archiveEdition } : {}),
         name: name.trim(),
-        slug: importedSource && name.trim() === importedSource.name
-          ? importedSource.slug
+        slug: editionRecord && name.trim() === editionRecord.name
+          ? editionRecord.slug
           : createSlug(name),
         birth: birth.trim(),
         death: death.trim(),
@@ -288,6 +294,7 @@ export default function EditPersonPage() {
         biography: cleanBiography,
         sources: cleanSources,
         imageUrl: savedImageUrl,
+        imageCredit: savedImageUrl === originalImage.url ? originalImage.credit : "",
       };
 
       if (isImported && importedSource) {
@@ -303,7 +310,8 @@ export default function EditPersonPage() {
           .normalize("NFD").replace(/[^\x00-\x7F]/g, "")
           .replace(/[^a-z0-9]/g, "");
         const names = [importedSource.slug, importedSource.name, ...importedSource.aliases].map(normalize);
-        const existing = entries.find(([, record]) =>
+        const existing = entries.find(([key, record]) =>
+          key === id ||
           names.includes(normalize(record?.slug || "")) ||
           names.includes(normalize(record?.name || ""))
         );
@@ -316,9 +324,11 @@ export default function EditPersonPage() {
           await requireAdminSession();
           await set(personRef, {
             id: personRef.key,
-            category: "Şahsiyetler",
+            category: importedSource.category || "Şahsiyetler",
+            ...(importedSource.author ? { author: importedSource.author } : {}),
+            ...(importedSource.media ? { media: importedSource.media } : {}),
             createdAt: new Date().toISOString(),
-            sourceKind: "pdf-import",
+            sourceKind: importedSource.sourceKind || "pdf-import",
             originalFileName: importedSource.originalFileName,
             ...payload,
           });
@@ -380,7 +390,7 @@ export default function EditPersonPage() {
           </h1>
 
           <p className="mt-3 text-sm text-white/40">
-            {isImported ? "PDF biyografisini düzenle. Kaydedince Firebase kayıtlarına eklenir." : "Kişinin arşiv bilgilerini güncelle."}
+            {isImported ? "Arşiv biyografisini düzenle. Kaydedince Firebase kayıtlarına eklenir." : "Kişinin arşiv bilgilerini güncelle."}
           </p>
         </div>
 
