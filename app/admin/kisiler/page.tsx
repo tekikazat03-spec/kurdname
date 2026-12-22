@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { mergeImportedPeople } from "@/lib/imported-biographies";
+import { importedPeople, mergeImportedPeople } from "@/lib/imported-biographies";
 import SyncMehmedUzun from "./SyncMehmedUzun";
 
 type Person = {
@@ -126,7 +126,7 @@ export default async function AdminPeoplePage() {
                 <div className="min-w-0 flex-1">
                   <div className="text-[9px] uppercase tracking-[0.25em] text-[#a99f8b]">
                     {person.category || "Kategori yok"}
-                    {person.id.startsWith("pdf-") && " · Arşiv kaydı"}
+                    {importedPeople.some((record) => record.id === person.id) && " · Arşiv kaydı"}
                   </div>
 
                   <h2 className="mt-2 text-2xl font-light text-white">
@@ -160,7 +160,7 @@ export default async function AdminPeoplePage() {
                     Düzenle
                   </Link>
 
-                  {!person.id.startsWith("pdf-") && <Link
+                  {!importedPeople.some((record) => record.id === person.id) && <Link
                     href={`/admin/kisiler/${person.id}/sil`}
                     className="border border-red-500/20 px-4 py-3 text-[10px] uppercase tracking-[0.15em] text-red-400/60 transition hover:border-red-500/50 hover:text-red-400"
                   >
