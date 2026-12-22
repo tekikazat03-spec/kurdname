@@ -1,4 +1,5 @@
 import records from "@/data/imported-biographies.json";
+import { applyBiographyRevision } from "@/lib/biography-revisions";
 import hesenZirek from "@/data/hesen-zirek.json";
 import mehmedUzun from "@/data/mehmed-uzun.json";
 import celadetBedirxan from "@/data/celadet-ali-bedirxan.json";
@@ -1002,9 +1003,10 @@ function matches(person: { slug: string; name: string }, record: ImportedPerson)
 
 export function findImportedPerson(slugOrName: string): ImportedPerson | null {
   const key = normalizeName(slugOrName);
-  return importedPeople.find((person) =>
+  const person = importedPeople.find((person) =>
     [person.slug, person.name, ...person.aliases].some((value) => normalizeName(value) === key)
-  ) || null;
+  );
+  return person ? applyBiographyRevision(person) : null;
 }
 
 export function mergeImportedPeople<T extends { id: string; slug: string; name: string }>(remote: T[]): T[] {
@@ -1032,10 +1034,22 @@ export function mergeImportedPeople<T extends { id: string; slug: string; name: 
       result.push(person as unknown as T);
     }
   }
-  return result;
+  return result.map((person) => applyBiographyRevision(person));
 }
 
 export function mergeImportedPerson<T extends {
+  id: string;
+  slug: string;
+  name: string;
+  biography?: BiographySection[];
+  shortBio?: string;
+  sources?: string[];
+}>(remote: T | null, requestedSlug: string): T | null {
+  const person = mergeImportedPersonBase(remote, requestedSlug);
+  return person ? applyBiographyRevision(person) : null;
+}
+
+function mergeImportedPersonBase<T extends {
   id: string;
   slug: string;
   name: string;

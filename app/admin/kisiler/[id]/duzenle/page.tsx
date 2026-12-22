@@ -8,6 +8,7 @@ import { auth, database } from "@/lib/firebase";
 import { requireAdminSession } from "@/lib/require-admin-session";
 import { ADMIN_UID } from "@/lib/admin";
 import { importedPeople } from "@/lib/imported-biographies";
+import { hasBiographyRevision } from "@/lib/biography-revisions";
 import { findImportedPerson, mergeImportedPerson, archiveEdition, isCurrentArchiveEdition } from "@/lib/imported-biographies";
 
 type BiographySection = {
@@ -97,8 +98,9 @@ export default function EditPersonPage() {
           };
         }
 
-        if (imported && isCurrentArchiveEdition(imported.slug)) {
-          data = mergeImportedPerson(data, imported.slug) || data;
+        if ((imported && isCurrentArchiveEdition(imported.slug)) ||
+            hasBiographyRevision(imported?.slug || data.slug)) {
+          data = mergeImportedPerson(data, imported?.slug || data.slug) || data;
         }
         setName(data.name || "");
         setBirth(data.birth || "");
