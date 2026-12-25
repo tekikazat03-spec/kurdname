@@ -1,4 +1,5 @@
 import records from "@/data/imported-biographies.json";
+import thirdBatchRecords from "@/data/biographies-2026-12-25.json";
 import { applyBiographyRevision } from "@/lib/biography-revisions";
 import hesenZirek from "@/data/hesen-zirek.json";
 import mehmedUzun from "@/data/mehmed-uzun.json";
@@ -950,7 +951,7 @@ function correctDildarArchive(record: ImportedPerson): ImportedPerson {
   };
 }
 
-export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
+export const importedPeople: ImportedPerson[] = [...newArchivePeople, ...([...records, ...thirdBatchRecords, mehmedUzun, celadetBedirxan, eliserKocgiri, leylaBedirxan] as ImportedPerson[]).map((record) => {
   if (record.slug === "remzi-nafi") return documentNafiSentence(record);
   if (record.slug === "nuri-dersimi") return correctDersimiBibliography(record);
   if (record.slug === "seydaye-tirej") return documentTirejAndCegerxwin(record);
