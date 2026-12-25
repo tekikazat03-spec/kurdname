@@ -317,8 +317,8 @@
       "Ziya Avcı ve Jan Dost 2010 neşirleri bağlamı, Nûbihar 112, Paris Kürt Enstitüsü | https://bnk.institutkurde.org/images/pdf/R2BUNYG9KM.pdf#page=53",
       "1860 Recueil baskısı ve temsilî tarihî belge, Nevgur Kitêbxane | https://kiteb.nevgur.net/book/9ekd4"
     ],
-    "imageUrl": "https://kiteb.nevgur.net/edition-cover/e-sqwpre",
-    "imageCredit": "Temsilî tarihî belge: Jaba’nın Bazîdî’nin katkılarıyla hazırladığı Recueil de notices et récits kourdes, 1860 Petersburg baskısının başlık sayfası; Nevgur Kitêbxane / Oxford nüshası. Bazîdî’nin portresi değildir.",
+    "imageUrl": "/images/people/bazidi-presentation.png",
+    "imageCredit": "Temsilî çizim; KURDNAME arşivine iletildi. Sanatçısı ve tarihi doğrulanamamıştır; tarihî fotoğraf değildir.",
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-25",
@@ -397,7 +397,7 @@
       },
       {
         "title": "Ölümü, Medresa Sor’daki mezarı ve Kürt edebiyatına bıraktığı miras",
-        "content": "Cizîrî’nin ölüm tarihinin belirlenmesinde Feqiyê Teyran’ın onun ardından yazdığı kabul edilen bir beyit önemli bir dayanak teşkil eder. Bu beyitteki harflerin ebced hesabıyla değerlendirilmesi 1050 hicrî yılına, yani 1640 dolaylarına ulaşmamızı sağlar. Bazı araştırmalarda 1641 yılı da verilir; buna karşılık daha önce öne sürülen on ikinci veya on beşinci yüzyıl tarihleri, şairin kendi şiirlerindeki tarihsel işaretler ve çağdaşlarıyla bilinen ilişkileriyle bağdaşmaz. Ölüm gününün ve hastalık sebebinin tam olarak hangi kaynakla belirlendiği bilinmediğinden bunlar konusunda kesin bir ifade kullanmak mümkün değildir.\n\nMelayê Cizîrî’nin mezarı Cizre’deki Medresa Sor’un alt bölümündedir. Kızıl tuğlalı bu yapı, Botan’ın tarihî medreseleri arasında ayrı bir yere sahiptir; şairin mezarı ve medrese zamanla ziyaret edilen bir kültürel hafıza mekânına dönüşmüştür. Mela’nın yaşadığı çağda fotoğraf mevcut değildi. Ona ait olduğu güvenilir biçimde belgelenmiş çağdaş bir portre de bilinmemektedir. Bu yüzden yaygın olarak paylaşılan modern çizimleri gerçek suretiymiş gibi sunmak yerine, medrese veya tarihi bir Dîwan sayfası ile onu temsil etmek daha doğru olur.\n\nCizîrî’den sonraki büyük Kürt şairleri onun açtığı klasik edebiyat alanında kendilerine özgü eserler üretti. Ehmedê Xanî’nin Mem û Zîn’inde Cizîrî’ye atıfta bulunması, şairin etkisinin çok erken bir tarihte sonraki kuşağın şiirinde görünür olduğunu gösterir. Daha sonraki yüzyıllarda Mela’nın şiirleri medrese çevrelerinin yanı sıra Kürtçe dergilerde ve çeşitli neşirlerde yeniden okundu; Qedrî Cemil Paşa’nın Hawar’daki emeği, Hejar Mukriyanî’nin Soranîye açılan çalışması, diğer şarihlerin açıklamaları ve modern Kürtçe yayıncılık bu mirasın farklı coğrafyalara yayılmasını sağladı.\n\nCizîrî'nin Kürt kültüründeki değeri, yalnızca geçmişte yazılmış bir divanın sahibiyken hatırlanmasında değildir. Kürtçe aracılığıyla dünya, insan, güzellik ve hakikat hakkında derinlikli bir şiir kurabilmiş, çağının çok dilli düşünce hayatından yararlanırken kendi dilinin edebî gücünü ortaya koymuştur. Cizre’deki mezarı onun bedeninin kaldığı yeri, Dîwan ise kuşaklar boyunca yaşamaya devam eden düşünce ve şiir dünyasını temsil eder."
+        "content": "Cizîrî’nin ölüm tarihinin belirlenmesinde Feqiyê Teyran’ın onun ardından yazdığı kabul edilen bir beyit önemli bir dayanak teşkil eder. Bu beyitteki harflerin ebced hesabıyla değerlendirilmesi 1050 hicrî yılına, yani 1640 dolaylarına ulaşmamızı sağlar. Bazı araştırmalarda 1641 yılı da verilir; buna karşılık daha önce öne sürülen on ikinci veya on beşinci yüzyıl tarihleri, şairin kendi şiirlerindeki tarihsel işaretler ve çağdaşlarıyla bilinen ilişkileriyle bağdaşmaz. Ölüm gününün ve hastalık sebebinin tam olarak hangi kaynakla belirlendiği bilinmediğinden bunlar konusunda kesin bir ifade kullanmak mümkün değildir.\n\nMelayê Cizîrî’nin mezarı Cizre’deki Medresa Sor’un alt bölümündedir. Kızıl tuğlalı bu yapı, Botan’ın tarihî medreseleri arasında ayrı bir yere sahiptir; şairin mezarı ve medrese zamanla ziyaret edilen bir kültürel hafıza mekânına dönüşmüştür. Mela’nın yaşadığı çağda fotoğraf mevcut değildi. Ona ait olduğu güvenilir biçimde belgelenmiş çağdaş bir portre de bilinmemektedir. Bu yüzden yaygın olarak paylaşılan modern çizimler şairin gerçek sureti değil, temsilî tasvirler olarak değerlendirilmelidir.\n\nCizîrî’den sonraki büyük Kürt şairleri onun açtığı klasik edebiyat alanında kendilerine özgü eserler üretti. Ehmedê Xanî’nin Mem û Zîn’inde Cizîrî’ye atıfta bulunması, şairin etkisinin çok erken bir tarihte sonraki kuşağın şiirinde görünür olduğunu gösterir. Daha sonraki yüzyıllarda Mela’nın şiirleri medrese çevrelerinin yanı sıra Kürtçe dergilerde ve çeşitli neşirlerde yeniden okundu; Qedrî Cemil Paşa’nın Hawar’daki emeği, Hejar Mukriyanî’nin Soranîye açılan çalışması, diğer şarihlerin açıklamaları ve modern Kürtçe yayıncılık bu mirasın farklı coğrafyalara yayılmasını sağladı.\n\nCizîrî'nin Kürt kültüründeki değeri, yalnızca geçmişte yazılmış bir divanın sahibiyken hatırlanmasında değildir. Kürtçe aracılığıyla dünya, insan, güzellik ve hakikat hakkında derinlikli bir şiir kurabilmiş, çağının çok dilli düşünce hayatından yararlanırken kendi dilinin edebî gücünü ortaya koymuştur. Cizre’deki mezarı onun bedeninin kaldığı yeri, Dîwan ise kuşaklar boyunca yaşamaya devam eden düşünce ve şiir dünyasını temsil eder."
       }
     ],
     "sources": [
@@ -420,8 +420,8 @@
       "Türk Tarih Kurumu Kütüphanesi, Dîwan, Osman Tunç tercümesi, 2012 neşri | https://kutuphane.ttk.gov.tr/details?id=479640&materialType=KT",
       "Türk Tarih Kurumu Kütüphanesi, Dîwan, 2016 ikinci baskı | https://kutuphane.ttk.gov.tr/details?id=598988&materialType=KT"
     ],
-    "imageUrl": "https://kiteb.nevgur.net/edition-cover/e-c8ghek",
-    "imageCredit": "Temsilî tarihî belge: Melayê Cizîrî Dîwan’ı, Martin Hartmann foto-litografi baskısının Berlin 1904 tarihli başlık sayfası, Nevgur Kitêbxane. Şairin portresi değildir.",
+    "imageUrl": "/images/people/ciziri-presentation.jpg",
+    "imageCredit": "Temsilî çizim; KURDNAME arşivine iletildi. Sanatçısı ve tarihi doğrulanamamıştır; tarihî fotoğraf değildir.",
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-25",
@@ -538,10 +538,10 @@
       "Kadri Yıldırım, Divan-Dîwan, Ankara 2014, künye ve ön sayfalar | https://isamveri.org/pdfdkm/06/DKM060645.pdf",
       "Mardin Artuklu Üniversitesi, Jaba Koleksiyonu yayın tanıtımı | https://www.artuklu.edu.tr/en/yasayan-diller-enstitusu/news/jaba-collection-introduced-at-press-launch",
       "Fotoğraf: Dûrzan Cîrano, Werezûz’da Feqî’ye nispet edilen türbe, 23 Ocak 2018 (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Tirbeya_Feq%C3%AEy%C3%AA_Teyran.jpg",
-      "Görsel lisansı (CC BY-SA 4.0) | https://creativecommons.org/licenses/by-sa/4.0/"
+      "Kaynaklardaki türbe fotoğrafının lisansı (CC BY-SA 4.0) | https://creativecommons.org/licenses/by-sa/4.0/"
     ],
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Tirbeya_Feq%C3%AEy%C3%AA_Teyran.jpg/960px-Tirbeya_Feq%C3%AEy%C3%AA_Teyran.jpg",
-    "imageCredit": "Werezûz’da Feqiyê Teyran’a nispet edilen türbe, 2018. Şairin portresi değildir. Fotoğraf: Dûrzan Cîrano, Wikimedia Commons, CC BY-SA 4.0.",
+    "imageUrl": "/images/people/feqi-teyran-presentation.jpg",
+    "imageCredit": "Temsilî resim; KURDNAME arşivine iletildi. Sanatçısı ve tarihi doğrulanamamıştır; tarihî fotoğraf değildir.",
     "originalFileName": "KURDNAME biyografik araştırması",
     "sourceKind": "editorial",
     "importedAt": "2026-12-25",
