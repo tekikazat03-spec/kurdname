@@ -2,56 +2,83 @@
   {
     "slug": "kurtler-kimdir",
     "title": "Kürtler kimdir?",
-    "lead": "Bir Kürde nereli olduğunu sorduğunuzda kimi Wan der, kimi Botan, kimi de Xorasan. Bu cevapların her biri, tarihimizin ayrı bir sayfasını açar.",
+    "lead": "Biz Kürtler, tarihî yurdumuz Kurdistan olan bir milletiz. Yurdumuzun merkezinde Yukarı Dîcle ve Ferat havzaları, Wan ve Ûrmiye gölleri çevresiyle Zagros dağları bulunur. Kürtçenin dil tarihini, bu topraklardaki eski yerleşimleri ve Kürtlerin kendi adlarıyla kurduğu siyasi yapıları farklı tarihlerden itibaren izleyebiliyoruz.",
     "sections": [
       {
-        "heading": "Bir halkın yurdu",
-        "body": [
-          "Kürtler, tarihî yurtları Kurdistan olan, kendi dilleri, sözlü hafızaları, edebiyatları ve siyasi gelenekleriyle bugün de bu topraklarda ve dünyanın pek çok yerinde yaşayan bir millettir. Kurdistan, Yukarı Mezopotamya’dan Zagroslara uzanır. Bugün bu yurdun parçaları Türkiye, Irak, İran ve Suriye sınırları içinde kalır.",
-          "Bizim bir yer için kullandığımız ad, kimi zaman ailemizin geldiği köyü, kimi zaman da onlarca köyü içine alan eski bir beyliği anlatır. Botan deyince insanın aklına hem bir ırmak hem de merkezi Cizîr olan bir mirlik gelir. Bu yüzden bir aile hikâyesini yalnız bugünkü il ve ilçe adlarıyla takip etmek güçtür. Hikâyenin geçtiği yer aynı kalmış, bağlı olduğu idare ve kayıtlardaki adı birkaç kez değişmiş olabilir.",
-          "Xorasan’daki bir Kürt ailesinin hikâyesi ise bizi doğuya, Safevîlerin sınır siyasetine götürür. Bir halkın yurdu ile o halkın bugün yaşadığı bütün yerler arasındaki farkı en iyi bu ailelerin geçmişinde görürüz."
-        ],
+        "heading": "Kürtlerin tarihî yerleşim alanı",
         "refs": [
-          "d2:2–5,16–20",
-          "kh",
+          "d2:13–16,33–34",
+          "har",
           "dil"
+        ],
+        "body": [
+          "Kuzeyde Wan Gölü havzasından güneye inildiğinde Botan ve Hekarî üzerinden Behdînan’a, oradan Hewlêr ve Kerkûk ovalarına ulaşılır. Doğuda Ûrmiye’nin güneyinden Mehabad, Sine ve Kirmaşan’a uzanan yerleşim alanı, Şarezûr ve Sîrwan vadileri yoluyla batıdaki ovalara bağlanır. Batıda Riha, Mêrdîn ve Cezîre, Yukarı Mezopotamya’nın birbirine komşu bölgeleridir.",
+          "Bugün bu coğrafyayı Türkiye, İran, Irak ve Suriye sınırları kesiyor. Örneğin Nisêbîn Türkiye’de, hemen güneyindeki Qamişlo Suriye’de kalır. Bu iki kent arasında devlet sınırı bulunurken her ikisinde de Kurmancî konuşulur. Aynı şekilde Soranînin konuşulduğu Silêmanî ile Sine bugün ayrı devletlerin sınırları içindedir."
         ]
       },
       {
-        "heading": "Botan’da bir ailenin üç kuşağı",
+        "heading": "Kökenimiz hakkında hangi tarihten itibaren ne biliyoruz?",
+        "refs": [
+          "d1:19–24",
+          "d3:42–44",
+          "ir",
+          "kard",
+          "j:4–8"
+        ],
+        "body": [
+          "MÖ 10. binyıldan itibaren Yukarı Mezopotamya’da köylerin gelişimini kazılardan izleyebiliyoruz. Bu yerleşimlerin ilk sakinlerinin kendi dillerinde kendilerine ne dediklerini bilmiyoruz. MÖ 3. binyılın sonlarında Urkeş gibi merkezlerde ise hükümdarların adları ve kullandıkları dil yazıya geçti.",
+          "MÖ 835 tarihli bir Asur kaydında Med beylerinden, MÖ 401 seferinin anlatısında Kardoukhoi topluluklarından söz edilir. Birinci kayıt Zagrosların doğusundaki siyasi örgütlenmeyi, ikincisi Yukarı Dîcle çevresinde yaşayan bir topluluğu tanıtır. Bu iki kaydı birbirine bağlayacak bir soy kütüğü günümüze ulaşmadı.",
+          "Orta Farsçada Kurdān, Arapçada Ekrâd biçimleriyle karşılaşırız. Orta Çağ coğrafyacıları Kürtlerin yaşadığı bölgeleri, tarihçiler ise beylerin ailelerini ve yönettikleri şehirleri kaydetti. Özellikle 10. yüzyıldan itibaren bir Kürt hanedanının hangi şehirde, hangi tarihte ve kimin ardından iktidara geldiğini yıl yıl izlemek mümkün olur."
+        ]
+      },
+      {
+        "heading": "10–12. yüzyıllarda Kürt hanedanlarının merkezleri",
+        "refs": [
+          "d2:9–10",
+          "sed",
+          "ann",
+          "mer"
+        ],
+        "body": [
+          "Kafkasya’da Şeddadîlerin ilk güç merkezi 10. yüzyıl ortalarında Dvin’di. Hanedanın Gence ve ardından Anî’de hüküm süren kolları vardı. Şeddadîlerin sonu için kaynaklarda farklı tarihler verilmesinin bir nedeni de budur. Gence’deki iktidarın sona ermesiyle Anî’deki kolun tarihi birbirinden ayrılır.",
+          "Aynı dönemde daha güneyde Dînewer ve Şarezûr çevresinde Hesenweyhîler, Hulwan çevresinde Annazîler hüküm sürdü. Yaklaşık 990–1117 arasında varlık gösteren Annazîlerin hâkimiyet alanı zamanla Kirmaşan, Dînewer ve Şarezûr’a kadar genişledi. İki hanedanın tarihinde aynı şehirlerin geçmesi, bu merkezlerin zaman içinde el değiştirmesinden kaynaklanır."
+        ]
+      },
+      {
+        "heading": "983–1085 | Farqîn merkezli Merwanîler",
+        "refs": [
+          "mer",
+          "d2:9–10"
+        ],
+        "body": [
+          "983’te Büveyhî hükümdarı Adudüddevle’nin ölümü üzerine Bâd, Meyyâfârikîn’i, bugünkü Farqîn’i (Silvan) aldı. Ardından Amed, Nisêbîn, Cizîr ve Xelat çevresine hâkim oldu. Merwanîlerin siyasi merkezi Farqîn’di. Dönemin kaynaklarında geçen Diyarbekir ise Amed’i de içine alan daha geniş bir bölgenin adıydı.",
+          "990’da Bâd Musul için yürüttüğü mücadelede öldü. Yeğeni Ebû Ali Hasan, dağılan kuvvetleri toplayarak Farqîn ve çevresindeki kalelerde yeniden hâkimiyet kurdu. Hanedana adını veren Mervân, Ebû Ali Hasan’ın babasıydı. Bu nedenle devletin kurucusu Bâd’ın adıyla hanedanın adı farklıdır.",
+          "1011’de Nasrüddevle Ahmed, kardeşi Mümehhidüddevle’nin ardından yönetime geçti. Bizans, Fâtımî ve Büveyhî saraylarının elçi göndermesi Farqîn’in dönemin diplomasi merkezleri arasındaki yerini gösterir. Nasrüddevle’nin 1061’de ölümünden sonra yerine oğlu Nizâmeddin Nasr geçti. 1085’te Selçuklu kuvvetlerinin bölgeyi ele geçirmesiyle Merwanî yönetimi sona erdi."
+        ]
+      },
+      {
+        "heading": "1578–1597 | Şerefxanê Bedlîsî ve Kürt tarih yazımı",
+        "refs": [
+          "seref",
+          "d2:9",
+          "d1:3–5"
+        ],
+        "body": [
+          "Şerefxan, 1578’de Osmanlı hizmetine geçerek ailesinin yönetmiş olduğu Bedlîs’e döndü. Mirliğin başında bulunduğu dönemde hem kendi hanedanının geçmişine hem de komşu Kürt mirlerinin birbirleriyle ilişkilerine dair bilgi topladı. 1597’de yönetimi oğlu Şemseddin’e bıraktı.",
+          "1597’de Şerefxanê Bedlîsî, Şerefname’yi tamamladığında Kürt hükümdarlarının ve mirlerinin geçmişini eserinin merkezine aldı. Bedlîs’te yönetim sorumluluğu taşımış bir Kürt mirinin, kendi ailesinin de içinde yer aldığı tarihi yazması bize içeriden bir tanıklık bıraktı. Bir mirliğin kimden kime geçtiğini anlatırken evliliklerin, kardeşler arasındaki çekişmelerin ve komşu hanedanlarla kurulan ilişkilerin siyasi sonuçlarını da kayda geçirdi.",
+          "Şerefname’deki Çemişgezek kaydı, dönemin coğrafya anlayışı açısından ayrıca önemlidir. Şerefxan, Çemişgezek beylerinin ünü nedeniyle Kurdistan adının kimi çevrelerde özellikle onların vilayetini akla getirdiğini aktarır. Bu kayıt Dersim çevresinin 16. yüzyıl Kürt siyasi coğrafyasında tuttuğu yeri gösterir."
+        ]
+      },
+      {
+        "heading": "1847–1932 | Botan mirliğinden Kürt basınına",
         "refs": [
           "bad",
           "gazete",
           "hawar"
         ],
         "body": [
-          "Kürtlerin yakın tarihini tek bir ailenin üç kuşağı üzerinden takip edebiliriz. On dokuzuncu yüzyılın ortasında Bedirxan Beg, Cizîr merkezli Botan Mirliği’nin başındaydı. Osmanlı yönetimiyle girdiği mücadele 1847’de yenilgiyle sonuçlandı. Ailesiyle birlikte önce İstanbul’a, ardından Girit’e gönderildi.",
-          "Aradan yarım yüzyıl geçti. Bedirxan Beg’in oğlu Mîqdad Mîdhet, 1898’de Kahire’de Kurdistan gazetesini çıkardı. Gazetenin yayımını bir süre sonra kardeşi Abdurrahman üstlendi. Mirliğin yönetildiği şehirden yüzlerce kilometre uzakta, bu kez Kürtçe okuyan insanların birbirinden haber alabildiği bir yayın etrafında bir araya gelmişlerdi.",
-          "Bir sonraki kuşaktan Celadet Alî Bedirxan’ın 1932’de Şam’da çıkardığı Hawar’da ise Kürtçenin nasıl yazılacağı, bir sesin hangi harfle karşılanacağı ve dilin nasıl öğretileceği üzerinde duruldu. Dedesi bir ülkenin idaresi için mücadele eden Celadet, sürgünde büyüyen kuşakların aynı dili okuyup yazabilmesi için çalışıyordu. Botan’dan söz ettiğimizde bütün bu hikâyenin başladığı yerden söz ediyoruz."
-        ]
-      },
-      {
-        "heading": "Kimin kaleminden okuyoruz?",
-        "body": [
-          "Bir hükümdarın tarihçisi, ordunun geçişine kimlerin engel olduğunu kaydeder. O dağlarda yaşayan insanlar, tarihçinin karşısına belki yalnızca sefer mevsiminde çıkar. Wadie Jwaideh, erken İslam dönemi metinlerinde Kürtlere ilişkin bilgilerin çoğalmasını anlatırken Arap yazarların ülkeleri ve halkları tanıma merakına da dikkat çeker. Kayda geçen bilginin miktarı, o kaydı tutan kişinin neyi öğrenmek istediğiyle yakından ilgilidir.",
-          "1597’de Şerefxanê Bedlîsî, Şerefname’yi tamamladığında Kürt hükümdarlarının ve mirlerinin geçmişini eserinin merkezine aldı. Bedlîs’te yönetim sorumluluğu taşımış bir Kürt mirinin, kendi ailesinin de içinde yer aldığı tarihi yazması bize içeriden bir tanıklık bıraktı. Bir mirliğin kimden kime geçtiğini anlatırken evliliklerin, kardeşler arasındaki çekişmelerin ve komşu hanedanlarla kurulan ilişkilerin siyasi sonuçlarını da kayda geçirdi."
-        ],
-        "refs": [
-          "d1:3–5",
-          "j:6–8",
-          "seref"
-        ]
-      },
-      {
-        "heading": "Cizîr’de bir başka tarih",
-        "body": [
-          "Aynı şehir bir dengbêjin anlatısında bambaşka bir yüzüyle karşımıza çıkar. Memê Alan’ı dinleyen biri Mem’in yolculuğunu, Zîn’i, kavuşmaya engel olanları hatırlar. Ehmedê Xanî’nin Mem û Zîn’inde ise hikâyeyi Kürtçe yazmayı seçmiş bir şairin dili, yaşadığı çağ ve kendi halkına dair düşünceleriyle karşılaşırız.",
-          "Bir halkın kendini nasıl gördüğünü merak ettiğimizde, mirlerin tarihini anlatan kitabın yanına o mirin sarayını bir sevda hikâyesinin mekânı yapan eseri de koymamız gerekir. İkisinde de Cizîr vardır. Birinde şehri yönetenleri, diğerinde şehrin Kürtlerin hayal dünyasındaki yerini tanırız."
-        ],
-        "refs": [
-          "mem",
-          "xani",
-          "d1:22–23"
+          "1847’de Osmanlı ordusunun Botan seferi Bedirxan Beg’in Cizîr merkezli iktidarını sona erdirdi. Bedirxan Beg ve ailesi İstanbul’a, ardından Girit’e gönderildi. Ailenin sonraki iki kuşağı Kürt yayıncılığının Kahire ve Şam’daki ilk çalışmalarına öncülük etti.",
+          "22 Nisan 1898’de Mîqdad Mîdhet Bedirxan, Kahire’de Kurdistan gazetesinin ilk sayısını yayımladı. Ardından gazetenin yönetimini kardeşi Abdurrahman devraldı. 1932’de Celadet Alî Bedirxan Şam’da Hawar’ı çıkarmaya başladı. Gazete Kürtlerin yaşadığı bölgelerden haberleri dolaşıma sokarken Hawar, bugün Kurmancî yazarken kullandığımız Latin alfabesinin öğretilmesinde belirleyici oldu."
         ]
       },
       {
@@ -72,12 +99,52 @@
   {
     "slug": "kurtlerin-kokeni",
     "title": "Kürtler nereden geldi, ataları kimlerdi?",
-    "lead": "Kürtlerin kökenini araştırırken ilk bakacağımız yer, bugün de yaşadığımız Zagroslar ve Yukarı Mezopotamya’dır. Bu toprakların eski halklarıyla bölgeye farklı dönemlerde yerleşen toplulukların birbirine nasıl karıştığını, Kürt tarihçilerin hangi belgelere dayanarak anlattığına bakalım.",
+    "lead": "Kürtlerin oluştuğu coğrafya, kuzey Mezopotamya ile Zagrosların kesiştiği geniş bölgedir. Bugünkü bilgimizle bütün Kürtlerin başka bir ülkeden aynı tarihte göç ettiğini gösteren bir kayıt yok. Kürtlerin atalarını araştıran tarihçilerin üzerinde durduğu iki temel konu, bu bölgenin eski nüfusu ile İrani diller konuşan toplulukların zaman içinde nasıl kaynaştığı ve Kürtçenin bu süreçte nasıl geliştiğidir.",
     "sections": [
       {
-        "heading": "Silêmanîli bir tarihçinin itirazı",
+        "heading": "MÖ 3. ve 2. binyıllar | Zagrosların ve Yukarı Mezopotamya’nın eski nüfusu",
+        "refs": [
+          "d3:5–10,16–23,43",
+          "aslan",
+          "gut",
+          "lul"
+        ],
         "body": [
-          "Kürtlerin nereden geldiğini sorarken, çoğu zaman bugünkü yurdumuzun dışında bir başlangıç noktası arıyoruz. Mehmed Emin Zeki Beg bu sorunun yönünü değiştirdi. Bugünkü Kürtlerin oluşumunda, yüzyıllardır aynı dağlarda yaşayan toplulukların payını araştırdı. Bu yaklaşımın en açık anlatımlarından birini Kürtler ve Kürdistan Tarihi’nin 89 ve 90. sayfalarında buluyoruz.",
+          "MÖ 3. binyılın ikinci yarısında Akad yönetiminin doğuya yaptığı seferlere ait yazıtlarda Lullubî ve Gutî adları geçer. Lullubîlere ilişkin iki ayrı belgeyi karşılaştırabiliyoruz. Akad kralı Narâm-Sîn’in zafer stelinde yenilgiye uğrayan hükümdar Satuni’dir. Serpêlê Zehaw’daki kabartmada ise zaferini kayda geçiren, Lullubî hükümdarı Anubanini’dir. İki eser aynı savaşı anlatmaz. Birlikte okunduklarında Zagroslarda kendi adına yazıt diktiren yerel bir iktidarın varlığını belgelerler.",
+          "Aynı binyılın sonlarında Xabûr havzasındaki Urkeş’te Tiş-atal adına düzenlenen temel yazıtı Xurrîcedir. Yaklaşık bin yıl sonra Kerkûk yakınındaki Nuzi arşivlerinde çok sayıda Xurrîce kişi adıyla karşılaşılır. Belgelerin çoğunu kâtipler Akadca yazmıştır. Bu durum, bölgede konuşulan dil ile resmî işlemlerde kullanılan yazı dilinin daha o tarihte ayrılabildiğini gösterir."
+        ]
+      },
+      {
+        "heading": "MÖ 9–7. yüzyıllar | Ûrmiye, Mana ve Medya",
+        "refs": [
+          "j:6–8",
+          "n:16–18",
+          "ir",
+          "med2"
+        ],
+        "body": [
+          "MÖ 9. yüzyılda Wan Gölü çevresinde Urartu, güneyde Asur güç kazanıyordu. Ûrmiye Gölü’nün güney ve güneydoğusunda Mana ülkesinin merkezleri, daha doğuda ise Asur kaynaklarının Med adıyla kaydettiği yerel beylikler vardı. Wadie Jwaideh’in aktardığı Minorsky, batıya yönelen nüfus hareketlerini açıklarken önce bu siyasi dağılımı inceler.",
+          "MÖ 835 tarihli III. Salmanassar yazıtında Medler çok sayıda yerel yöneticiye bağlı olarak görünür. MÖ 672 dolayında Asur’a karşı ayaklanmada Kaştariti adı öne çıkar. MÖ 614’te Med ordusu Asur kentini ele geçirecek, MÖ 612’de Babillilerle birlikte Ninova’yı düşürecektir. Yaklaşık iki yüzyıllık bu süreçte Zagrosların doğusunda kurulmuş siyasi birlik, Dîcle kıyısına kadar etkili oldu.",
+          "Med egemenliğinin genişlemesiyle bir köyde konuşulan dilin değişmesi farklı hızlarda gerçekleşebilir. MÖ 612, Ninova’nın düştüğü yıldır. Bu tarihten Kürtçenin ortaya çıktığı yılı ya da o tarihte bütün Zagroslarda aynı dilin konuşulduğu sonucunu çıkaramayız."
+        ]
+      },
+      {
+        "heading": "MÖ 550–401 | Med iktidarından Kardoukhoi kaydına",
+        "refs": [
+          "med2",
+          "kard",
+          "xen",
+          "d2:5–6"
+        ],
+        "body": [
+          "MÖ 550 dolaylarında II. Kyros, Med hükümdarı Astyages’i yenerek Hemedan’daki iktidarı devraldı. Pers yönetiminde Medya bölge adı olarak yaşamaya devam etti. Yaklaşık yüz elli yıl sonra Ksenophon, Pers tahtı uğruna yapılan başka bir savaşın ardından kuzeye çekilirken Kardoukhoi adını kaydetti.",
+          "İki kaydın coğrafyası farklıdır. Medlerin erken siyasi merkezleri Hemedan yönünde, Kardoukhoi ülkesinin geçitleri Dîcle’nin yukarı havzasındaydı. Kürtlerin kökeni konusunda bir görüş doğudan batıya dil ve nüfus hareketini, diğeri Botan ve çevresindeki yerleşim sürekliliğini öne çıkarır. İki görüşün hangi noktada birleşebileceği, bu bölgeler arasında yaşayan toplulukların tarihine bağlıdır."
+        ]
+      },
+      {
+        "heading": "Zeki Beg neden yalnız Kardû ile yetinmedi?",
+        "body": [
+          "Mehmed Emin Zeki Beg, Kürtler ve Kürdistan Tarihi’nde iki açıklamayı karşılaştırır. Birincisi Kürtlerin atalarını Ksenophon’un Kardoukhoi adıyla andığı toplulukta arar. İkincisi bu topluluğu, Zagroslar ve Yukarı Mezopotamya’da daha geniş bir alana yayılmış eski nüfusun bir parçası sayar. Zeki Beg’in ikinci açıklamayı tercih etmesinde MÖ 401’de tarif edilen coğrafyanın büyüklüğü belirleyicidir.",
           "Zeki Beg önce kendi okuduğu etnografik haritalara döner. Kardu adıyla ilişkilendirdiği saha, daha geniş bir coğrafyaya yayılmış toplulukların toprakları yanında küçük kalmaktadır. Üstelik Asur gibi büyük ordular besleyen bir güç bile buralardaki toplulukların tümüne uzun süre boyun eğdirememiştir. Öyleyse nispeten dar bir çevrede yaşayan insanların, birkaç yüzyılda öteki toplulukların tamamını kendi içinde erittiğini neye dayanarak söyleyebiliriz?",
           "Bu itiraz, köken meselesini bir adın izini sürmekten çıkarıp nüfusun, zamanın ve coğrafyanın birlikte hesaba katıldığı bir soruya dönüştürür. Zeki Beg’in kitabında Gutî, Lullubî, Kassî, Nairi, Subaru ve Med adları bu nedenle yan yana gelir."
         ],
@@ -87,19 +154,7 @@
         ]
       },
       {
-        "heading": "İlk olarak hangi topraklara bakmalıyız?",
-        "refs": [
-          "d3:6–8,14–16,20–21,32–34",
-          "z:34–37"
-        ],
-        "body": [
-          "Önümüze bugünkü şehirlerin adlarını yazalım. Wan’ın karşısına Tuşpa’yı, Kerkûk’ün karşısına Arrapxa’yı, Amûdê’nin yanına Urkeş’i koyalım. Silêmanî’den doğuya, bugünkü İran sınırına doğru ilerlediğimizde ise Şarezûr ovasıyla karşılaşırız. Zeki Beg’in ve ondan sonra gelen tarihçilerin peşine düştükleri eski toplulukların yaşadığı yerler böylece gözümüzde canlanır.",
-          "Burada tarihler de en az şehirler kadar önemlidir. Urkeş’te Tiş-atal’ın adını taşıyan eserlerle Wan’da Urartu krallarının kayalara kazıttıkları yazıtlar arasında bin yılı aşan bir zaman vardır. Bir soy listesinde peş peşe okuyabildiğimiz iki adın arasına, gerçekte onlarca kuşağın hayatı sığar. Her kuşak evlenir, yer değiştirir, komşusunun dilinden kelimeler alır. Bazı aileler eski yurtlarında kalırken bazıları başka bir vadide yeniden kök salar.",
-          "Kürtlerin ataları üzerine çalışan tarihçilerin önemli bir kısmının gözünü bu havzaya çevirmesinin nedeni, bugün Kürtlerin yaşadığı yerlerle eski yerleşimlerin bu kadar yakından iç içe olmasıdır. Aradaki bağı araştırabileceğimiz somut yerler bunlardır."
-        ]
-      },
-      {
-        "heading": "Ûrmiye’den Botan’a uzanan yol",
+        "heading": "Minorsky ve Marr’ın görüşleri nerede ayrılıyor?",
         "body": [
           "Basile Nikitine’in aktardığı şekliyle Vladimir Minorsky, İrani diller konuşan toplulukların Ûrmiye Gölü çevresinden batıya doğru hareketine önem verir. Bu görüşte Medlerin yayılışı, Kürtçenin dil ailesi içindeki yeri ve dağlık bölgelerdeki nüfus hareketleri bir arada ele alınır. Nikolay Marr’ın üzerinde durduğu husus ise bölgenin eski sakinlerinin zaman içinde başka bir dil benimsemiş olabileceğidir.",
           "Nikitine’in iki görüşü karşılaştırdığı bölümde önemli bir yakınlaşma görülür. Dışarıdan gelen bir topluluğun bölgede iz bırakması için eski nüfusun ortadan kalkması gerekmez. Bir köyde birkaç kuşak içinde konuşulan dil değişebilir. Aynı aileler tarlalarını işlemeyi, sürülerini aynı yaylaya çıkarmayı sürdürebilir. Yüzyıllara yayılan bu süreci tek bir göç tarihiyle anlatmak güçtür."
@@ -110,7 +165,7 @@
         ]
       },
       {
-        "heading": "Bir dil değiştiğinde eski halk nereye gider?",
+        "heading": "Xurrîce, Urartuca ve Kürtçe arasındaki dil farkı",
         "refs": [
           "d3:8,42",
           "n:27–29",
@@ -119,12 +174,11 @@
         ],
         "body": [
           "Köken meselesi konuşulurken sık sık Xurrîce ile Kürtçenin aynı dil ailesine girmediği hatırlatılır. Gerçekten de Xurrîce, Urartucayla akrabadır. Kürtçe ise İrani diller arasında yer alır. Buradan hareketle Xurrîce konuşan insanların çocuklarının, torunlarının ve onlardan sonra gelenlerin ne olduğunu ayrıca sormamız gerekir.",
-          "Dilin geçmişiyle bir ailenin geçmişi arasındaki farkı bugün de görebiliriz. Kürtçeyi anne ve babasından öğrenen birinin torunu, göç ettiği şehirde büyüyüp yalnız o şehrin hâkim dilini konuşabilir. İki kuşağın konuştuğu dilleri kaydeden biri büyük bir değişim görür. Ailenin kimlerden geldiğini araştıran biri ise aynı soyun devam ettiğini görür.",
           "Eski dönem için böyle bir değişimin hangi tarihte, nerede ve nasıl gerçekleştiğini tek tek göstermek daha güçtür. Nikitine’in karşılaştırdığı görüşlerin buluştuğu yer burasıdır. Zagrosların eski nüfusunun tarihini araştırmakla Kürtçenin İrani diller içindeki gelişimini incelemek birbirini tamamlar."
         ]
       },
       {
-        "heading": "Zeki Beg’in son sayfası",
+        "heading": "Gutî ve Xurrî tezlerinin dayanakları",
         "body": [
           "Zeki Beg, E. A. Speiser’in Gutîler üzerine çalışmasını özellikle değerli bulur. Bir yandan bu tezin neden kendisine güçlü geldiğini anlatır, diğer yandan eski şehirlerde yapılacak kazılardan yeni belgeler beklediğini yazar. Kitabın sonundaki bu beklenti, onun tarih anlayışını da gösterir. Kendi çıkardığı sonucun ileride bulunacak bir tabletle yeniden ele alınabileceğini kabul eder.",
           "PAKURD Akademî’nin derslerinde ve Mehrdad Izady’nin metninde bu eski yerli nüfusun içinde Xurrîlere geniş yer ayrılır. Bu okumada Zagros ve Yukarı Mezopotamya’nın eski toplulukları Kürtlerin ataları arasında değerlendirilir. Hangi topluluğun hangi vadide yaşadığını, hangi dillerin kayda geçtiğini ve bunların Kürtlerin oluşumuyla bağını ayrı ayrı izlediğimizde bu yaklaşımın dayanaklarını daha iyi görebiliriz."
@@ -134,16 +188,29 @@
           "ia:2–5",
           "d3:3–6,42"
         ]
+      },
+      {
+        "heading": "Soy araştırmaları bize ne söyleyebilir?",
+        "refs": [
+          "d1:19–22",
+          "n:27–29",
+          "z:35–37"
+        ],
+        "body": [
+          "2005’te Nasidze ve çalışma arkadaşlarının Kürtçe ve Zazakî konuşan gruplar üzerine yayımladığı araştırmada baba hattını izleyen Y kromozomu ile anne hattını izleyen mitokondriyal DNA ayrı ayrı incelendi. Bu iki hat, her kuşakta sayısı artan atalarımızın yalnızca iki kolunu izler. Bir baba soyunun örneklem içindeki sıklığı, bütün atalarımızın hangi oranının belirli bir halktan geldiğini vermez.",
+          "Örneğin bir araştırmada bugünkü iki topluluğun bazı baba soylarını paylaştığı saptanabilir. O soyu taşıyan bir atanın MÖ 9. yüzyılda hangi dili konuştuğunu veya kendisine hangi adı verdiğini öğrenmek için aynı döneme ait tarihî kanıtlara ihtiyaç vardır. Bu yüzden bugünkü Kürtlerin yüzde kaçının Med, Gutî ya da Xurrî olduğunu gösteren güvenilir bir dağılım veremiyoruz.",
+          "Elimizdeki kaynakların birlikte desteklediği sonuç, Kürtlerin tarihini Zagroslar ve Yukarı Mezopotamya’daki uzun yerleşim geçmişi içinde aramamız gerektiğidir. Kürtçenin İrani diller arasındaki yeri dilbilimsel olarak belirgindir. Bu dili kuşaktan kuşağa aktaran nüfusun oluşumunda hangi eski topluluğun ne ölçüde yer aldığı ise her bölge için ayrıca araştırılmalıdır."
+        ]
       }
     ]
   },
   {
     "slug": "kurt-adinin-tarihi",
     "title": "Kürt adı nereden geliyor?",
-    "lead": "Kardû, Kardoukhoi, Kyrtioi, Kurd ve Ekrâd. Bu adların geçtiği metinleri yan yana getirdiğimizde bazen bir ülkeyle, bazen bir halkla, bazen de bir hayat tarzıyla karşılaşırız.",
+    "lead": "Kürt adının tarihini araştırırken önce metinde kime hangi adın verildiğine bakmak gerekir. Ksenophon bir halkı, Strabon kimi yerde bir ülkeyi, Orta Farsça bir eser bir hükümdarın tebaasını anlatır. Bunların her biri ayrı bir tarihî kayıttır.",
     "sections": [
       {
-        "heading": "Dağlardan geçen bir ordunun tanıklığı",
+        "heading": "MÖ 401 | Kunaksa seferi ve Kardoukhoi",
         "body": [
           "MÖ 401’de Kyros’un, kardeşi II. Artakserkses’e karşı giriştiği sefer Kunaksa’da yenilgiyle sonuçlandı. Kyros öldü. Onun hizmetindeki Yunan askerleri, kendilerini ülkelerinden çok uzakta buldular. Dönüş yolunda Dicle boyunca kuzeye ilerleyen bu askerlerin arasındaki Ksenophon, Anabasis’in dördüncü kitabında Kardoukhoi ülkesinden geçişlerini anlattı.",
           "Dar bir yolda yürüyen ordunun öncüleriyle geride kalanlar birbirine yardım edemiyordu. Yük hayvanlarını geçirebilmek için yol açmak, yukarıdaki sırtları tutmak ve kılavuz bulmak hayati önem taşıyordu. Ksenophon’un yedi gün sürdüğünü söylediği bu geçiş, dağlık sahanın nasıl savunulduğuna ilişkin ayrıntılı bir kayıt bıraktı.",
@@ -156,19 +223,29 @@
         ]
       },
       {
-        "heading": "Kentrites kıyısında iki gencin bulduğu geçit",
+        "heading": "Anabasis IV.3 | Kardoukhoi ülkesinin kuzey sınırı",
         "refs": [
           "xen",
-          "d2:5–6"
+          "d2:5–6,33"
         ],
         "body": [
-          "Anabasis’in dördüncü kitabında özellikle bir sahne var. Kardoukhoi ülkesinden çıkmaya çalışan askerler Kentrites kıyısına gelir. Karşı yakada süvariler beklemektedir. Askerlerin ilk denedikleri yerde su göğüslerini aşar. Nehrin dibindeki iri taşlar ayaklarının altından kayar. Kalkanlarını suya indirince akıntı çekip götürecek, başlarının üzerine kaldırınca da kendilerini karşı kıyıdan atılan oklara karşı koruyamayacaklardır.",
-          "Geçidin yerini iki genç bulur. Ateş yakmak için kuru dal toplarken karşı tarafta kayaların arasına eşya saklayan bir aile görürler. Süvarilerin o kayalara ulaşamayacağını düşünerek suya girerler. Yüzmeye hazırlanmışlardır ama su bellerine bile gelmeden karşıya geçerler. Ailenin sakladığı giysileri alıp geri dönerler.",
-          "Ksenophon için bu haber ordunun kurtuluş yoludur. Biz bir an için nehrin öbür kıyısında duralım. Yaklaşan askerlerden evinin eşyasını saklamaya çalışan o aileye ne oldu? Kitapta ordu yoluna devam ederken o insanlar gözden kaybolur. Kurdistan’ın eski tarihini sefer kitaplarından okurken en çok merak ettiğimiz insanların bazen bir cümlenin içinde görünüp kaybolması bundandır."
+          "Ksenophon, yedi günlük geçişin sonunda ulaşılan Kentrites’i Kardoukhoi ülkesi ile Armenia’yı ayıran nehir olarak tarif eder. Bir kıyıda dağlardan inen Kardoukhoi savaşçıları, öteki kıyıda Pers yönetimine bağlı birlikler vardır. Metin böylece iki siyasi alan arasındaki geçişi bir akarsu üzerinden tarif eder.",
+          "Kentrites’in bugünkü karşılığı konusunda farklı öneriler vardır. Ders notlarında Bedlîs Çayı karşılığı kullanılır. Ksenophon’un verdiği yön ve yürüyüş süreleri bölgenin genel konumunu belirlemeye yardım ederken, ordunun geçtiği noktanın bugünkü hangi köye denk geldiği aynı kesinlikle saptanamıyor."
         ]
       },
       {
-        "heading": "Cûdî çevresinde bir yer adı",
+        "heading": "MÖ 220 dolayları | Polybios’un Kyrtioi kaydı",
+        "refs": [
+          "d2:4–6,32",
+          "j:3–6"
+        ],
+        "body": [
+          "Seleukos hükümdarı III. Antiokhos’a karşı ayaklanan Molon’un ordusunu anlatan Polybios, Kyrtioi adını taşıyan sapancılardan söz eder. Bu kayıtta topluluğu tanımamızı sağlayan ayrıntı orduda üstlendiği görevdir. Ksenophon’un Kardoukhoi kaydıyla arasında yaklaşık 180 yıl bulunur.",
+          "Bir ordunun asker topladığı alan savaşın yapıldığı yerden yüzlerce kilometre uzağa uzanabilir. Dolayısıyla bu kayıt Kyrtioi adının Helenistik dönemde kullanıldığını belgeler. Topluluğun yerleşim alanını belirlemek için Strabon’un Medya ve Fars’a ilişkin coğrafi kayıtlarına da başvurulur."
+        ]
+      },
+      {
+        "heading": "MÖ 1. yüzyıldan itibaren Gordyene ve Bêth Qardû",
         "body": [
           "Jwaideh, Süryanice Bêth Qardû adı üzerinde dururken bizi Dicle ile Cûdî Dağı arasına götürür. Aynı çevre için Grekçe ve Latince metinlerde Gordyene ve Corduene biçimlerine rastlarız. Burada bir yer adının farklı dillerde nasıl karşılık bulduğunu görebiliyoruz. Strabon’un aktardığı Kyrtioi ise bizi daha doğudaki Medya ve Fars sahalarına kadar götürür.",
           "G. R. Driver bu adlar ile Kürt sözcüğü arasındaki bağı dil ve coğrafya üzerinden kurmaya çalıştı. Theodor Nöldeke’nin ses değişimleri bakımından getirdiği itiraz da bu yüzden önem taşır. Bir adın farklı alfabelerdeki yazılışlarını karşılaştırırken, aradaki seslerin hangi dilde ve hangi dönemde değiştiğini göstermek gerekir. Izady’nin adları uzun bir devamlılık içinde okuyuşu, bu konuya verilen cevaplardan biridir."
@@ -181,7 +258,7 @@
         ]
       },
       {
-        "heading": "Kurd, Kurdan ve Ekrâd",
+        "heading": "Orta Farsçada Kurdān, Arapçada Ekrâd",
         "body": [
           "Orta Farsça Kârnâme-î Erdeşîr-î Bâbekân’da karşımıza Madîg adlı bir hükümdar çıkar. Jwaideh’in dikkat çektiği nokta, metinde hükümdarın unvanıyla birlikte Kurdan biçiminin de bulunmasıdır. Bu kayıt, kelimenin bir topluluğu ve onun başındaki kişiyi anlatmak için kullanıldığı örneklerden biridir.",
           "Arapça metinlerde Kürtler için Ekrâd çoğuluyla karşılaşırız. Minorsky, bazı yazarların bu kelimeyi göçebe toplulukları da kapsayacak genişlikte kullandığını gösterir. Öyleyse bir kayıtta Ekrâd sözcüğüne rastladığımızda önce çevresindeki cümlelere bakmalıyız. Yazar hangi şehirden, hangi aşiretten söz ediyor? Bir yöneticinin adını mı veriyor, yoksa dağda ve ovada yaşayanları geçim biçimlerine göre mi ayırıyor? Kelimenin o metindeki karşılığını çoğu zaman bu ayrıntılardan anlarız."
@@ -190,16 +267,28 @@
           "j:6–8",
           "d1:5"
         ]
+      },
+      {
+        "heading": "10–11. yüzyıllar | Kürt adıyla kayda geçen yerel iktidarlar",
+        "refs": [
+          "ann",
+          "mer",
+          "j:6–8"
+        ],
+        "body": [
+          "Hulwan’da Ebü’l-Feth Muhammed’in yaklaşık 990’da kurduğu Annazî iktidarı hakkında hükümdar adlarını, komşu Hesenweyhîlerle mücadeleleri ve yönetilen bölgeleri birlikte okuyabiliyoruz. Aynı yıl Farqîn’de Bâd’ın ölümünün ardından yeğeni Ebû Ali Hasan yönetimi devraldı.",
+          "Bu tarihlerde artık yalnızca bir kelimenin farklı dillerde nasıl yazıldığını araştırmıyoruz. Aynı dönemin tarihçilerinin Kürt diye tanıttığı ailelerin siyasi faaliyetlerini iki ayrı coğrafyada takip edebiliyoruz. Bu, Kürt adının kökeniyle Kürtlerin belgelenmiş siyasi tarihi arasındaki temel ayrımdır."
+        ]
       }
     ]
   },
   {
     "slug": "kurdistan-ne-demektir",
     "title": "Kurdistan ne demektir?",
-    "lead": "Kurdistan, Kürtlerin yurdu demektir. Bu adın izini bir Orta Çağ coğrafyacısının kitabında, Osmanlı’nın idari kayıtlarında ve Kahire’de basılan bir Kürt gazetesinin başlığında sürebiliyoruz.",
+    "lead": "Kurdistan, Kürtlerin ülkesi anlamına gelir. Tarih boyunca bu adla anılan coğrafyanın genişliği, adın bir coğrafya kitabında, mirlik tarihinde veya devletin idari kayıtlarında geçmesine göre değişmiştir.",
     "sections": [
       {
-        "heading": "Bir halkın adı nasıl ülke adına dönüşür?",
+        "heading": "Kurd, Kurdî, Kurdistan ve Bilâdü’l-Ekrâd",
         "body": [
           "Kürtçede Kurd dediğimizde bir halkın adını söyleriz. Yer ve ülke adları kuran -istan ekiyle birlikte Kurdistan, Kürtlerin yaşadığı ülke anlamını taşır. Türkçede yaygın yazılışı Kürdistan’dır. Kürtçede Kurd, Kurdî ve Kurdistan sözleri, halkın, dilin ve yurdun adında aynı kökü yaşatır.",
           "Eski metinlerde bu anlamı karşılayan başka ifadeler de vardır. Arapça Bilâdü’l-Ekrâd tamlaması, Kürtlerin ülkesi yahut Kürtlerin memleketleri diye çevrilebilir. Bir coğrafyacı Şehrezor’u anlatırken bir yöreyi, el-Cezîre derken Dicle ile Fırat arasındaki çok daha geniş bir sahayı kastedebilir. Bu adların kapsadığı alanı belirlemek için yazarın saydığı kentlere ve komşu bölgelere bakarız."
@@ -210,7 +299,7 @@
         ]
       },
       {
-        "heading": "Selçuklu idaresinden bir coğrafya kitabına",
+        "heading": "12. yüzyıl ve 1340 | Selçuklu idaresi ve Müstevfî’nin kaydı",
         "body": [
           "Selçuklular döneminde Sultan Sencer’in yeğeni Süleyman Şah’ın idaresiyle ilişkilendirilen Kurdistan, Cibâl olarak anılan geniş dağlık bölgenin bir bölümünü kapsıyordu. Bu idari geçmişi açıklayan coğrafyacı Guy Le Strange, özellikle Hamdullah Müstevfî’nin yaklaşık 1340’ta kaleme aldığı Nüzhetü’l-Kulûb üzerinde durur.",
           "Müstevfî, Kurdistan’ı kendi başlığı altında ele alır. Bir ülke adının kullanımına tarih verirken burada iki tarih karşımıza çıkar. İlki anlatılan Selçuklu idaresinin dönemi, ikincisi onu anlamak için başvurduğumuz eserin yazıldığı yüzyıldır. Elimizdeki kitabın tarihi, bir halkın yurduna o adı vermeye başladığı günü göstermez. Adın o tarihte yazılı coğrafya geleneğine yerleşmiş olduğunu gösterir."
@@ -221,7 +310,18 @@
         ]
       },
       {
-        "heading": "Bir ülkenin adı ile eyaletin sınırı",
+        "heading": "1597 | Şerefname’de Kurdistan ve Çemişgezek",
+        "refs": [
+          "d2:9",
+          "seref"
+        ],
+        "body": [
+          "Hamdullah Müstevfî, eserinde Kurdistan’ı İran’ın batısındaki idari coğrafya içinde ele almıştı. Yaklaşık iki buçuk asır sonra Şerefxanê Bedlîsî aynı adı çok daha batıdaki Kürt mirliklerini anlatırken kullandı. Şerefname’nin Çemişgezek bölümünde söz konusu olan alan Dersim ve çevresidir.",
+          "Bu iki metnin birlikte okunması, tarihî Kurdistan’ın yalnızca Hemedan’ın batısında aranmasının neden eksik kalacağını açıklar. Şerefxan’ın kayıtlarında mirlik, başındaki ailenin hâkim olduğu kaleler ve bağlı yerleşimlerle tanımlanır. Bir mirliğin adı ile onun içinde yer aldığı ülkenin adı aynı metinde birlikte kullanılabilir."
+        ]
+      },
+      {
+        "heading": "Erdelan yönetimi ve İran’daki Kurdistan eyaleti",
         "refs": [
           "mir",
           "d2:3–4,14,28",
@@ -229,7 +329,7 @@
         ],
         "body": [
           "Bugün Sine’yi arayan biri, karşısında birkaç ayrı ad bulur. Şehri Kürtler Sine diye bilir. İran’ın günümüzdeki resmî kayıtlarında Senendec, uluslararası yayınlarda Sanandaj yazılışına rastlarız. Eski bir tarih kitabında ise aynı şehre Erdelan mirlerinin merkezi olarak ulaşırız.",
-          "Erdelan hanedanı, Safevî yönetimiyle kurduğu ilişkiler içinde bölgedeki hâkimiyetini sürdürdü. Hanedana mensup yöneticiler vali unvanıyla görev yaptılar. Yörenin adı, o yöreyi yöneten ailenin adı ve daha geniş bir coğrafya için kullanılan Kurdistan sözü burada yan yana karşımıza çıkar.",
+          "Erdelan hanedanı, Safevî yönetimiyle kurduğu ilişkiler içinde bölgedeki hâkimiyetini sürdürdü. Hanedana mensup yöneticiler vali unvanıyla görev yaptılar. Yörenin adı, o yöreyi yöneten ailenin adı ve daha geniş bir coğrafya için kullanılan Kurdistan sözü burada yan yana karşımıza çıkar. Kaçar yönetimi 1867–1868’de Erdelan’ın yarı özerk sınır eyaleti statüsüne son verdi.",
           "Bugünkü İran’da merkezi Sine olan Kurdistan eyaletine bakıp Mehabad’ı ararsak bulamayız. Mehabad, Batı Azerbaycan eyaletine bağlıdır. Bu idari ayrım, Mehabad’ın Kürt tarihindeki yerini değiştirmez. Bir okuyucunun elindeki haritada Kurdistan yazısını gördüğü ilk çizgiyle yetinmeyip haritanın tarihini ve hangi kurum tarafından hazırlandığını sorması bu yüzden önemlidir."
         ]
       },
@@ -246,14 +346,14 @@
         ]
       },
       {
-        "heading": "Kurdistan sözü günlük dilimizde",
+        "heading": "2005 | Irak Anayasası’nda Kurdistan Bölgesi",
         "refs": [
-          "d2:2–4",
-          "dil"
+          "irq",
+          "d2:33"
         ],
         "body": [
-          "Kürtçede “Ez ji Kurdistanê me” dediğimizde nereli olduğumuzu söyleriz. Türkçesi “Kurdistanlıyım.” Bir de “Ez li Kurdistanê dijîm” deriz. Bu da “Kurdistan’da yaşıyorum” demektir. Yurdundan uzakta yaşayan bir Kürt, birinci cümleyi kurabilir ama ikinciyi kuramayabilir.",
-          "Kahire’de bir gazetenin, Şam’da bir yazının, uzak bir şehirde dünyaya gelen bir çocuğun dilinde aynı adın yaşamasını biraz da bu iki cümle arasındaki mesafede aramak gerekir."
+          "Irak’ın 2005 Anayasası’nın 117. maddesinin ilk fıkrası, Kurdistan Bölgesi’ni mevcut makamlarıyla birlikte federal bir bölge olarak tanır. Hükümdeki mevcut makamlar ifadesi, anayasanın yürürlüğe girdiği sırada bölgede zaten işleyen yönetim kurumlarına işaret eder.",
+          "Böylece bugün İran’da Sine merkezli bir eyalet, Irak’ta Hewlêr merkezli bir federal bölge aynı adı taşır. Kürtlerin tarihî yurdu için kullandığı Kurdistan sözü bunların her ikisini de aşan bir coğrafyayı ifade eder."
         ]
       }
     ]
@@ -261,7 +361,7 @@
   {
     "slug": "kurdistan-neresidir",
     "title": "Kurdistan neresidir?",
-    "lead": "Wan’dan Colemêrg’e, oradan Behdînan’a doğru ilerlediğimizde bir devlet sınırını geçeriz. Dağ sıraları, akarsular ve akrabalık bağları ise sınırın ötesinde devam eder.",
+    "lead": "Kurdistan’ın kuzey ve batısında Yukarı Ferat ile Yukarı Dîcle, doğusunda Zagros sıradağları, güneyinde Şarezûr ve Kerkûk ovaları yer alır. Bu tarihî coğrafyayı bugün dört ayrı devletin sınırları keser. Sınırların bugünkü biçimini alması birkaç yüzyıl sürdü.",
     "sections": [
       {
         "heading": "Dört yön, dört parça",
@@ -299,14 +399,37 @@
         ]
       },
       {
-        "heading": "Behdînan örneği",
-        "body": [
-          "Amêdî’yi (Amediye) merkez alan Behdînan mirliğinin geçmişi bu ayrımı somutlaştırır. Bir zamanlar siyasi bir merkeze bağlı olan çevrenin adı, mirlik ortadan kalktıktan sonra da yaşadı. Bugün Behdînan dendiğinde bir yöreyi, Behdînî dendiğinde o yörede konuşulan Kürtçeyi de anlarız.",
-          "Bir idarenin sona erdiği tarihi çoğu zaman yazılı belgelerden bulabiliriz. O idarenin adını kendi memleketi için kullanmayı sürdüren son insanı bulmak ise mümkün değildir. Kurdistan’ın sınırlarına bakarken yer adlarının bu uzun ömrünü hesaba katmak gerekir."
+        "heading": "1638–1639 | Osmanlı ve Safevî sınırında Kasrışîrîn",
+        "refs": [
+          "kas",
+          "d2:9–10,32"
         ],
+        "body": [
+          "Aralık 1638’de Osmanlı ordusu Bağdat’ı Safevîlerden aldı. Osmanlı ve Safevî temsilcileri 14 Mayıs 1639’da Zühab’da görüşmelere başladı. 17 Mayıs’ta imzalanan Kasrışîrîn Antlaşması iki hükümdarın onayına sunuldu. Son tasdik aynı yılın kasım ayı sonunda tamamlandı. Bağdat, Basra ve Şehrizor Osmanlı yönetiminde kaldı. Revan Safevîlere bırakıldı.",
+          "Antlaşma sınırı anlatırken kaleleri, geçitleri ve aşiretlerin bağlılıklarını esas aldı. Dağlık alanlardaki yaylaklarla ovadaki kışlakların farklı yönetimlerde kalması, sınırın iki yanında hareket eden toplulukları doğrudan ilgilendiriyordu. Bu hattın ayrıntıları 1746 Kerden, 1823 ve 1847 Erzurum antlaşmalarında yeniden ele alındı."
+        ]
+      },
+      {
+        "heading": "1832–1842 | Behdînan mirliğinin son yılları",
         "refs": [
           "beh",
-          "d2:9–10,13–16"
+          "d2:9–10"
+        ],
+        "body": [
+          "1832’de Soran miri Mîrê Kor, Akrê ve Amêdî’yi ele geçirdi. Behdînan’ın yöneticileri İsmail Paşa ve Muhammed Said Paşa iktidardan uzaklaştırıldı. Osmanlı yönetiminin Soran’a müdahalesinden sonra İsmail Paşa yeniden yönetime döndü.",
+          "1842’de Osmanlı merkezî idaresi Behdînan mirliğine son verdi. Böylece 1832’de komşu bir Kürt mirinin müdahalesiyle el değiştiren yönetim, on yıl sonra merkezileştirme siyaseti sonucunda ortadan kalktı. Yörenin Behdînan, burada konuşulan Kurmancînin Behdînî adıyla anılması günümüze kadar sürdü."
+        ]
+      },
+      {
+        "heading": "1919–1926 | Osmanlı topraklarında yeni sınırlar",
+        "refs": [
+          "d2:11–12,32–33",
+          "sevr",
+          "musul"
+        ],
+        "body": [
+          "1919’da Şerif Paşa Paris’te Kürtlerin siyasi taleplerini bir haritayla sundu. 10 Ağustos 1920 tarihli Sevr Antlaşması’nın 62–64. maddeleri, Osmanlı topraklarının bir bölümünde Kürtler için yerel özerklik ve belli şartlarda bağımsızlık öngörüyordu. Sevr yürürlüğe girmedi.",
+          "24 Temmuz 1923’te Lozan Antlaşması imzalandığında Musul vilayetinin geleceği hâlâ açıktı. 1924’te geçici Brüksel Hattı belirlendi. 16 Aralık 1925’te Milletler Cemiyeti Konseyi karar verdi. 5 Haziran 1926 Ankara Antlaşması, Türkiye ile Irak arasındaki sınırı kesinleştirdi. Dolayısıyla Kurdistan’ın bugünkü dört parçasının oluşumunu yalnız 1923 yılına bağlamak hem önceki Osmanlı-Safevî sınırını hem de Musul görüşmelerini dışarıda bırakır."
         ]
       }
     ]
@@ -314,10 +437,10 @@
   {
     "slug": "tarih-oncesi",
     "title": "Tarih öncesi Kurdistan",
-    "lead": "Bir mağaradaki polen kümesi, bir dikilitaşın üzerindeki eller ve boynuz bir sapa yapışmış kumaş parçası, Kurdistan’ın yazıdan önceki tarihini nasıl anlatır?",
+    "lead": "Kurdistan’ın tarih öncesine ait en eski insan kalıntılarından bir bölümü Şanidar’da bulundu. MÖ 10. binyıldan itibaren Yukarı Mezopotamya ve Zagroslardaki yerleşimler, avcılık ve toplayıcılığın yanında tarım, hayvancılık ve zanaatların hangi sırayla geliştiğini araştırma imkânı verir. Bu tarihler yerleşimlere ve buluntulara aittir.",
     "sections": [
       {
-        "heading": "Şanidar’da bir avuç toprak",
+        "heading": "Şanidar | Neandertal gömüleri ve polen araştırmaları",
         "body": [
           "Başûrê Kurdistan’da, Baradost dağlık alanındaki Şanidar Mağarası’nda yapılan kazılar, Neandertallerin yaşamına dair az rastlanır izler ortaya çıkardı. Bunlardan biri, Şanidar IV olarak kaydedilen iskeletin yakınından alınan toprak örnekleriydi. Örneklerin içinde yoğun polen kümeleri bulundu. Ralph Solecki ve birlikte çalıştığı araştırmacılar, mezara çiçek bırakılmış olabileceğini düşündüler.",
           "Çiçeklerle uğurlanan bir ölünün hikâyesi dünyanın pek çok yerinde anlatıldı. Yıllar sonra mağarada çalışan araştırmacılar toprağa yeniden eğildi. Christopher Hunt ve arkadaşları, 2023’te yayımladıkları incelemede polenlerin en azından bir kısmının toprağa yuva açan arılar tarafından taşınmış olabileceğini gösterdi. Çiçeklerin hangi mevsimde açtığı bile bu sorunun cevabında rol oynuyordu.",
@@ -329,7 +452,7 @@
         ]
       },
       {
-        "heading": "Riha’nın taş ustaları",
+        "heading": "MÖ 9600–8200 | Girê Miraza’daki anıtsal yapılar",
         "body": [
           "Riha (Urfa) yakınlarındaki Girê Miraza’da, dünyada daha çok bilinen adıyla Göbeklitepe’de, MÖ 9600–8200 arasına tarihlenen yapılar bulunur. Birkaç taşın çevrelediği geniş bir mekâna girince bakış önce ortadaki iki büyük dikilitaşa yönelir. Taşların yan yüzlerinde kabartma kollar, önlerinde karın hizasında birleşen eller görülür. T biçimi böylece insan bedenini çağrıştıran bir anlam kazanır.",
           "Taşın ocaktan çıkarılması, kırılmadan taşınması, yüzeyinin işlenmesi ve dengede tutulması başlı başına bir iş bölümünü gerektirir. Ustaların bilgisinin bir sonraki yapıyı kuracak insanlara aktarılması da gerekir. Bu yapılar sayesinde yazı olmadan da büyük bir topluluğun nasıl örgütlenebildiğini sorabiliyoruz."
@@ -340,7 +463,18 @@
         ]
       },
       {
-        "heading": "Bir sonraki yılın tohumunu ayırmak",
+        "heading": "MÖ 9. binyıl | Zawî Çemî ve Newala Çorî",
+        "refs": [
+          "d1:9–15,24–25",
+          "io:5–8"
+        ],
+        "body": [
+          "Şanidar yakınındaki Zawî Çemî’de büyük yırtıcı kuşlara ait kanat kemikleriyle yabani koyunlara ait kafatasları aynı alanda ele geçti. Ders kronolojisinde yaklaşık MÖ 8900–8700’e yerleştirilen bu buluntular, hayvanların hangi parçalarının seçilip yerleşime getirildiğini gösterir. Özellikle kanatların seçilmesi, araştırmacıların törensel kullanımı da değerlendirmesine yol açtı.",
+          "Ferat kıyısındaki Newala Çorî’de ise insan figürleri taş üzerinde tasvir edildi. Yaklaşık MÖ 8400–8100’e tarihlenen bir parçada yan yana duran insanların kollarının konumu, toplu dans yorumu yapılmasına yol açmıştır. Bu yorumun dayanağı figürlerin duruşudur. Törenin adı veya hangi inançla ilişkili olduğu bilinmiyor."
+        ]
+      },
+      {
+        "heading": "MÖ 10–9. binyıllar | Qerejdax ve erken tarım",
         "refs": [
           "d1:12–14",
           "io:5–8"
@@ -352,7 +486,18 @@
         ]
       },
       {
-        "heading": "Bir sapın üzerinde kalan dokuma",
+        "heading": "MÖ 8000–7000 | Gênc Dara’da keçi yetiştiriciliği ve Çermo",
+        "refs": [
+          "d1:12–14,24",
+          "io:5–8"
+        ],
+        "body": [
+          "Kirmaşan yöresindeki Gênc Dara’da keçi kemiklerinin yaş ve cinsiyet dağılımı, sürü yönetiminin erken kanıtları arasındadır. Genç erkeklerin daha çok kesilmesi, dişilerin ise üreme yaşına kadar yaşatılması, insanların sürünün sonraki yıllardaki büyüklüğünü etkileyen seçimler yaptığını gösterir.",
+          "MÖ 7. binyılda Kerkûk’un doğusundaki Çermo’da tahıl üretimi, hayvan yetiştiriciliği ve ürünlerin evlerde saklanması aynı köy ekonomisi içinde izlenebilir. Daha erken yerleşimlerde de taş kaplar ve depolama alanları bulunur. Pişmiş toprak kapların yaygınlaşması, köy hayatının başlamasından sonraki bir gelişmedir."
+        ]
+      },
+      {
+        "heading": "MÖ 7000 dolayları | Qotê Berçem’de keten dokuma",
         "body": [
           "Amed’in Erxenî (Ergani) ilçesi yakınındaki Qotê Berçem’de (Çayönü) yaşamın başka bir yüzüyle karşılaşırız. Burada bulunan ve MÖ 7000 dolaylarına tarihlenen küçük dokuma kalıntısı, bir aletin boynuz sapına yapıştığı için korunabilmiştir. Bir taş duvarın binlerce yıl ayakta kalmasını bekleyebiliriz. Kumaşın korunması ise çok daha özel şartlar ister.",
           "Keten lifinin ayrılması, ipliğe dönüştürülmesi ve iplerin düzenli aralıklarla birbirinin içinden geçirilmesi, geride kalan küçük parçanın ardındaki emektir. Izady’nin erken teknolojiye ayırdığı sayfalarda dokumayla birlikte işlediği bir başka konu da malların hesabını tutmaya yarayan küçük kil nesnelerdir. Bir köyün geçmişine bu gözle bakınca üretim kadar, üretilenin saklanması ve paylaşılması da görünür hâle gelir.",
@@ -364,7 +509,7 @@
         ]
       },
       {
-        "heading": "Xelef’in boyalı kapları",
+        "heading": "MÖ 7–6. binyıllar | Xelef kültürünün yayılması",
         "refs": [
           "d1:16–18",
           "shan"
@@ -373,19 +518,30 @@
           "Serê Kaniyê yakınlarındaki Tell Halaf, arkeologların geniş bir sahaya yayılmış bir kültüre adını verdikleri yerleşimdir. MÖ yedinci binyılın ikinci yarısından itibaren Kuzey Mezopotamya’da görülen ince cidarlı kapların üzerine geometrik desenler, hayvanlar ve çiçekleri andıran rozetler işlenmişti.",
           "İki ayrı köyde neredeyse aynı bezemeye sahip kâseler bulunduğunda akla ilk gelen, bir köyün ötekinden kap satın almış olabileceğidir. Peki ya iki kabın kili farklı çevrelerden çıkarılmışsa? Kilin incelenmesi, belli merkezlerde üretilen kapların yanı sıra başka yerlerde onlara bakılarak yapılmış örneklerin de bulunduğunu gösteriyor. Bazen kâse yolculuk eder, bazen kâseyi yapan ustanın öğrendiği desen."
         ]
+      },
+      {
+        "heading": "MÖ 4. binyılın sonu | Godîn Tepe’de hesap kayıtları",
+        "refs": [
+          "d1:16–19,24",
+          "d3:3–6"
+        ],
+        "body": [
+          "Zagroslarda Kengâver ovasındaki Godîn Tepe’de yaklaşık MÖ 3100’e tarihlenen sayısal tabletler bulundu. Ürün miktarının kil üzerine işaretlenmesi, bir malın teslimiyle hesabının kontrol edilmesini farklı zamanlarda yapmayı mümkün kılıyordu.",
+          "Sayısal kayıtlar ile daha sonra Urkeş’te görülen hükümdar yazıtları arasında önemli bir fark vardır. Bir işaret kümesinden malın miktarını saptayabiliriz. Aynı işaretler, kaydı tutan kişinin o malı konuşurken hangi kelimeyle adlandırdığını her zaman göstermez. Bölgenin dil tarihini kurarken kişi adlarıyla tam cümlelerin yer aldığı metinlerin ayrı bir değeri vardır."
+        ]
       }
     ]
   },
   {
     "slug": "antik-kurdistan",
     "title": "Antik Kurdistan’ın şehirleri",
-    "lead": "Amûdê yakınlarında bir tapınağın temeline bırakılan aslanla Kerkûk çevresinde bir ailenin sakladığı kil tablet, Xurrîlerin dünyasına iki ayrı kapı açar.",
+    "lead": "MÖ 3. binyılın sonlarında Xabûr havzasında, MÖ 2. binyılın ortalarında Kerkûk çevresinde Xurrîce konuşan toplulukların varlığını yazılı belgelerden izliyoruz. Urkeş’te tapınak yazıtları, Nuzi’de ailelerin hukuki işlemleri, Amarna’da Mîttanî sarayının diplomatik yazışmaları korunmuştur.",
     "sections": [
       {
-        "heading": "Girê Mozan’ın altındaki Urkeş",
+        "heading": "MÖ 2200–2100 dolayları | Urkeş ve Tiş-atal",
         "body": [
           "Bugün Rojava’da Amûdê yakınlarında bulunan Girê Mozan’ın (Tell Mozan) altında, eski Urkeş kentinin kalıntıları bulunur. MÖ üçüncü binyılın sonlarına doğru burada hüküm süren Tiş-atal’dan bize kalan en dikkat çekici eserlerden biri, ön ayaklarını ileri uzatmış tunç bir aslandır. Hayvanın gövdesi aşağıya doğru daralır ve bir kazığa dönüşür.",
-          "New York’taki Metropolitan Müzesi’nde korunan bu nesnenin biçimini anlamanın yolu, nerede kullanıldığına bakmaktır. Bir tapınağın temeline yerleştirilen adak, yapının inşasını ve onu yaptıran hükümdarın adını kayda geçiriyordu. Toprağın altında kalması için yapılmış bir nesne, bugün o şehrin dilini ve yönetimini tanımamıza yardım ediyor.",
+          "Metropolitan Sanat Müzesi, 48.180 envanter numaralı temel çivisini yaklaşık MÖ 2200–2100 arasına tarihlendirir. Tapınağın temeline yerleştirilen bu tür nesneler, yapının kimin adına ve hangi tanrı için inşa edildiğini kayda geçirirdi. Tarih aralığı eserin müze kaydına aittir. Tiş-atal’ın tahta çıkış ve ölüm yılları bilinmiyor.",
           "Urkeş adıyla bir arada okuduğumuz öteki aslan Paris’teki Louvre Müzesi’ndedir. Tiş-atal’ın Xurrîce yazıtı, hükümdarın unvanı kadar dil tarihi açısından da kıymetlidir. Bir halkı komşularının ona verdiği adlarla izlerken birden o ülkede yazılmış bir metinle karşılaşırız."
         ],
         "refs": [
@@ -394,9 +550,20 @@
         ]
       },
       {
-        "heading": "Kerkûk yakınlarında aile arşivleri",
+        "heading": "MÖ 16–15. yüzyıllar | Mîttanî’nin yükselişi",
+        "refs": [
+          "d3:6–10,43",
+          "tus"
+        ],
         "body": [
-          "Kerkûk’ün eski Arrapxa kentiyle ilişkisi ve yakınındaki Yorgan Tepe’de ortaya çıkarılan Nuzi arşivi, bizi MÖ ikinci binyılın ortalarına götürür. Burada bulunan tabletlerin bir kısmı evlat edinme, mal devri ve miras konularıyla ilgilidir. Bir kralın fethettiği şehirleri saydığı yazıttan sonra bu belgeleri okumak, bir evin eşiğinden içeri girmek gibidir.",
+          "Urkeş’ten bilinen Xurrîce yazıtlar, Mîttanî Krallığı’nın kuruluşundan yüzyıllar öncesine aittir. MÖ 2. binyılın ortalarına doğru Xabûr havzasında güç kazanan Mîttanî, daha önce ayrı yerel yönetimlerin bulunduğu Yukarı Mezopotamya’nın önemli bölümünü denetimi altına aldı.",
+          "Mîttanî krallarının uluslararası ilişkilerinde iki mesele öne çıktı. Batıda Kuzey Suriye’nin kentleri üzerinde Mısır ve Hititlerle rekabet ettiler. Doğuda Asur üzerindeki nüfuzlarını korumaya çalıştılar. Mısır’la kurulan hanedan evlilikleri, daha önce Suriye’de karşı karşıya gelen iki sarayın sonraki kuşaklarda ittifak kurduğunu gösterir."
+        ]
+      },
+      {
+        "heading": "MÖ 15–14. yüzyıllar | Arrapxa ve Nuzi arşivleri",
+        "body": [
+          "Kerkûk’ün eski Arrapxa kentiyle ilişkisi ve yakınındaki Yorgan Tepe’de ortaya çıkarılan Nuzi arşivi, bizi MÖ ikinci binyılın ortalarına götürür. Burada bulunan tabletlerin bir kısmı evlat edinme, mal devri ve miras konularıyla ilgilidir.",
           "Bir tarlanın kimden kime kaldığını anlatan belgede aynı anda birkaç kuşağın adı bulunabilir. Şahitler, komşular ve aile fertleri başka tabletlerde yeniden karşımıza çıkar. Araştırmacılar bu adları karşılaştırarak bir hanenin çevresini, servetinin zamanla nasıl el değiştirdiğini, aile bağlarının mülk üzerindeki haklara nasıl yansıdığını araştırabilirler."
         ],
         "refs": [
@@ -405,7 +572,7 @@
         ]
       },
       {
-        "heading": "Bir kâtibin dili, bir ailenin adı",
+        "heading": "Nuzi tabletlerinde Akadca metin ve Xurrîce kişi adları",
         "body": [
           "Nuzi’de belgelerin önemli bir kısmı Akadca yazılmıştır. Buna karşılık kişi adlarında ve metinlerin kelime hazinesinde Xurrîcenin güçlü izleri görülür. Yazışmada kullanılan dil ile bir insanın ailesinden öğrendiği dil arasındaki mesafeyi gösteren bu örnek, antik dünyada dillerin nasıl yan yana yaşadığını anlamak açısından önemlidir.",
           "Benzer bir iz sürme işi, çok daha batıda Hattuşa’da bulunan Xurrîce metinlere kadar uzanır. Bir dua, bir tanrının adı ya da bir ayin metni başka bir saraya taşınabilir. Böylece dilin ve inançların dolaştığı alan, bir hükümdarın vergi topladığı topraklardan çok daha geniş olabilir."
@@ -416,7 +583,7 @@
         ]
       },
       {
-        "heading": "Mîttanî sarayından Mısır’a giden mektup",
+        "heading": "MÖ 14. yüzyıl | Tuşratta’nın EA 24 numaralı mektubu",
         "refs": [
           "tus",
           "d3:6–10"
@@ -426,27 +593,40 @@
           "Mektubu bizim için özellikle değerli kılan, kâtibin dil seçimidir. Dönemin sarayları birbirleriyle büyük ölçüde Akadca yazışırdı. Tuşratta’nın Mısır’a giden başka mektupları da bu geleneğe uygundur. EA 24 ise Xurrîce yazılmıştır.",
           "Bir kralın adını tek satırlık bir mühür yazısından öğrenebiliriz. Ama aynı kişinin bir isteğini nasıl dile getirdiğini, bir akrabasından hangi sözlerle bahsettiğini ya da geçmişte yaşanmış bir olayı nasıl anlattığını öğrenmek için uzun cümlelere ihtiyacımız var. Bu mektup, Nuzi’deki kişi adlarından tanıdığımız dilin bütün bir yazışma boyunca nasıl işlediğini inceleyebilmemizi sağlar."
         ]
+      },
+      {
+        "heading": "MÖ 14–13. yüzyıllar | Hitit müdahalesi ve Asur’un genişlemesi",
+        "refs": [
+          "d3:8–10,33,43",
+          "tus"
+        ],
+        "body": [
+          "Hitit kralı I. Şuppiluliuma’nın Kuzey Suriye seferleri Mîttanî’nin batıdaki bağlı kentleri üzerindeki denetimini zayıflattı. Tuşratta’nın ölümünü izleyen taht mücadelesinde oğlu Şattiwaza Hitit sarayına başvurdu. Şuppiluliuma ile yaptığı antlaşma, Hitit desteğiyle geri dönmesinin koşullarını kayda geçirdi.",
+          "MÖ 13. yüzyılda Asur kralları I. Adad-nirari ve I. Salmanassar, Asur metinlerinde Hanigalbat diye geçen bölgede art arda seferler yürüttüler. Böylece daha önce Mısır’la doğrudan diplomasi kuran bir sarayın yönettiği Xabûr havzası, Asur’un batıdaki idari ve askerî örgütlenmesine katıldı."
+        ]
       }
     ]
   },
   {
     "slug": "zagros-halklari",
     "title": "Zagrosların eski halkları",
-    "lead": "Subartu’dan Lullubîlere, Gutîlerden Kassîlere ve Wan Gölü kıyısındaki Urartu’ya uzanan tarihi, kendi dönemlerinden kalan belgelerle takip ediyoruz.",
+    "lead": "MÖ 3. binyılda Mezopotamya kentlerinin kuzey ve doğu komşuları hakkında ilk yazılı kayıtlar çoğaldı. Subartu bir bölgenin, Lullubî ve Gutî adları ise çeşitli toplulukların adı olarak kullanıldı. MÖ 2. binyılda Kassîler Babil’i yönetti. MÖ 1. binyılda Wan Gölü çevresinde Urartu Krallığı kuruldu.",
     "sections": [
       {
-        "heading": "Subartu nereye deniyordu?",
+        "heading": "MÖ 3. binyıl ortaları | Subir ve Subartu",
         "body": [
           "Sümer belgelerindeki Subir ile Akadca Subartu, Mezopotamya kentlerinden kuzeye doğru bakıldığında karşımıza çıkan en eski coğrafi adlardandır. PAKURD Akademî’nin üçüncü dersinde Lagaş hükümdarı Eannatum’dan Akadlı Sargon’a ve torunu Naram-Sin’e kadar bu adın geçtiği seferler bir araya getirilir.",
-          "Bir hükümdarın kuzeydeki ülkeleri tek bir adla topladığı yerde başka bir hükümdar, kendi sefer yolu üzerindeki kentleri ayrı ayrı sayar. Bu nedenle Subaru adıyla anılan toplulukları tanımak için yalnız kelimenin geçmesini yeterli göremeyiz. Bir metinde yakınında adı geçen şehir ile başka bir metindeki ırmak, sınırların hangi yöne uzandığını anlamamıza yardım eder."
+          "Bir hükümdarın kuzeydeki ülkeleri tek bir adla topladığı yerde başka bir hükümdar, kendi sefer yolu üzerindeki kentleri ayrı ayrı sayar. Bu nedenle Subaru adıyla anılan toplulukları tanımak için yalnız kelimenin geçmesini yeterli göremeyiz. Bir metinde yakınında adı geçen şehir ile başka bir metindeki ırmak, sınırların hangi yöne uzandığını anlamamıza yardım eder.",
+          "MÖ 3. binyıl ortalarında Lagaş yöneticisi Eannatum’un kayıtlarında geçen Subir ile MÖ 14. yüzyıl Amarna yazışmalarında karşılaşılan Subaru arasında yaklaşık bin yıl bulunur. Bir adın bu kadar uzun süre kullanılması Mezopotamya’daki coğrafya geleneğinin devamlılığını gösterir. Her iki dönemde aynı sınırlar içinde tek bir yönetim bulunduğu anlamına gelmez."
         ],
         "refs": [
           "d3:13–16",
-          "ia:2–4"
+          "ia:2–4",
+          "d3:43"
         ]
       },
       {
-        "heading": "Lullubîler ve dağın iki yüzü",
+        "heading": "MÖ 2250 dolayları | Narâm-Sîn ve Lullubî kralı Satuni",
         "body": [
           "Zagrosların batı geçitlerinde, Serpêlê Zehaw (Serpol-i Zehab) yakınlarında kayaya işlenmiş bir hükümdar vardır. Lullubî kralı Anubanini, ayağının altında bir düşmanla ve karşısında bir tanrıçayla tasvir edilmiştir. Kayanın üzerine işlenen yazı, hükümdarın adını ve ülkesini bugüne taşır.",
           "Paris’teki Louvre Müzesi’nde ise bu kez Akad kralı Naram-Sin’in dağa tırmanışını görürüz. Kral, ardında askerleriyle yukarı doğru ilerler. Yerde yatanlar ve canını kurtarmaya çalışanlar Lullubîlerdir. Birbirinden farklı tarihlerde yapılmış iki eserde aynı halkın birinde zaferi anlatan, diğerinde yenilen taraf olarak görünmesi bize çok şey söyler. Yalnızca Akad sarayının bıraktığı taş elimizde kalsaydı, Lullubîlerin kendi iktidarlarını nasıl tasvir ettiklerini göremeyecektik."
@@ -454,48 +634,77 @@
         "refs": [
           "d3:16–19",
           "lul",
-          "stel"
+          "stel",
+          "d3:43"
         ]
       },
       {
-        "heading": "Gutîler ve ovaların hafızası",
+        "heading": "MÖ 22–21. yüzyıllar | Akad’ın çözülüşü ve Gutîler",
         "body": [
           "Üçüncü derste Gutî yurdunun merkezi Zêy Biçûk (Küçük Zap) ile Sîrwan çevresinde aranır. MÖ üçüncü binyılın sonunda Akad iktidarının çözülüşüyle birlikte Gutî hükümdarları Mezopotamya’nın siyasi hayatında belirginleşir. Uruk hükümdarı Utu-hegal’in Gutî kralı Tirigan karşısındaki zaferi, bu dönemin sonuna dair en çok başvurulan anlatılardandır.",
-          "Sümer edebî geleneğinde düzeni bozan dağlılar olarak çizilen Gutîlerin hangi gözle görüldüğünü anlamak zor değildir. Bunlar, ovalardaki iktidarı kaybeden ve yeniden kazanan çevrelerin metinleridir. Sonraki yüzyıllarda aynı adın Zagrosların farklı toplulukları için de kullanılması, karşımıza çıkan her Gutium kaydını kendi döneminde incelemeyi gerektirir."
+          "Sümer edebî geleneğinde düzeni bozan dağlılar olarak çizilen Gutîlerin hangi gözle görüldüğünü anlamak zor değildir. Bunlar, ovalardaki iktidarı kaybeden ve yeniden kazanan çevrelerin metinleridir. Sonraki yüzyıllarda aynı adın Zagrosların farklı toplulukları için de kullanılması, karşımıza çıkan her Gutium kaydını kendi döneminde incelemeyi gerektirir.",
+          "Sümer Kral Listesi Gutî hükümdarlarının adlarını ve onlara atfedilen saltanat sürelerini sıralar. Uruk kralı Utu-hegal’in zafer anlatısında son Gutî hükümdarı Tirigan, yenilip kaçtıktan sonra yakalanır. Ardından yaklaşık MÖ 2112’de Ur-Nammu ile Üçüncü Ur Hanedanı dönemi başlar. MÖ 2112 tarihi orta kronolojiye aittir. Kral listesindeki kısa saltanatların her birini aynı kesinlikle takvime yerleştiremiyoruz."
         ],
         "refs": [
           "d3:20–23",
           "gut",
-          "z:36–37"
+          "z:36–37",
+          "d3:43"
         ]
       },
       {
-        "heading": "Kassîler ve bir kralın kızına bırakılan arazi",
+        "heading": "MÖ 2. binyıl | Kassî hanedanı ve Karduniaş",
         "body": [
+          "MÖ 18. yüzyılda Babil belgelerinde Kassîlerden söz edilmeye başlandı. Orta kronolojiye göre MÖ 1595’te Hitit kralı I. Murşili’nin Babil seferi eski Babil hanedanına son verdi. Kassîlerin bundan sonra Babil’de iktidarı hangi aşamalarda ele geçirdiği tam olarak bilinmiyor. MÖ 14. yüzyıla gelindiğinde Kassî kralları Mısır firavunlarıyla doğrudan yazışıyordu.",
           "Babil’de yüzyıllar boyunca hüküm süren Kassî hanedanı döneminde ülke Karduniaş adıyla anıldı. Bu hanedandan kalan en ilgi çekici belgeler arasında, kralların bağışladıkları arazileri ve tanıdıkları hakları kaydettikleri kudurrular vardır.",
           "Meli-Şipak’ın kızı için düzenlettiği örnekte kral, kızını oturan bir tanrıçanın huzuruna çıkarır. Yukarıda ay, güneş ve yıldız simgeleri yer alır. Yazılı bir mülk kaydının üzerinde neden gökyüzü vardır? Bir başkası yarın bu hakka el uzatırsa, ihlal edeceği şeyin tanrılar önünde de güvenceye alınmış bir karar olduğunu göstermek için. Hukukla inancın nasıl iç içe geçtiğini tek bir taşta okuyabiliriz."
         ],
         "refs": [
           "d3:24–27",
-          "kassi"
+          "kassi",
+          "d3:43"
         ]
       },
       {
-        "heading": "Wan kıyısında Tuşpa",
+        "heading": "MÖ 13–9. yüzyıllar | Uruatri adından Urartu Krallığı’na",
+        "refs": [
+          "d3:32–35,43",
+          "urartu"
+        ],
+        "body": [
+          "I. Salmanassar’ın MÖ 13. yüzyıla ait kayıtlarında Uruatri, Asur’un kuzeyde sefer düzenlediği ülkeler topluluğu olarak geçer. Sonraki Asur seferlerinde Nairi adıyla anılan çok sayıda yerel krallık da kaydedildi. Bu adlar farklı hükümdarların anlatılarında değişen genişlikteki sahaları karşılar.",
+          "MÖ 9. yüzyılda III. Salmanassar’ın sefer kayıtlarında Aramu, Urartu kralı olarak anılır. Aramu’nun savunduğu merkezlerden biri Arzaşkun’du. Sonraki kuşakta kraliyet yazıtlarının Tuşpa’da yoğunlaşması, Wan kıyısında kalıcı bir siyasi merkez oluştuğunu gösterir."
+        ]
+      },
+      {
+        "heading": "MÖ 1115 dolayları ve MÖ 8. yüzyıl | Muşkiler",
+        "refs": [
+          "d3:29–31,43"
+        ],
+        "body": [
+          "Asur kralı I. Tiglat-Pileser, iktidarının başında Kummuhu’da Muşki kuvvetlerine karşı savaştığını kaydeder. Yıllıklarda Alzi ve Purulumzi adlarının da geçmesi, bu erken Muşki faaliyetlerini Yukarı Ferat ve Murad havzalarıyla ilişkilendirmeyi mümkün kılar.",
+          "Yaklaşık dört yüzyıl sonra II. Sargon’un yazışmalarında Muşki kralı Mita adı geçer. Bu kez olayların ağırlık merkezi daha batıda, Tabal ve Kilikya çevresindedir. Mita’nın Frig kralı Midas ile özdeşleştirilmesi esas olarak bu geç dönemin coğrafyasına ve ad benzerliğine dayanır. Erken Muşki gruplarının tamamının batıya hangi tarihte geçtiğini gösteren kesintisiz bir kayıt bulunmuyor."
+        ]
+      },
+      {
+        "heading": "MÖ 9. yüzyıl | Tuşpa’nın başkent oluşu",
         "body": [
           "Wan Kalesi’nin kayalıkları üzerinde yükselen Tuşpa, Urartu Krallığı’nın başkentiydi. Asur metinlerindeki Urartu, krallığın kendi yazıtlarındaki Biainili ve baştanrı Xaldî’nin adı, aynı tarihe açılan üç farklı kaynaktır. PAKURD’un bu bölümde tercih ettiği Xaldîler adını da bu bağlamda görürüz.",
-          "MÖ dokuzuncu yüzyıldan itibaren Wan çevresinde gelişen krallığı ayakta tutan işler arasında suyun tarım yapılabilecek araziye taşınması vardı. Kale ve depoların yanı sıra kanallar, yapılan yatırımın yıllar boyunca sürecek bir üretime dayandığını gösterir. Tunç kazanlara takılan boğa başları, kabartmalı kalkanlar ve miğferler ise saray çevresinde çalışan ustaların bilgisini günümüze taşır."
+          "MÖ dokuzuncu yüzyıldan itibaren Wan çevresinde gelişen krallığı ayakta tutan işler arasında suyun tarım yapılabilecek araziye taşınması vardı. Kale ve depoların yanı sıra kanallar, yapılan yatırımın yıllar boyunca sürecek bir üretime dayandığını gösterir. Tunç kazanlara takılan boğa başları, kabartmalı kalkanlar ve miğferler ise saray çevresinde çalışan ustaların bilgisini günümüze taşır.",
+          "Yaklaşık MÖ 840–830’da hüküm süren I. Sarduri, Wan Kalesi’nin eteklerindeki inşa yazıtlarında Asur dilini kullandı. Ardılı İşpuini döneminde Urartuca kraliyet yazıtları ortaya çıktı. Böylece devletin ilk kuşakları arasındaki yazı dili değişimini aynı başkentte izleyebiliyoruz."
         ],
         "refs": [
           "d3:32–39",
-          "urartu"
+          "urartu",
+          "d3:43"
         ]
       },
       {
-        "heading": "Şamran Kanalı’nda suyun izlediği yol",
+        "heading": "MÖ 810–786 dolayları | Menua ve Şamran Kanalı",
         "refs": [
           "van",
-          "d3:35–37"
+          "d3:35–37",
+          "d3:43"
         ],
         "body": [
           "Wan’da Urartu krallarından birinin adını bir müzeye girmeden de takip edebiliriz. Kentin güneyinde, Gürpınar çevresindeki Yukarı Kaymaz yakınlarından çıkan suyu Wan ovasına taşıyan kanal, Kral Minua’nın adıyla anılır. Yörede Şamran, Şamram ve Şemîranê adlarıyla da tanınır. Yaklaşık elli kilometrelik bu güzergâh, kralın adının geçtiği yazıtlarla birlikte günümüze ulaşmıştır.",
@@ -508,22 +717,34 @@
   {
     "slug": "medler",
     "title": "Medler ve Kürtlerin kökeni",
-    "lead": "Ninova’nın düşüşünü bir Babil kroniğinden okuyabiliyoruz. Medlerin konuştukları dil hakkında bildiklerimiz ise çoğunlukla başka dillerde yazılmış metinlerde saklı.",
+    "lead": "MÖ 835’te Asur yazıtlarında ayrı beylerin yönettiği Med toplulukları, MÖ 612’de Babil ordusuyla birlikte Ninova’yı ele geçiren bir siyasi güce dönüşmüştü. Bu dönüşümü Asur ve Babil kayıtlarından, hanedanın geçmişini ise ayrıca Herodotos’un anlatısından izliyoruz.",
     "sections": [
       {
-        "heading": "Asur’un doğusundaki dağlar",
+        "heading": "MÖ 835 | III. Salmanassar’ın kaydındaki Med beyleri",
         "body": [
-          "MÖ birinci binyılın başlarında Asur hükümdarlarının doğuya yaptıkları seferlerde karşılarına tek merkezden yönetilen bir ülke çıkmaz. Yıllıklarda dağlık bölgelerin, kalelerin ve yerel yöneticilerin adları art arda sıralanır. Med adının bu kayıtlar içinde görünmesi ile Medlerin Asur başkentini kuşatabilecek bir güç hâline gelmeleri arasında yüzyıllar vardır.",
+          "III. Salmanassar’ın MÖ 835’e tarihlenen yazıtında Medler 27 bağımsız beyin yönetiminde gösterilir. Yazıtın anlattığı seferde Asur kralının karşısında tek bir Med kralı bulunmuyordu. Daha sonraki kaynaklarda başkent olarak anılan Hegmatana’nın (Ekbatana, bugünkü Hemedan) bütün bu yöneticileri kendine ne zaman bağladığı kesin olarak bilinmiyor.",
           "Kürt tarihi bakımından bu saha bize yabancı değildir. Ûrmiye Gölü’nün güneyinden Hemedan çevresine uzanan yollar, Rojhilat’ın tarihi boyunca da önemini korudu. Medlerin Kürtlerin kökenindeki yerini araştıran tarihçiler coğrafyanın bu devamlılığını, bölgedeki İrani dillerin yayılışıyla birlikte değerlendirdiler."
         ],
         "refs": [
           "j:6–8",
           "n:16–18",
-          "ia:5–7"
+          "ia:5–7",
+          "ir"
         ]
       },
       {
-        "heading": "MÖ 612’de Ninova",
+        "heading": "MÖ 672 dolayları | Kaştariti ve Med ayaklanması",
+        "refs": [
+          "med2",
+          "ir"
+        ],
+        "body": [
+          "Asur kralı Asarhaddon döneminde Kaştariti’nin adı, Asur’un doğusundaki ayaklanmayla ilgili belgelerde geçer. Özellikle sarayın kâhinlere yönelttiği sorular, hangi kalelerin tehdit altında görüldüğünü ve hangi grupların birlikte hareket etmesinden kaygı duyulduğunu gösterir. Bu soruların içinde olasılık olarak geçen her saldırının gerçekleştiğini varsayamayız.",
+          "MÖ 5. yüzyılda yazan Herodotos, Med hanedanını Deiokes, Phraortes, Kyaksares ve Astyages sırasıyla anlatır. Kaştariti’yi Phraortes’le aynı kişi sayan araştırmacılar vardır. Çivi yazılı belgelerde bu iki adın aynı hükümdara ait olduğunu açıkça belirten bir kayıt bulunmadığından, dört kralın saltanat yılları farklı kronolojilerde değişir."
+        ]
+      },
+      {
+        "heading": "MÖ 614–612 | Asur ve Ninova’nın düşüşü",
         "body": [
           "Babil kroniğinde MÖ 614 yılına ait satırlarda Med ordusunun Asur şehrini ele geçirişini okuruz. Babil kralı Nabopolassar ordusuyla ulaştığında savaş sona ermiştir. İki hükümdar burada bir araya gelir. İki yıl sonra orduları bu kez Ninova önlerinde birlikte hareket edecektir.",
           "Bugün Musul’un karşı yakasındaki kalıntılarıyla bildiğimiz Ninova, MÖ 612 yazında aylar süren bir kuşatmanın ardından düştü. Kronik, askerlerin götürdüğü ganimeti ve kentin uğradığı yıkımı kaydeder. Asur kuvvetlerinin bir bölümü Harran çevresinde mücadeleyi sürdürdü. Bir başkentin düşmesiyle devletin son direnişinin kırılması arasındaki süreyi de aynı kayıttan takip edebiliriz."
@@ -534,14 +755,24 @@
         ]
       },
       {
-        "heading": "Medlerin iktidarı sona erdikten sonra",
+        "heading": "MÖ 610–609 | Harran’da Asur’un son direnişi",
+        "refs": [
+          "abc"
+        ],
+        "body": [
+          "Ninova’nın kaybından sonra II. Asur-uballit, Harran’da iktidarı sürdürmeye çalıştı. MÖ 610’da Babil ordusu ve Med kuvvetleri Harran üzerine ilerleyince Asur kralı ile ona destek veren Mısır birlikleri Ferat’ın batısına çekildi. Babil ordusu şehre girdi.",
+          "MÖ 609 yazında II. Asur-uballit, Mısır desteğiyle Ferat’ı yeniden geçti. Harran’ı geri alma girişimi ağustos ayında sonuçsuz kaldı. Bu tarihten sonra Babil kroniğinde Asur kralının faaliyetlerine ilişkin kayıt kesilir. MÖ 612 ile 609’un Asur tarihinin sonu için birlikte anılmasının nedeni budur."
+        ]
+      },
+      {
+        "heading": "MÖ 550–521 | Astyages’in yenilgisi ve Fravartiş ayaklanması",
         "refs": [
           "med2",
           "med"
         ],
         "body": [
           "Ninova’yı kuşatan Med hükümdarı, Grekçe kaynaklarda Kyaksares adıyla geçer. Babil metinlerinde karşılaştığımız Umakištar da aynı hükümdardır. Onun ardından tahta geçen Astyages’in adı da çivi yazılı belgelerde farklı bir biçimde karşımıza çıkar. Bir hükümdarın iki dildeki adını eşleştirebilmek, farklı saraylarda tutulmuş tarihleri birbirine bağlar.",
-          "MÖ 550 dolayında Pers hükümdarı II. Kyros, Astyages’i yenerek Med hanedanının iktidarına son verdi. Peki hanedanın adı insanlar için ne kadar zaman daha bir anlam taşımaya devam etti? Yaklaşık otuz yıl sonra I. Darius’a karşı Medya’da ayaklanan Fravartiş’in iddiası bize bununla ilgili bir ipucu veriyor.",
+          "MÖ 550 dolayında Pers hükümdarı II. Kyros, Astyages’i yenerek Med hanedanının iktidarına son verdi. MÖ 522–521’de I. Darius’a karşı Medya’da ayaklanan Fravartiş, eski hanedanın adını yeniden siyasi mücadeleye taşıdı.",
           "Darius’un Bîsûtûn’da kayaya kazıttığı yazıtta, Fravartiş’in kendisini Kyaksares’in soyundan gelen biri olarak tanıttığı yazılıdır. Kaydı bırakan kişi ayaklanmayı bastırmış olan Darius’tur. Fravartiş’in soy iddiasını doğrulayamasak da hangi hükümdarın adını anarak kendisine taraftar toplamaya çalıştığını öğreniyoruz. Eski hanedanın hatırası, iktidar el değiştirdikten sonra da siyasette yaşamaya devam etmiştir."
         ]
       },
@@ -558,14 +789,16 @@
         ]
       },
       {
-        "heading": "Atalarımızı ararken",
-        "body": [
-          "Medlerin Kürt tarihindeki yerini kabul eden bir okuma, onlardan önce aynı dağlarda yaşayan insanların payını neden göz ardı etsin? Zeki Beg’in sorduğu soruya burada yeniden dönüyoruz. Med siyasi birliğinin kurulduğu topraklarda çok daha eski köyler, şehirler, diller ve inançlar vardı. Kürtlerin oluşumunu bu uzun geçmiş içinde ele aldığımızda, hem Med mirasının hem de Zagrosların daha eski topluluklarının izini sürmek mümkün olur."
-        ],
+        "heading": "Medler Kürtlerin ataları mıydı?",
         "refs": [
+          "med",
+          "n:16–18,27–29",
           "z:35–37",
-          "n:27–29",
-          "d3:42–44"
+          "j:6–8"
+        ],
+        "body": [
+          "Medlerin Kürtlerin ataları arasında yer aldığı görüşünün iki temel dayanağı vardır. Birincisi Medlerin yaşadığı Zagros havzalarının önemli bir bölümünde sonraki dönemlerde Kürt topluluklarının belgelenmesidir. İkincisi Medce ile Kürtçenin İrani diller içinde değerlendirilmesidir.",
+          "Bununla birlikte Medce yazılmış ve yüzyıllar boyunca birbirini izleyen metinler elimizde yoktur. Bu yüzden Medceden bugünkü Kürtçeye geçişi her aşamasıyla gösteremiyoruz. Zeki Beg’in daha eski bölge halklarına, Minorsky’nin ise İrani dillerin yayılmasına ağırlık vermesi bu sorunun iki farklı yönünü aydınlatır. Medlerin Kürtlerin oluşumuna katılmış olması mümkün olmakla birlikte bütün Kürtleri yalnızca Medlere bağlayan bir soy zinciri belgelenmiş değildir."
         ]
       }
     ]
@@ -573,7 +806,7 @@
   {
     "slug": "kurtce",
     "title": "Kürtçe ve Kürt edebiyatı",
-    "lead": "Bir dengbêjin sesinde, Xanî’nin dizelerinde, Hawar’ın sayfalarında ve bugün yazdığımız bir mektupta Kürtçenin farklı devirleri birbirine ulaşır.",
+    "lead": "Kürtçe, Hint-Avrupa dil ailesinin İrani dilleri arasında yer alır. Kürtçenin yazılı tarihini Cizîr ve Bazîd’deki Kurmancî eserlerden, Erdelan çevresindeki Goranî metinlerden, Baban mirliğinin merkezinde gelişen Soranî edebiyattan ve 19. yüzyılın sonlarından itibaren süreli yayınlardan izleyebiliriz.",
     "sections": [
       {
         "heading": "Kürtçe hangi dillerle akrabadır?",
@@ -588,7 +821,7 @@
         ]
       },
       {
-        "heading": "Evdeki dilin kendi kuralları",
+        "heading": "Kurmancî, Soranî ve Güney Kürtçesi",
         "body": [
           "Kurmancîde ez diçim dediğimizde gidiyorum, ez çûm dediğimizde gittim demiş oluruz. Peki onu gördüm derken neden min ew dît deriz? Gitmek fiilinde geçmiş zamanda da ez biçimi kalırken, görmek gibi geçişli bir fiilin geçmişinde işi yapan kişi min biçimini alır. Dilbilgisinde bölünmüş ergatiflik denen yapının bir örneğini, her gün kullandığımız üç kısa cümlede duyabiliriz.",
           "Kurmancî, Soranî ve Güney Kürtçesi, Kürtçe üzerine karşılaştırmalı çalışmalarda sık başvurulan üç büyük gruptur. Bunların her birinin kendi içinde yöreden yöreye değişen konuşma biçimleri bulunur. Kirmanckî, Zazakî, Dimilkî, Hewramî ve Goranî gibi adları okurken konuşurların kendi adlandırmalarıyla dilbilimcilerin sınıflandırmalarını yan yana düşünmek gerekir. Dilin hangi özellikleri paylaştığı ile o dili konuşan kişinin kendisini nasıl tanımladığı iki ayrı sorudur."
@@ -600,19 +833,41 @@
         ]
       },
       {
-        "heading": "Bir hikâye nasıl kitap olur?",
-        "body": [
-          "Memê Alan’ın farklı anlatıcılarca söylenmiş biçimleri vardır. Dengbêj, daha önce duyduğu hikâyeyi kendi sesiyle yeniden kurar. Bir sahneyi uzatır, bir yolculuğu kısaltır, sözün arasına dinleyenin tanıdığı bir yer adı bırakır. Ehmedê Xanî, on yedinci yüzyılın sonunda Mem û Zîn’i yazarken bu geniş anlatı geleneğinden hareketle kendi mesnevisini kurdu. Eserinin girişinde Kürtçe yazma kararını bizzat açıklaması, bize bir şairin diline karşı duyduğu sorumluluğu kendi kaleminden öğrenme imkânı verir.",
-          "Aynı yüzyıllarda Erdelan mirlerinin çevresinde Goranî ile gelişen şiir geleneği, Sine ve çevresinde başka bir edebî merkez meydana getirdi. Yarsan topluluklarının kutsal metinlerinde de Goranînin özel bir yeri vardır. Kürt edebiyatının tarihini yazarken birden çok merkezin, birden çok yazı geleneğinin izini bu yüzden sürüyoruz."
-        ],
+        "heading": "17. yüzyıl | Melayê Cizîrî ve Feqiyê Teyran",
         "refs": [
-          "mem",
-          "xani",
-          "gur"
+          "sor",
+          "gur",
+          "mem"
+        ],
+        "body": [
+          "Melayê Cizîrî’nin divanı Kurmancînin klasik şiir dili olarak ulaştığı düzeyi gösteren başlıca eserlerdendir. Gazellerinde tasavvuf kavramlarını, aşkı ve güzelliği dönemin medrese kültürü içinde işledi. Feqiyê Teyran ise uzun manzum anlatılarıyla Kurmancî şiirin başka bir kolunu geliştirdi.",
+          "Bu iki şairin yaşadığı yıllar konusunda farklı tarihler verilmiştir. 1860’ta Alexandre Jaba’nın yayımladığı bilgilerle 1969’da D. N. MacKenzie’nin değerlendirdiği kayıtlar arasında tarih farkları bulunur. Şairlerin aynı edebî çevrenin hangi kuşağına ait oldukları bu yüzden biyografik kaynakların karşılaştırılmasını gerektirir.",
+          "Aynı yüzyıllarda Erdelan mirlerinin çevresinde Goranî ile gelişen şiir geleneği, Sine ve çevresinde başka bir edebî merkez meydana getirdi. Yarsan topluluklarının kutsal metinlerinde de Goranînin özel bir yeri vardır. Kürt edebiyatının tarihini yazarken birden çok merkezin, birden çok yazı geleneğinin izini bu yüzden sürüyoruz."
         ]
       },
       {
-        "heading": "Silêmanî’de Soranî şiirin yükselişi",
+        "heading": "1683 ve 1694 | Ehmedê Xanî’nin iki eseri",
+        "refs": [
+          "xani",
+          "mem"
+        ],
+        "body": [
+          "Ehmedê Xanî 1094 hicrî yılında, miladi 1683’te Nûbihara Biçûkan’ı tamamladı. Manzum sözlükte yaklaşık 950 Arapça kelimenin Kürtçe karşılıklarını verdi. Medreseye başlayan bir çocuğun bildiği dili esas alarak Arapça öğrenmesini amaçlayan eser, Kürtçenin eğitimde nasıl kullanıldığını doğrudan gösterir.",
+          "Xanî, 1105 hicrî yılında, miladi 1694’te Mem û Zîn’i tamamladı. Kurmancî kaleme aldığı mesnevinin konusu dengbêjlerin aktardığı Memê Alan anlatısıyla ilişkilidir. Giriş bölümlerinde Kürtlerin siyasi durumu, şairlerin himaye ihtiyacı ve kendi dilinde eser verme gerekçesi üzerinde durdu. Böylece 17. yüzyılın sonundaki bir Kürt aydınının kendi toplumu hakkındaki değerlendirmesi günümüze ulaştı."
+        ]
+      },
+      {
+        "heading": "1762–1787 | Amêdî’de derlenen Kürtçe dil bilgisi",
+        "refs": [
+          "hawar"
+        ],
+        "body": [
+          "İtalyan Dominiken Maurizio Garzoni 1762’de Musul’a geldi, iki yıl sonra Amêdî’ye yerleşti. Bölgede konuşulan Kurmancî üzerine topladığı malzemeyi Grammatica e vocabolario della lingua kurda başlığıyla 1787’de Roma’da yayımladı.",
+          "Xanî’nin sözlüğünde Kürtçe konuşan öğrenciye Arapça kelimeler öğretilirken Garzoni’nin kitabında İtalyanca bilen bir okura Kürtçenin kelimeleri ve çekim kuralları tanıtılır. İki eser arasındaki 104 yıllık süre, Kürtçenin farklı amaçlarla nasıl yazıya geçirildiğini karşılaştırmaya imkân verir."
+        ]
+      },
+      {
+        "heading": "18. yüzyıl sonu ve 19. yüzyıl | Silêmanî’de Soranî şiir",
         "refs": [
           "sor",
           "gur"
@@ -624,14 +879,16 @@
         ]
       },
       {
-        "heading": "Hawar’ın okuruna öğrettiği harfler",
+        "heading": "1898–1932 | Kahire ve Şam’da Kürt yayıncılığı",
         "body": [
+          "22 Nisan 1898’de Kahire’de Kurdistan gazetesinin ilk sayısı çıktı. Mîqdad Mîdhet Bedirxan’ın başlattığı yayınla birlikte Kürtçe yazılar belirli aralıklarla basılıp farklı şehirlerdeki okurlara gönderilmeye başlandı. İlk sayı bugün Kürt basın tarihinin başlangıcı kabul edilir.",
           "1932’de Şam’da Celadet Alî Bedirxan’ın çıkarmaya başladığı Hawar, okuruna hem bir dergi hem de yeni harflerle okuma pratiği sundu. Bugün Kurmancîde kullandığımız ê, î ve û harflerini düşündüğümüzde bu emeğin günlük hayatımızdaki karşılığını görürüz. Dergide yayımlanan dilbilgisi yazıları, şiirler ve hikâyeler aynı yazı düzeninin farklı metinlerde denenmesine imkân verdi.",
           "Bugün Latin harfleriyle yazılan Kurdistan ile Arap kökenli Kürt alfabesiyle yazılan کوردستان aynı adın iki yazılışıdır. Arşivde bir kelimenin izini sürerken iki yazıyı da öğrenmek, yıllarca birbirinden ayrı basılmış kitapların kapısını açar."
         ],
         "refs": [
           "hawar",
-          "yazi"
+          "yazi",
+          "gazete"
         ]
       }
     ]
@@ -639,12 +896,34 @@
   {
     "slug": "inanc-ve-hafiza",
     "title": "Kürtlerde inanç ve gelenekler",
-    "lead": "Bir anlatıda inciyi bulmak için suya dalınır. Bir başkasında su, incinin içinden çıkar. Kürtlerin inanç dünyasında aynı simgenin anlamı nasıl değişir?",
+    "lead": "Kürtler arasında farklı dönemlerde gelişen inanç geleneklerini incelerken yazıtlar, ziyaretgâhlar ve sözlü metinler farklı bilgiler verir. Laliş’in Êzidî tarihindeki yeri, Yarsanların Goranî kelamları ve Kürt mutasavvıflarının kullandığı simgeler bu kaynakların üç örneğidir.",
     "sections": [
       {
-        "heading": "Nehrin dibindeki inci",
+        "heading": "MÖ 6. yüzyıl | Harran çevresindeki gök cisimleri tasvirleri",
+        "refs": [
+          "d3:27–28,38–40",
+          "bar:2–5"
+        ],
         "body": [
-          "İbrahim Halil Baran’ın Kuşun Başındaki İnci adlı yazısının başında bizi Dicle ile Fırat üzerinde bir yolculuk bekler. Bir gemide bulunan kişi suya dalar ve dipten bir inci çıkarır. Kürt mutasavvıflarına atfedilen bu anlatıda su şeriatı, gemi tarikatı, inci ise marifeti temsil eder. Yolcu aradığı bilgiye ancak suya kendisi dalarak ulaşır.",
+          "Babil kralı Nabonid’in MÖ 6. yüzyıla ait stelinde ay, güneş ve Venüs’ü temsil eden işaretler bir arada görülür. PAKURD’un üçüncü dersinde bu stel ile 2022’de Laliş’te fotoğraflanan benzer işaretler yan yana verilmiştir.",
+          "İki örnek arasında yaklaşık 2.500 yıl vardır. İkinci tarih fotoğrafın çekildiği yılı gösterir. Laliş’teki motifi yapan kişinin onu hangi tarihte ve hangi anlamda kullandığını ayrıca araştırmak gerekir. Biçim benzerliği tek başına iki dönemin ibadet düzeninin aynı olduğunu göstermez."
+        ]
+      },
+      {
+        "heading": "12. yüzyıl | Şêx Adî ve Laliş",
+        "refs": [
+          "ezdi",
+          "lal"
+        ],
+        "body": [
+          "Şêx Adî bin Musafir 12. yüzyılda Hekarî dağlık bölgesindeki Laliş’e yerleşti. Çevresinde Adaviyye adıyla anılan bir tasavvuf topluluğu gelişti. Yaklaşık 1162’de ölümünün ardından Laliş’teki mezarı ziyaret merkezi hâline geldi.",
+          "Şêx Adî’nin yaşadığı dönemi anlatan tasavvuf kaynakları ile sonraki yüzyıllarda aktarılan Êzidî qewlleri farklı sorulara cevap verir. İlk grup onun yaşadığı çevreyi ve ilişkilerini, ikinci grup ise Êzidîlerin inanç dünyasında edindiği yeri anlamamızı sağlar. 1162 tarihi bu nedenle Şêx Adî’nin hayatına aittir. Êzidîliğin başlangıcını tek bir yıla indirmek mümkün değildir."
+        ]
+      },
+      {
+        "heading": "Kürt tasavvufunda su ve inci",
+        "body": [
+          "İbrahim Halil Baran, Kuşun Başındaki İnci adlı makalesinde Kürt mutasavvıflarına atfedilen bir benzetmeyi inceler. Su şeriatı, gemi tarikatı, denizin dibinden çıkarılan inci ise marifeti temsil eder. Burada marifet, kişinin manevi tecrübeyle ulaştığı bilgi anlamında kullanılır.",
           "Baran’ın bu sahnede izini sürdüğü bir başka varlık kuştur. Evdilqadirê Gêylanî’nin lakaplarından Bâzê Eşheb’de ve bu lakabı bir kuş biçimine sokan hat sanatında aynı imge yeniden karşımıza çıkar. Harflerin kıvrılarak kuşun başını, gövdesini ve kanatlarını meydana getirmesi, sözü okuyamayanın da görebileceği bir simge yaratır."
         ],
         "refs": [
@@ -653,9 +932,9 @@
         ]
       },
       {
-        "heading": "Yaratılıştan önceki inci",
+        "heading": "Êzidî yaratılış anlatısında inci",
         "body": [
-          "Baran’ın aktardığı Êzidî yaratılış anlatısında inci, yeryüzü bildiğimiz biçimini almadan önce vardır. Anfar adlı kuş onu taşır. İnci parçalandığında içinden sular çıkar. İlk hikâyede insanın ulaşmak istediği şey, burada yaratılışın başlangıcında durur. İki anlatının arasındaki en güzel ayrıntı belki de su ile incinin böyle yer değiştirmesidir.",
+          "Baran’ın aktardığı Êzidî yaratılış anlatısında inci, yeryüzü bildiğimiz biçimini almadan önce vardır. Anfar adlı kuş onu taşır. İnci parçalandığında içinden sular çıkar.",
           "Bu, Baran’ın başvurduğu anlatının bir biçimidir. Êzidî inancında qewl adı verilen kutsal sözlerin, bunları ezberinde taşıyanların ve Laliş’teki ziyaret geleneğinin de merkezî bir yeri vardır. Melekê Tawûs’un anlamını öğrenmek isteyen biri için en iyi başlangıç, Êzidîlerin kendi kutsal anlatılarında ona verdikleri yeri dinlemektir."
         ],
         "refs": [
@@ -664,7 +943,7 @@
         ]
       },
       {
-        "heading": "Laliş’te yedi gün",
+        "heading": "Laliş’te Cejna Cemaiyê",
         "refs": [
           "lal",
           "ezdi"
@@ -676,7 +955,7 @@
         ]
       },
       {
-        "heading": "Söz kimin hafızasında yaşar?",
+        "heading": "Goranî kelamlar, deyişler ve qewller",
         "body": [
           "Yarsan geleneğinde Goranîyle söylenen kutsal kelamlar, Kürt Aleviliğinde kuşaktan kuşağa aktarılan deyişler ve Êzidî qewlleri ayrı toplulukların kendi ibadet hayatı içinde yaşar. PAKURD’un ilk dersinde, Mehrdad Izady’nin bu inançlar arasında gördüğü ortaklıklar ele alınır. Bu yaklaşım, birbirinden uzak yörelerde karşımıza çıkan benzer imgeleri beraber okumaya çağırır.",
           "Böyle bir karşılaştırmaya başlarken soracağımız ilk şey, anlatıyı kimin, nerede ve hangi dilde aktardığıdır. Bir duvarın üzerine işlenmiş kartalı, bir şeyhin lakabındaki şahini ve bir yaratılış anlatısındaki kuşu yan yana getirebiliriz. Her birinin kendi topluluğunda ne anlama geldiğini öğrendikten sonra benzerliğin yanında farkı da görürüz. Su ile inci örneğinde olduğu gibi, bazen asıl hikâye o küçük farkta saklıdır."
@@ -693,17 +972,18 @@
   {
     "slug": "daglar-ve-sular",
     "title": "Kurdistan’ın dağları, nehirleri ve gölleri",
-    "lead": "Wan Gölü kıyısına düşen yağmurla Colemêrg dağlarında eriyen karın yolu ayrıdır. Biri kapalı bir havzada kalır, öteki Dicle’ye karışarak Basra Körfezi’ne doğru yol alır.",
+    "lead": "Kurdistan’ın su kaynakları iki farklı sistem oluşturur. Dîcle ve Ferat’ın kolları sularını güneye taşır. Wan ve Ûrmiye göllerine dökülen akarsular ise dışarıya çıkışı olmayan kapalı havzalarda son bulur. Yerleşim ve tarım tarihi açısından bu ayrım belirleyicidir.",
     "sections": [
       {
-        "heading": "Zagrosları geçmek",
+        "heading": "Zagrosların oluşumu ve geçitler",
         "body": [
-          "Zagros dağ sıraları kuzeybatıdan güneydoğuya doğru uzanır. Haritada bir dağ sırasını kesintisiz bir çizgiyle göstermek kolaydır. Yürüyerek geçmek isteyen insan ise o çizginin en alçak yerini, geçidin hangi ayda açıldığını ve öteki yamaçta su bulup bulamayacağını bilmek zorundadır.",
+          "Arap levhasının Avrasya’ya doğru hareketi, aradaki eski deniz tabanında biriken tortul tabakaları sıkıştırarak kıvrımlı dağ sıraları oluşturdu. İkinci dersin kronolojisi Zagros kuşağının yükselişinde yaklaşık 15 milyon yıl öncesini esas alır. Bu süreç farklı kesimlerde farklı zamanlarda ilerledi. Sıraların genel doğrultusu kuzeybatıdan güneydoğuya uzanır.",
           "Dağ sırasına paralel uzanan bir vadi, birbirinden uzak iki yerleşim arasında ulaşımı kolaylaştırabilir. Aynı dağın iki yamacındaki yakın köyler ise kışın birbirinden kopabilir. Yayla ile kışlak arasındaki hareketi anlamak için de yükselti önemlidir. Aşağıda otlar kuruduğunda yukarıda karın yeni çekildiği otlaklar yeşermeye başlar."
         ],
         "refs": [
           "d2:12–15,21–26",
-          "dic"
+          "dic",
+          "d2:32"
         ]
       },
       {
@@ -721,7 +1001,7 @@
         "heading": "Behra Wanê ile Ûrmiye",
         "body": [
           "Kürtçede Behra Wanê dediğimiz Van Gölü’nün bugünkü havzasının oluşumunda Nemrut’un volkanik faaliyetleri etkili oldu. Suların dışarı akacağı yol kapandı. Akarsuların taşıdığı mineraller gölde birikirken buharlaşan su geride tuzları bıraktı. Gölün sodalı suyunu anlamak için kıyıdan dağlara, oradan da eski lav akıntılarına bakmamız gerekir.",
-          "Daha doğudaki Ûrmiye de dışarıya akışı olmayan tuzlu bir göldür. NASA’nın farklı yıllarda kaydettiği uydu görüntülerinde suyun çekildiği yerlerde açığa çıkan açık renkli tuz yüzeyleri görülür. Burada eski bir harita yalnız yer adlarını öğrenmeye yaramaz. Göl kıyısının bir insan ömrü içinde ne kadar değişebildiğini de gösterir."
+          "Ûrmiye Gölü’ne sürekli veya mevsimlik yaklaşık 60 akarsu dökülür. NASA’nın 25 Ağustos 1998 ve 13 Ağustos 2011 tarihli Landsat 5 görüntüleri karşılaştırıldığında suyun çekildiği kıyılarda geniş tuz yüzeylerinin açığa çıktığı görülür. 2007’de yayımlanan araştırmada göl seviyesindeki düşüşte hem kuraklığın hem de tarımsal sulama için artan su kullanımının etkisi saptandı."
         ],
         "refs": [
           "wan",
@@ -742,12 +1022,15 @@
         ]
       },
       {
-        "heading": "Bir evin çatısından okunan coğrafya",
-        "body": [
-          "İkinci dersin sonunda Riha ile Mêrdîn arasındaki evlerin çatılarından söz edilir. Çatıyı taşıyacak uzun, düzgün bir ağacın bulunması, bir odanın ne kadar geniş kurulabileceğini etkiler. Bir evin direklerini sayarak ailenin imkânları hakkında fikir yürütülebilmesi de bununla ilgilidir. Ülkemizin fiziki coğrafyası evin eşiğinde bitmez. Bazen başımızı kaldırdığımızda tavanda devam eder."
-        ],
+        "heading": "MÖ 9–8. yüzyıllar | Wan ovasında sulama",
         "refs": [
-          "d2:26–29"
+          "van",
+          "urartu",
+          "d3:35–37"
+        ],
+        "body": [
+          "Wan Gölü’nün sodalı suyu çevresindeki tarla ve bahçelerin tatlı su ihtiyacını karşılamaz. Urartu kralı Menua döneminde Gürpınar yönündeki kaynaklardan Wan ovasına su taşıyan yaklaşık 51 kilometrelik kanal bu koşullarda inşa edildi.",
+          "Kanalın güzergâhı, göle en yakın yerleşimin bile tatlı suyu onlarca kilometre uzaktan getirmek zorunda kalabildiğini gösterir. Kanal boyunca bulunan inşa yazıtları sayesinde su yapısını belirli bir kralın iktidar dönemine tarihleyebiliyoruz."
         ]
       }
     ]
@@ -755,10 +1038,10 @@
   {
     "slug": "gocler-ve-surgunler",
     "title": "Kürt göçleri ve sürgünler",
-    "lead": "Bir haritada birbirinden yüzlerce kilometre uzakta duran iki Kürt köyü, bazen bir aşiretin iki kolunun, bazen de zorla birbirinden ayrılmış ailelerin hikâyesini taşır.",
+    "lead": "Kürtlerin Xorasan’daki varlığı 10. yüzyıl coğrafya kitaplarına kadar izlenebilir. Safevîlerin 1600 dolaylarındaki nüfus nakilleri bu bölgedeki Kürt yerleşimlerini genişletti. 20. yüzyılda ise Sovyet sürgünleri ve Irak’taki Enfal harekâtı binlerce ailenin yerleşim düzenini zorla değiştirdi.",
     "sections": [
       {
-        "heading": "Şah Abbas’tan önce Xorasan’da kimler vardı?",
+        "heading": "10. yüzyıl | İstahrî’nin Andhuy çevresindeki kayıtları",
         "refs": [
           "q",
           "j:6–8"
@@ -770,16 +1053,18 @@
         ]
       },
       {
-        "heading": "Xorasan’ın kuzeyinde",
+        "heading": "1588–1629 | Şah Abbas’ın Xorasan’a nüfus nakilleri",
         "body": [
           "Kurdistan’ın doğu sınırını araştırırken haritayı Hemedan’da kapatmayıp daha doğuya, İran’ın kuzeydoğusuna doğru açtığımızda, Bocnurd, Şîrwan ve Qoçan çevresinde Kürt yerleşimleriyle karşılaşırız. Bugün aralarında böylesine geniş bir mesafe bulunan yörelerin tarihini birbirine bağlayan olaylardan biri, Safevî Devleti’nin sınır bölgelerine nüfus taşıma siyasetidir.",
           "Şah I. Abbas devrinde, 1600 yılı dolaylarında, batıdaki Kürt topluluklarından önemli bir nüfus Xorasan’a nakledildi. Hükümdarın doğuda Özbek akınlarına karşı sınırı koruyabilecek topluluklara ihtiyacı vardı. Sarayın gözünde askerî bir düzenleme olan bu karar, yerinden edilenler açısından bir daha dönülemeyecek evler, geride kalan mezarlıklar ve yeni otlaklar bulmak anlamına geliyordu.",
-          "Şadlu adını Bocnurd, Zaferanlu adını Şîrwan ve Qoçan çevresinde izleyebiliyoruz. Bu isimlerin hangi köylerde ve hangi tarihte kayda geçtiğini araştırmak, Xorasan Kürtlerinin tarihini tek bir nakil emrinin ötesine taşır. Bir zamanlar sürgün yolunun vardığı yerde doğan kuşaklar için artık memleket orasıdır."
+          "Nakil güzergâhındaki önemli duraklardan biri Tahran’ın güneydoğusundaki Veramin’di. Burada toplanan ailelerin bir bölümü Xorasan’a sevk edildi, bir bölümü Veramin’de kaldı. Mesud Keyhan’ın aktardığı 1935 verilerinde Veramin’de 1.200 Kürt hanesi kaydedilmişti. Bu sayı üç yüzyıl önce yola çıkarılan ailelerin toplamını göstermez.",
+          "Xorasan’da Şadlu beyleri Bocnurd, Zaferanlu beyleri Şîrwan ve Qoçan çevresinde güç kazandı. Yaklaşık 1600’den 1900’e kadar kuzey Xorasan’ın siyasi tarihi önemli ölçüde bu Kürt beylerinin sınır savunmasındaki konumları ve merkezî yönetimle ilişkileri üzerinden izlenebilir."
         ],
         "refs": [
           "kh",
           "surgun",
-          "d2:14,19–20"
+          "d2:14,19–20",
+          "q"
         ]
       },
       {
@@ -795,15 +1080,26 @@
         ]
       },
       {
-        "heading": "Kafkasya’dan Orta Asya’ya",
-        "body": [
-          "Sovyetler Birliği döneminde, 1937 ve 1944’te, Güney Kafkasya’da yaşayan Kürt topluluklarının bir bölümü Kazakistan ve Orta Asya’nın başka bölgelerine sürüldü. Bu iki tarih bir haritada aynı yöne uzanan oklarla gösterilebilir. Bir ailenin geçmişi söz konusu olduğunda hangi yılın, hangi köyün ve hangi varış yerinin kastedildiği önem kazanır.",
-          "Bir aile büyüğünün söylediği köy adı, resmî bir belgedeki Rusça yazılış ve bugünkü haritada görünen ad birbirinden farklı olabilir. Arşive aktarırken üçünü de korumak gerekir. Aynı yeri başka bir dilde arayan torununun elinde bazen yalnızca dedesinden duyduğu tek bir kelime vardır."
-        ],
+        "heading": "1923–1944 | Kafkasya Kürtleri ve Sovyet sürgünleri",
         "refs": [
+          "d2:16,19,33",
           "kaf",
-          "har",
-          "d2:16,19"
+          "har"
+        ],
+        "body": [
+          "1923’te Sovyet Azerbaycanı’nda Kurdistan Uyezdi adıyla bir idari birim kuruldu. Merkezi Laçın olan ve Kızıl Kurdistan adıyla da tanınan bu birim 1929’da kaldırıldı. İdari birimin kaldırılması ile nüfusun Orta Asya’ya sürülmesi ayrı tarihlerde gerçekleşti.",
+          "1937’de Güney Kafkasya’daki Kürt ailelerin bir bölümü Kazakistan ve Orta Asya’ya gönderildi. 1944’te Gürcistan’ın Türkiye sınırındaki bölgelerinden sürülen topluluklar arasında Kürtler de vardı. Bugün Orta Asya’da yaşayan Kürt ailelerinin bir bölümünün Kafkasya ile bağı bu iki zorunlu göç dönemine uzanır."
+        ]
+      },
+      {
+        "heading": "Şubat–Eylül 1988 | Başûr’da Enfal",
+        "refs": [
+          "anf",
+          "d2:33"
+        ],
+        "body": [
+          "Irak’taki Baas yönetimi 1988’in şubat ve eylül ayları arasında Kürtlerin yaşadığı kırsal bölgelere yönelik sekiz aşamalı Enfal harekâtını yürüttü. Ordu köyleri kuşattı, sivilleri toplama merkezlerine götürdü ve yerleşimleri sistemli biçimde yıktı. Çok sayıda insan öldürüldü veya zorla kaybedildi.",
+          "Köylerin boşaltılmasıyla tarım arazileri ve otlaklarla bağ da kesildi. Bu nedenle 1988’den sonra hazırlanmış bir nüfus haritasında boş görünen bir alanı yorumlarken aynı bölgenin harekât öncesindeki köy kayıtlarına da bakmak gerekir."
         ]
       }
     ]
@@ -811,7 +1107,7 @@
   {
     "slug": "tarihi-haritalar",
     "title": "Tarihî haritalarda Kurdistan",
-    "lead": "Bir ders kitabının coğrafyası, bir heyetin Paris’e götürdüğü harita ve bugünkü yerleşim dağılımı bize Kurdistan hakkında üç ayrı şey söyler.",
+    "lead": "1895’te yayımlanan bir coğrafya kitabı, 1919’da Paris’e sunulan Kürt talepleri ve 1924’te belirlenen Brüksel Hattı farklı sınırlar gösterir. Bu belgelerden ilki bir bölgeyi tanımlar, ikincisi siyasi bir öneri sunar, üçüncüsü Musul vilayetinin geleceğine ilişkin görüşmeler sürerken askerî birliklerin duracağı hattı belirler.",
     "sections": [
       {
         "heading": "1895’te bir coğrafya dersinde",
@@ -826,7 +1122,7 @@
         ]
       },
       {
-        "heading": "Paris’te Şerif Paşa’nın sunduğu harita",
+        "heading": "1919 | Şerif Paşa’nın Paris’e sunduğu muhtıra ve harita",
         "body": [
           "1919’da Paris Barış Konferansı’nda Kürt heyetine başkanlık eden Şerif Paşa, savaş sonrasında kurulacak siyasi düzen içinde Kürtlerin taleplerini bir muhtıra ve haritayla ifade etti. Haritanın muhatapları, Osmanlı topraklarının geleceğini görüşen devletlerin temsilcileriydi. Bu nedenle çizgiyi anlamak için o gün masada hangi meselenin bulunduğunu hatırlamak gerekir.",
           "Bir heyet sınır önerdiğinde, hangi merkezlerin birlikte yönetilmesini istediğini de dile getirir. Bir kentin birden fazla topluluğun talebine konu olması mümkündür. Bu tür bir harita, o kentte yaşayan her ailenin dilini ya da siyasi tercihini öğrenebileceğimiz bir sayım belgesi olarak okunamaz."
@@ -836,9 +1132,9 @@
         ]
       },
       {
-        "heading": "Sevr’in üç maddesi",
+        "heading": "10 Ağustos 1920 | Sevr’in 62, 63 ve 64. maddeleri",
         "body": [
-          "10 Ağustos 1920’de imzalanan Sevr Antlaşması’nın 62. maddesi, Fırat’ın doğusunda tanımladığı ve nüfusun çoğunluğunu Kürtlerin oluşturduğu bir saha için yerel özerklik planı hazırlanmasını öngörüyordu. Bu iş için Britanya, Fransa ve İtalya’nın temsilcilerinden oluşan bir komisyon görevlendirilecekti. 63. madde, alınacak kararların uygulanmasında Osmanlı hükûmetinin yükümlülüğünü düzenliyordu.",
+          "10 Ağustos 1920’de imzalanan Sevr Antlaşması’nın 62. maddesi, Fırat’ın doğusunda tanımladığı ve nüfusun çoğunluğunu Kürtlerin oluşturduğu bir saha için yerel özerklik planı hazırlanmasını öngörüyordu. Bu iş için Britanya, Fransa ve İtalya’nın temsilcilerinden oluşan bir komisyon görevlendirilecekti. 63. madde, alınacak kararların uygulanmasında Osmanlı hükûmetinin yükümlülüğünü düzenliyordu. Komisyona tanınan süre antlaşmanın yürürlüğe girmesinden itibaren altı aydı. Osmanlı hükûmeti kendisine bildirilen kararları üç ay içinde uygulamayı kabul ediyordu.",
           "64. maddede bağımsızlığa giden yol birtakım şartlara bağlanmıştı. Antlaşmanın yürürlüğe girmesinden itibaren bir yıl içinde başvuru yapılması, çoğunluğun bağımsızlık istediğinin ortaya konması ve Milletler Cemiyeti Konseyinin bunu uygun bularak tavsiye etmesi gerekiyordu. Sevr yürürlüğe girmedi. Bu nedenle haritalarda gösterilen tasarı ile aynı tarihte fiilen var olan yönetimi birbirinden ayırmak gerekir."
         ],
         "refs": [
@@ -847,20 +1143,19 @@
         ]
       },
       {
-        "heading": "Musul meselesi ve Brüksel Hattı",
+        "heading": "1923–1926 | Musul vilayeti ve Brüksel Hattı",
         "refs": [
           "musul",
           "d2:9–12,32–33"
         ],
         "body": [
-          "Lozan görüşmelerinde Türkiye ile Irak arasındaki sınırın nereden geçeceği konusunda uzlaşma sağlanamadı. Musul meselesi denildiğinde akla önce şehir merkezi gelir. Görüşmelerde geleceği belirlenecek olan saha ise Musul vilayetiydi. Kerkûk ve Silêmanî çevresinin geleceği de bu meselenin içindeydi.",
+          "24 Temmuz 1923 tarihli Lozan Antlaşması’nın 3. maddesinin ikinci fıkrası Türkiye ile Irak arasındaki sınırın Türkiye ve Britanya arasında dokuz ay içinde yapılacak görüşmelerle belirlenmesini öngördü. Anlaşma sağlanamazsa konu Milletler Cemiyeti Konseyine götürülecekti. Musul vilayeti Kerkûk ve Silêmanî çevresini de kapsadığı için görüşmelerin sonucu bu bölgelerin geleceğini doğrudan ilgilendiriyordu.",
           "Türkiye ile Britanya arasındaki görüşmelerden sonuç çıkmayınca mesele 1924’te Milletler Cemiyetine taşındı. Ekim ayında Brüksel’de toplanan Konsey, kesin karar verilinceye kadar iki tarafın birliklerini ayıracak geçici bir hat belirledi. Belgelerde Brüksel Hattı diye okuduğumuz ad buradan gelir.",
-          "Milletler Cemiyeti Konseyi 16 Aralık 1925’te Musul’un Irak tarafında kalması yönündeki kararı kabul etti. 5 Haziran 1926’da Türkiye, Britanya ve Irak arasında imzalanan Ankara Antlaşması ile sınır büyük ölçüde bu hat üzerinden kesinleşti.",
-          "Şerif Paşa’nın 1919’da Paris’e götürdüğü haritayla 1926’da kabul edilen sınırı yan yana koyduğumuzda aralarında yedi yıl olduğunu görürüz. Bu kısa süre içinde aynı topraklar önce bir Kürt heyetinin gelecek tasavvuruyla, ardından orduların duracağı geçici bir hatla, en sonunda devletler arasındaki bir antlaşmayla haritaya geçti."
+          "Milletler Cemiyeti Konseyi 16 Aralık 1925’te Musul’un Irak tarafında kalması yönündeki kararı kabul etti. 5 Haziran 1926’da Türkiye, Britanya ve Irak arasında imzalanan Ankara Antlaşması ile sınır büyük ölçüde bu hat üzerinden kesinleşti."
         ]
       },
       {
-        "heading": "Bir haritanın altındaki küçük yazı",
+        "heading": "1945 ve 2024 | Siyasi talepler ve yerleşim haritaları",
         "body": [
           "PAKURD Akademî’nin karşılaştırmalı haritasında 1919 ve 1920’nin yanına, 1945’te San Francisco Konferansı’na yönelik Kürt talebi de eklenir. Ayrı bir çalışmada ise Mehrdad Izady’nin 2024 tarihli yerleşim dağılımı esas alınır. Birincisi siyasi talepleri zamana göre karşılaştırır. İkincisinde yerleşim alanları ve sürgünlerin yönü öne çıkar.",
           "Bu yüzden bir haritayı elimize aldığımızda önce alt köşesine bakmakta fayda var. Hazırlayanın adı, haritanın çizildiği yıl, verinin ait olduğu yıl ve renklerin anlamı çoğu zaman orada bulunur. Bir harita 2026’da hazırlanmış, yerleşimleri 2024 verisiyle göstermiş ve üzerindeki bir okla 1937’deki bir sürgünü anlatmış olabilir. Bu üç tarihi ayırdığımızda haritanın hangi sorumuza cevap verebileceğini de biliriz."
