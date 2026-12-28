@@ -12,7 +12,7 @@ export default function Collection() {
     <>
       <header className="relative isolate my-7 overflow-hidden border border-[#d8b474]/30 px-6 py-10 sm:p-12 lg:py-16">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-cover bg-center" style={{backgroundImage: "linear-gradient(100deg, #0d1511 5%, rgba(13,21,17,.88) 50%, rgba(13,21,17,.56)), url('/kurdname-bg.png')"}} />
-        <p className="text-xs tracking-[.18em] text-[#d8b474]">04 / KOLEKSİYON · {chapters.length} YAZI</p>
+        <p className="text-xs tracking-[.18em] text-[#d8b474]">03 / KOLEKSİYON · {chapters.length} YAZI</p>
         <h1 className="mt-5 font-serif text-5xl leading-tight sm:text-7xl">Kürtler ve <span className="text-[#e7c789]">Kurdistan</span></h1>
         <p className="my-6 max-w-xl font-serif text-xl leading-relaxed">{intro}</p>
         <Link className="inline-block bg-[#ddb978] px-5 py-3 text-sm font-semibold text-[#0d1511] hover:bg-[#f1d7a9]" href={root + "/" + chapters[0].slug}>İlk yazıyı oku →</Link>

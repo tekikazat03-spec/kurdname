@@ -14,8 +14,8 @@ export type ArchiveItem = {
 
 const collections = [
   { key: "people", category: "Şahsiyetler", route: "kisiler" },
-  { key: "organizations", category: "Örgütler", route: "orgutler" },
-  { key: "parties", category: "Partiler", route: "partiler" },
+  { key: "organizations", category: "Partiler ve Örgütler", route: "orgutler" },
+  { key: "parties", category: "Partiler ve Örgütler", route: "partiler" },
 ];
 
 function toText(value: unknown): string {

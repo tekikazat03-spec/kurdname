@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import ArchiveMediaGallery from "@/components/ArchiveMediaGallery";
 import ArchiveSource from "@/components/ArchiveSource";
@@ -69,9 +70,7 @@ export default async function OrgutDetayPage({ params }: { params: Promise<{ slu
       <div className="mx-auto max-w-5xl px-6 py-16">
 
         <header className="border-b border-white/10 pb-10">
-          <p className="mb-4 text-sm uppercase tracking-[0.2em] text-white/40">
-            ÖRGÜTLER VE CEMİYETLER
-          </p>
+          <Link href="/partiler-ve-orgutler" className="mb-5 inline-block text-sm text-[#d6b875] hover:underline">← Partiler ve Örgütler</Link>
 
           <h1 className="text-4xl font-semibold md:text-6xl">
             {organization.name}

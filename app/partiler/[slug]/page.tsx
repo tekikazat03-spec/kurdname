@@ -46,15 +46,15 @@ export default async function PartyDetailPage({
             KURDNAME
           </Link>
 
-          <Link href="/partiler" className="text-sm text-[#b8ad94]">
-            ← Partiler
+          <Link href="/partiler-ve-orgutler" className="text-sm text-[#b8ad94]">
+            ← Partiler ve Örgütler
           </Link>
         </div>
       </header>
 
       <article className="mx-auto max-w-5xl px-6 py-20">
         <p className="text-xs tracking-[0.3em] text-[#c2a46a]">
-          SİYASİ PARTİLER ARŞİVİ
+          PARTİLER VE ÖRGÜTLER
         </p>
 
         <h1 className="mt-6 font-serif text-4xl text-[#f1e6cc] sm:text-6xl">

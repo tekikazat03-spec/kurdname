@@ -61,8 +61,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     { url: baseUrl, priority: 1 },
     { url: `${baseUrl}/kisiler`, priority: 0.9 },
-    { url: `${baseUrl}/partiler`, priority: 0.9 },
-    { url: `${baseUrl}/orgutler`, priority: 0.9 },
+    { url: `${baseUrl}/partiler-ve-orgutler`, priority: 0.9 },
   ];
 
   const [people, parties, organizations] = await Promise.all([
