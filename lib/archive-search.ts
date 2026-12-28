@@ -1,3 +1,5 @@
+import chapters from "@/data/kurdistan.json";
+import references from "@/data/kurdistan-sources.json";
 import { mergeImportedPeople } from "@/lib/imported-biographies";
 
 export type ArchiveItem = {
@@ -113,7 +115,19 @@ export async function getArchiveItems(): Promise<ArchiveItem[]> {
     })
   );
 
-  return results.flat();
+  const category = "Kürtler ve Kurdistan";
+  const root = "/kurtler-ve-kurdistan/";
+  const essays: ArchiveItem[] = chapters.map(({slug, title, lead, sections}) => ({
+    id: "kurdistan-" + slug, category, title, href: root + slug,
+    description: lead, year: null,
+    searchable: [category, title, lead, ...sections.flatMap(s => [s.heading, ...s.body])].join(" "),
+  }));
+  essays.push({
+    id: "kurdistan-kaynakca", category, title: "Kaynakça ve ileri okumalar",
+    href: root + "kaynakca", year: null, description: "Eserler, müze kayıtları ve yazılara göre kaynaklar.",
+    searchable: category + " Kaynakça " + Object.values(references).map(r => r.title).join(" "),
+  });
+  return [...results.flat(), ...essays];
 }
 
 export function searchArchive(

@@ -1,4 +1,5 @@
-﻿import type { MetadataRoute } from "next";
+﻿import chapters from "@/data/kurdistan.json";
+import type { MetadataRoute } from "next";
 import { importedPeople } from "@/lib/imported-biographies";
 
 export const dynamic = "force-dynamic";
@@ -54,6 +55,10 @@ async function getRecordUrls(
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages: MetadataRoute.Sitemap = [
+    { url: baseUrl + "/kurtler-ve-kurdistan", priority: 0.9 },
+    ...[...chapters.map(c => c.slug), "kaynakca"].map(slug => ({
+      url: baseUrl + "/kurtler-ve-kurdistan/" + slug, priority: 0.8,
+    })),
     { url: baseUrl, priority: 1 },
     { url: `${baseUrl}/kisiler`, priority: 0.9 },
     { url: `${baseUrl}/partiler`, priority: 0.9 },

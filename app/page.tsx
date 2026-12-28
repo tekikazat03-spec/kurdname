@@ -7,6 +7,7 @@ const collections = [
   { number: "01", title: "Şahsiyetler", subtitle: "İnsanlar ve yaşam öyküleri", description: "Yazarlar, sanatçılar, düşünürler ve tarihsel şahsiyetler.", href: "/kisiler", symbol: "✦" },
   { number: "02", title: "Örgütler", subtitle: "Cemiyetler ve tarihsel oluşumlar", description: "Kuruluş süreçleri, faaliyetler ve tarihsel bağlam.", href: "/orgutler", symbol: "◈" },
   { number: "03", title: "Partiler", subtitle: "Siyasi tarih", description: "Siyasi hareketler, partiler ve tarihsel gelişmeler.", href: "/partiler", symbol: "❖" },
+  { number: "04", title: "Kürtler ve Kurdistan", subtitle: "Tarih ve coğrafya", description: "Kürtlerin kökeni, dili, inançları ve Kurdistan’ın tarihî coğrafyası.", href: "/kurtler-ve-kurdistan", symbol: "☼" },
 ];
 
 function SunMark() {
@@ -71,9 +72,9 @@ export default function Home() {
             <p className="mb-2 text-[10px] uppercase tracking-[0.25em] text-[#d8b474]">Arşiv / Koleksiyonlar</p>
             <h2 className="font-serif text-3xl tracking-tight sm:text-4xl">Tarihi keşfedin</h2>
           </div>
-          <p className="text-xs text-[#b7b3a6]">03 koleksiyon</p>
+          <p className="text-xs text-[#b7b3a6]">{String(collections.length).padStart(2, "0")} koleksiyon</p>
         </div>
-        <div className="grid gap-3 md:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
           {collections.map((collection) => (
             <Link key={collection.href} href={collection.href} className="group relative flex min-h-[190px] flex-col justify-between border border-[#d8b474]/20 bg-[#17231b] p-5 transition duration-200 hover:border-[#d8b474]/75 hover:bg-[#1d2c22] focus-visible:outline focus-visible:outline-[#d8b474] sm:p-6">
               <div className="flex items-center justify-between text-[#d8b474]">
