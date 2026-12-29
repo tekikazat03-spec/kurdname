@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { bibliography, chapters, name, note, refs, root } from "../archive";
+import { bibliography, chapters, name, refs, root } from "../archive";
 
 type Props = { params: Promise<{ slug: string }> };
-const directory = [...chapters, { slug: "kaynakca", title: bibliography, lead: "Dersler, kitaplar, tarihî belgeler, haritalar ve müze kayıtları. Her kaynağın kullanıldığı yazılara buradan ulaşabilirsiniz." }];
+const directory = [...chapters, { slug: "kaynakca", title: bibliography, lead: "Kitaplar, tarihî belgeler, haritalar ve müze kayıtları. Her kaynağın kullanıldığı yazılara buradan ulaşabilirsiniz." }];
 export function generateStaticParams() {
   return directory.map(({ slug }) => ({ slug }));
 }
@@ -27,8 +27,8 @@ function Directory() {
     <section className="py-8">
       <Link href={root} className="text-sm text-[#dfbf83]">← {name}</Link>
       <h1 className="my-5 font-serif text-[28px] sm:text-[32px]">{bibliography}</h1>
-      <p className="mb-5 text-sm leading-6 text-[#c8c6b9]">{note}</p>
-      {["Dersler ve ek okumalar", "Diğer kaynaklar"].map((label,i) => (
+
+      {["Yazılı kaynaklar", "Çevrim içi kaynaklar"].map((label,i) => (
         <details key={label} className="border-t border-[#d8b474]/25">
           <summary className="cursor-pointer py-4 text-base text-[#dfbf83]">{label}</summary>
           <ul className="divide-y divide-[#d8b474]/15">
@@ -71,7 +71,7 @@ export default async function Essay({params}: Props) {
       </div>
       <details id="kaynaklar" className="my-7 border-y border-[#d8b474]/25 text-sm leading-6">
         <summary className="cursor-pointer py-4 text-[#dfbf83]">Yazının kaynakları</summary>
-        <p className="mb-5 text-xs leading-5 text-[#c8c6b9]">{note}</p>
+
         {c.sections.map((s,j) => (
           <div key={s.heading} className="mb-5">
             <a className="text-[#dfbf83] hover:underline" href={"#bolum-"+j}>{s.heading}</a>

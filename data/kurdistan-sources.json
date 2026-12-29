@@ -1,18 +1,6 @@
 {
-  "d1": {
-    "title": "PAKURD Akademî, 2026–2027 • Ders 1, Kürtlerin Kökeni ve Kadim Kürtler",
-    "url": ""
-  },
-  "d2": {
-    "title": "PAKURD Akademî, 2026–2027 • Ders 2, Kürdistan’a Bir Sınır Çizmek",
-    "url": ""
-  },
-  "d3": {
-    "title": "PAKURD Akademî, 2026–2027 • Ders 3, Antik Kürdistan ve Etnik Tabakalar",
-    "url": ""
-  },
-  "har": {
-    "title": "PAKURD Akademî, Etnik Kürdistan • Yerleşim verisi M. Izady, Distribution of Kurds in the Middle East (2024), altlık Natural Earth",
+  "pakurd": {
+    "title": "PAKURD",
     "url": ""
   },
   "z": {
